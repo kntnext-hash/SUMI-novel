@@ -1,0 +1,10 @@
+{
+  "build": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_release_6ad260202f04",
+  "qa": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\renpy_km_final06_4f35504_20261127",
+  "manifest_path": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\growth_release.json",
+  "manifest_sha256": "4f35504e7f2c7acca6265e73198103b6adb4cb5c6fe4ba7ff0470ecf9750117e",
+  "freeze_sha256": "4f35504e7f2c7acca6265e73198103b6adb4cb5c6fe4ba7ff0470ecf9750117e",
+  "exe_sha256": "712f35a72c2b8e5345fc7eb4cc37b5eb57dd3ca489eda41b0da5ef1eec5dbf7e",
+  "manifest_files_verified": 404,
+  "story_node_count": 99
+}

@@ -1,0 +1,3103 @@
+{
+  "identity": {
+    "build": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_release_6ad260202f04",
+    "qa": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\renpy_km_final06_4f35504_20261127",
+    "manifest_path": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\growth_release.json",
+    "manifest_sha256": "4f35504e7f2c7acca6265e73198103b6adb4cb5c6fe4ba7ff0470ecf9750117e",
+    "freeze_sha256": "4f35504e7f2c7acca6265e73198103b6adb4cb5c6fe4ba7ff0470ecf9750117e",
+    "exe_sha256": "712f35a72c2b8e5345fc7eb4cc37b5eb57dd3ca489eda41b0da5ef1eec5dbf7e",
+    "manifest_files_verified": 404,
+    "story_node_count": 99
+  },
+  "freeze_sha256": "4f35504e7f2c7acca6265e73198103b6adb4cb5c6fe4ba7ff0470ecf9750117e",
+  "results": [
+    {
+      "route": "A",
+      "reread": false,
+      "elapsed": 177.28099999995902,
+      "nodes": [
+        "node_C01S01",
+        "node_C01S02",
+        "node_C01S03",
+        "node_C01S04",
+        "node_C01S05",
+        "node_C01S06",
+        "node_C02S01",
+        "node_C02S02",
+        "node_C02S03",
+        "node_C02S04",
+        "node_C02S05",
+        "node_C02S06",
+        "node_C03S01",
+        "node_C03S02",
+        "node_C03S03",
+        "node_C03S04",
+        "node_C03S05",
+        "node_C04S01",
+        "node_C04S02",
+        "node_C04S03",
+        "node_C04S04",
+        "node_C04S05",
+        "node_C04S06",
+        "node_C05S01",
+        "node_C05S02",
+        "node_C05S03",
+        "node_C05S04",
+        "node_C05S05",
+        "node_C05S06",
+        "node_C05S07",
+        "node_C06S01",
+        "node_C06S02",
+        "node_C06S03",
+        "node_C06S04",
+        "node_C06S05",
+        "node_C06S05_opt1",
+        "node_C06S05_join",
+        "node_C06S06",
+        "node_C07S01",
+        "node_C07S02",
+        "node_C07S03",
+        "node_C07S04",
+        "node_C07S05",
+        "node_C08S01",
+        "node_C08S02",
+        "node_C08S03",
+        "node_C08S04",
+        "node_C08S05",
+        "node_C08S06",
+        "node_C08S07",
+        "node_C09S01",
+        "node_C09S02",
+        "node_C09S03",
+        "node_C09S04",
+        "node_C09S05",
+        "node_C09S06",
+        "node_C09S07",
+        "node_C10S01",
+        "node_C10S02",
+        "node_C10S03",
+        "node_C10S04",
+        "node_C10S05",
+        "node_C10S06",
+        "node_C10S07",
+        "node_C11S01",
+        "node_C11S02",
+        "node_C11S03",
+        "node_C11S04",
+        "node_C11S05",
+        "node_C11S06",
+        "node_C11S07",
+        "node_C12S01",
+        "node_C12S02",
+        "node_C12S03",
+        "node_C12S04",
+        "node_C12S05",
+        "node_C12S06",
+        "node_EAS01",
+        "node_EAS02",
+        "node_EAS03",
+        "node_EAS04"
+      ],
+      "unique_pages": 2330,
+      "choices": [
+        "わたしも",
+        "あの飴、買いに行こう"
+      ],
+      "ends": [
+        "story_end_a.rpy"
+      ],
+      "missing_nodes": [],
+      "unlocked": true,
+      "status": "PASS"
+    },
+    {
+      "route": "B",
+      "reread": false,
+      "elapsed": 74.93800000008196,
+      "nodes": [
+        "node_C01S01",
+        "node_C01S02",
+        "node_C01S03",
+        "node_C01S04",
+        "node_C01S05",
+        "node_C01S06",
+        "node_C02S01",
+        "node_C02S02",
+        "node_C02S03",
+        "node_C02S04",
+        "node_C02S05",
+        "node_C02S06",
+        "node_C03S01",
+        "node_C03S02",
+        "node_C03S03",
+        "node_C03S04",
+        "node_C03S05",
+        "node_C04S01",
+        "node_C04S02",
+        "node_C04S03",
+        "node_C04S04",
+        "node_C04S05",
+        "node_C04S06",
+        "node_C05S01",
+        "node_C05S02",
+        "node_C05S03",
+        "node_C05S04",
+        "node_C05S05",
+        "node_C05S06",
+        "node_C05S07",
+        "node_C06S01",
+        "node_C06S02",
+        "node_C06S03",
+        "node_C06S04",
+        "node_C06S05",
+        "node_C06S05_opt2",
+        "node_C06S05_join",
+        "node_C06S06",
+        "node_C07S01",
+        "node_C07S02",
+        "node_C07S03",
+        "node_C07S04",
+        "node_C07S05",
+        "node_C08S01",
+        "node_C08S02",
+        "node_C08S03",
+        "node_C08S04",
+        "node_C08S05",
+        "node_C08S06",
+        "node_C08S07",
+        "node_C09S01",
+        "node_C09S02",
+        "node_C09S03",
+        "node_C09S04",
+        "node_C09S05",
+        "node_C09S06",
+        "node_C09S07",
+        "node_C10S01",
+        "node_C10S02",
+        "node_C10S03",
+        "node_C10S04",
+        "node_C10S05",
+        "node_C10S06",
+        "node_C10S07",
+        "node_C11S01",
+        "node_C11S02",
+        "node_C11S03",
+        "node_C11S04",
+        "node_C11S05",
+        "node_C11S06",
+        "node_C11S07",
+        "node_C12S01",
+        "node_C12S02",
+        "node_C12S03",
+        "node_C12S04",
+        "node_C12S05",
+        "node_C12S06",
+        "node_ERS01",
+        "node_ERS02",
+        "node_EBS01",
+        "node_EBS02",
+        "node_EBS03",
+        "node_EBS04"
+      ],
+      "unique_pages": 2374,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "今日はここまでにしていい？"
+      ],
+      "ends": [
+        "story_end_b.rpy"
+      ],
+      "missing_nodes": [],
+      "unlocked": true,
+      "status": "PASS"
+    },
+    {
+      "route": "C",
+      "reread": false,
+      "elapsed": 53.014999999897555,
+      "nodes": [
+        "node_C01S01",
+        "node_C01S02",
+        "node_C01S03",
+        "node_C01S04",
+        "node_C01S05",
+        "node_C01S06",
+        "node_C02S01",
+        "node_C02S02",
+        "node_C02S03",
+        "node_C02S04",
+        "node_C02S05",
+        "node_C02S06",
+        "node_C03S01",
+        "node_C03S02",
+        "node_C03S03",
+        "node_C03S04",
+        "node_C03S05",
+        "node_C04S01",
+        "node_C04S02",
+        "node_C04S03",
+        "node_C04S04",
+        "node_C04S05",
+        "node_C04S06",
+        "node_C05S01",
+        "node_C05S02",
+        "node_C05S03",
+        "node_C05S04",
+        "node_C05S05",
+        "node_C05S06",
+        "node_C05S07",
+        "node_C06S01",
+        "node_C06S02",
+        "node_C06S03",
+        "node_C06S04",
+        "node_C06S05",
+        "node_C06S05_opt1",
+        "node_C06S05_join",
+        "node_C06S06",
+        "node_C07S01",
+        "node_C07S02",
+        "node_C07S03",
+        "node_C07S04",
+        "node_C07S05",
+        "node_C08S01",
+        "node_C08S02",
+        "node_C08S03",
+        "node_C08S04",
+        "node_C08S05",
+        "node_C08S06",
+        "node_C08S07",
+        "node_C09S01",
+        "node_C09S02",
+        "node_C09S03",
+        "node_C09S04",
+        "node_C09S05",
+        "node_C09S06",
+        "node_C09S07",
+        "node_C10S01",
+        "node_C10S02",
+        "node_C10S03",
+        "node_C10S04",
+        "node_C10S05",
+        "node_C10S06",
+        "node_C10S07",
+        "node_C11S01",
+        "node_C11S02",
+        "node_C11S03",
+        "node_C11S04",
+        "node_C11S05",
+        "node_C11S06",
+        "node_C11S07",
+        "node_C12S01",
+        "node_C12S02",
+        "node_C12S03",
+        "node_C12S04",
+        "node_C12S05",
+        "node_C12S06",
+        "node_ERS01",
+        "node_ERS02",
+        "node_ESS01",
+        "node_ECS01",
+        "node_ECS02",
+        "node_ECS03",
+        "node_ECS04",
+        "node_ECS05"
+      ],
+      "unique_pages": 2473,
+      "choices": [
+        "わたしも",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "うちに寄ってって"
+      ],
+      "ends": [
+        "story_end_c.rpy"
+      ],
+      "missing_nodes": [],
+      "unlocked": true,
+      "status": "PASS"
+    },
+    {
+      "route": "D",
+      "reread": false,
+      "elapsed": 53.01600000006147,
+      "nodes": [
+        "node_C01S01",
+        "node_C01S02",
+        "node_C01S03",
+        "node_C01S04",
+        "node_C01S05",
+        "node_C01S06",
+        "node_C02S01",
+        "node_C02S02",
+        "node_C02S03",
+        "node_C02S04",
+        "node_C02S05",
+        "node_C02S06",
+        "node_C03S01",
+        "node_C03S02",
+        "node_C03S03",
+        "node_C03S04",
+        "node_C03S05",
+        "node_C04S01",
+        "node_C04S02",
+        "node_C04S03",
+        "node_C04S04",
+        "node_C04S05",
+        "node_C04S06",
+        "node_C05S01",
+        "node_C05S02",
+        "node_C05S03",
+        "node_C05S04",
+        "node_C05S05",
+        "node_C05S06",
+        "node_C05S07",
+        "node_C06S01",
+        "node_C06S02",
+        "node_C06S03",
+        "node_C06S04",
+        "node_C06S05",
+        "node_C06S05_opt2",
+        "node_C06S05_join",
+        "node_C06S06",
+        "node_C07S01",
+        "node_C07S02",
+        "node_C07S03",
+        "node_C07S04",
+        "node_C07S05",
+        "node_C08S01",
+        "node_C08S02",
+        "node_C08S03",
+        "node_C08S04",
+        "node_C08S05",
+        "node_C08S06",
+        "node_C08S07",
+        "node_C09S01",
+        "node_C09S02",
+        "node_C09S03",
+        "node_C09S04",
+        "node_C09S05",
+        "node_C09S06",
+        "node_C09S07",
+        "node_C10S01",
+        "node_C10S02",
+        "node_C10S03",
+        "node_C10S04",
+        "node_C10S05",
+        "node_C10S06",
+        "node_C10S07",
+        "node_C11S01",
+        "node_C11S02",
+        "node_C11S03",
+        "node_C11S04",
+        "node_C11S05",
+        "node_C11S06",
+        "node_C11S07",
+        "node_C12S01",
+        "node_C12S02",
+        "node_C12S03",
+        "node_C12S04",
+        "node_C12S05",
+        "node_C12S06",
+        "node_ERS01",
+        "node_ERS02",
+        "node_ESS01",
+        "node_EDS01",
+        "node_EDS02",
+        "node_EDS03",
+        "node_EDS04",
+        "node_EDS05"
+      ],
+      "unique_pages": 2481,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "透花、もうひとつ聞いて"
+      ],
+      "ends": [
+        "story_end_d.rpy"
+      ],
+      "missing_nodes": [],
+      "unlocked": true,
+      "status": "PASS"
+    },
+    {
+      "route": "A",
+      "reread": true,
+      "elapsed": 123.85899999993853,
+      "nodes": [
+        "node_C01S01",
+        "node_C01S02",
+        "node_C01S03",
+        "node_C01S04",
+        "node_C01S05",
+        "node_C01S06",
+        "node_C02S01",
+        "node_C02S02",
+        "node_C02S03",
+        "node_C02S04",
+        "node_C02S05",
+        "node_C02S06",
+        "node_C03S01",
+        "node_C03S02",
+        "node_C03S03",
+        "node_C03S04",
+        "node_C03S05",
+        "node_C04S01",
+        "node_C04S02",
+        "node_C04S03",
+        "node_C04S04",
+        "node_C04S05",
+        "node_C04S06",
+        "node_C05S01",
+        "node_C05S02",
+        "node_C05S03",
+        "node_C05S04",
+        "node_C05S05",
+        "node_C05S06",
+        "node_C05S07",
+        "node_C06S01",
+        "node_C06S02",
+        "node_C06S03",
+        "node_C06S04",
+        "node_C06S05",
+        "node_C06S05_opt1",
+        "node_C06S05_join",
+        "node_C06S06",
+        "node_C07S01",
+        "node_C07S02",
+        "node_C07S03",
+        "node_C07S04",
+        "node_C07S05",
+        "node_C08S01",
+        "node_C08S02",
+        "node_C08S03",
+        "node_C08S04",
+        "node_C08S05",
+        "node_C08S06",
+        "node_C08S07",
+        "node_C09S01",
+        "node_C09S02",
+        "node_C09S03",
+        "node_C09S04",
+        "node_C09S05",
+        "node_C09S06",
+        "node_C09S07",
+        "node_C10S01",
+        "node_C10S02",
+        "node_C10S03",
+        "node_C10S04",
+        "node_C10S05",
+        "node_C10S06",
+        "node_C10S07",
+        "node_C11S01",
+        "node_C11S02",
+        "node_C11S03",
+        "node_C11S04",
+        "node_C11S05",
+        "node_C11S06",
+        "node_C11S07",
+        "node_C12S01",
+        "node_C12S02",
+        "node_C12S03",
+        "node_C12S04",
+        "node_C12S05",
+        "node_C12S06",
+        "node_EAS01",
+        "node_EAS02",
+        "node_EAS03",
+        "node_EAS04"
+      ],
+      "unique_pages": 2330,
+      "choices": [
+        "わたしも",
+        "あの飴、買いに行こう"
+      ],
+      "ends": [
+        "story_end_a.rpy"
+      ],
+      "missing_nodes": [],
+      "unlocked": true,
+      "status": "PASS"
+    },
+    {
+      "route": "B",
+      "reread": true,
+      "elapsed": 48.187000000150874,
+      "nodes": [
+        "node_C01S01",
+        "node_C01S02",
+        "node_C01S03",
+        "node_C01S04",
+        "node_C01S05",
+        "node_C01S06",
+        "node_C02S01",
+        "node_C02S02",
+        "node_C02S03",
+        "node_C02S04",
+        "node_C02S05",
+        "node_C02S06",
+        "node_C03S01",
+        "node_C03S02",
+        "node_C03S03",
+        "node_C03S04",
+        "node_C03S05",
+        "node_C04S01",
+        "node_C04S02",
+        "node_C04S03",
+        "node_C04S04",
+        "node_C04S05",
+        "node_C04S06",
+        "node_C05S01",
+        "node_C05S02",
+        "node_C05S03",
+        "node_C05S04",
+        "node_C05S05",
+        "node_C05S06",
+        "node_C05S07",
+        "node_C06S01",
+        "node_C06S02",
+        "node_C06S03",
+        "node_C06S04",
+        "node_C06S05",
+        "node_C06S05_opt2",
+        "node_C06S05_join",
+        "node_C06S06",
+        "node_C07S01",
+        "node_C07S02",
+        "node_C07S03",
+        "node_C07S04",
+        "node_C07S05",
+        "node_C08S01",
+        "node_C08S02",
+        "node_C08S03",
+        "node_C08S04",
+        "node_C08S05",
+        "node_C08S06",
+        "node_C08S07",
+        "node_C09S01",
+        "node_C09S02",
+        "node_C09S03",
+        "node_C09S04",
+        "node_C09S05",
+        "node_C09S06",
+        "node_C09S07",
+        "node_C10S01",
+        "node_C10S02",
+        "node_C10S03",
+        "node_C10S04",
+        "node_C10S05",
+        "node_C10S06",
+        "node_C10S07",
+        "node_C11S01",
+        "node_C11S02",
+        "node_C11S03",
+        "node_C11S04",
+        "node_C11S05",
+        "node_C11S06",
+        "node_C11S07",
+        "node_C12S01",
+        "node_C12S02",
+        "node_C12S03",
+        "node_C12S04",
+        "node_C12S05",
+        "node_C12S06",
+        "node_ERS01",
+        "node_ERS02",
+        "node_EBS01",
+        "node_EBS02",
+        "node_EBS03",
+        "node_EBS04"
+      ],
+      "unique_pages": 2374,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "今日はここまでにしていい？"
+      ],
+      "ends": [
+        "story_end_b.rpy"
+      ],
+      "missing_nodes": [],
+      "unlocked": true,
+      "status": "PASS"
+    },
+    {
+      "route": "C",
+      "reread": true,
+      "elapsed": 50.75,
+      "nodes": [
+        "node_C01S01",
+        "node_C01S02",
+        "node_C01S03",
+        "node_C01S04",
+        "node_C01S05",
+        "node_C01S06",
+        "node_C02S01",
+        "node_C02S02",
+        "node_C02S03",
+        "node_C02S04",
+        "node_C02S05",
+        "node_C02S06",
+        "node_C03S01",
+        "node_C03S02",
+        "node_C03S03",
+        "node_C03S04",
+        "node_C03S05",
+        "node_C04S01",
+        "node_C04S02",
+        "node_C04S03",
+        "node_C04S04",
+        "node_C04S05",
+        "node_C04S06",
+        "node_C05S01",
+        "node_C05S02",
+        "node_C05S03",
+        "node_C05S04",
+        "node_C05S05",
+        "node_C05S06",
+        "node_C05S07",
+        "node_C06S01",
+        "node_C06S02",
+        "node_C06S03",
+        "node_C06S04",
+        "node_C06S05",
+        "node_C06S05_opt1",
+        "node_C06S05_join",
+        "node_C06S06",
+        "node_C07S01",
+        "node_C07S02",
+        "node_C07S03",
+        "node_C07S04",
+        "node_C07S05",
+        "node_C08S01",
+        "node_C08S02",
+        "node_C08S03",
+        "node_C08S04",
+        "node_C08S05",
+        "node_C08S06",
+        "node_C08S07",
+        "node_C09S01",
+        "node_C09S02",
+        "node_C09S03",
+        "node_C09S04",
+        "node_C09S05",
+        "node_C09S06",
+        "node_C09S07",
+        "node_C10S01",
+        "node_C10S02",
+        "node_C10S03",
+        "node_C10S04",
+        "node_C10S05",
+        "node_C10S06",
+        "node_C10S07",
+        "node_C11S01",
+        "node_C11S02",
+        "node_C11S03",
+        "node_C11S04",
+        "node_C11S05",
+        "node_C11S06",
+        "node_C11S07",
+        "node_C12S01",
+        "node_C12S02",
+        "node_C12S03",
+        "node_C12S04",
+        "node_C12S05",
+        "node_C12S06",
+        "node_ERS01",
+        "node_ERS02",
+        "node_ESS01",
+        "node_ECS01",
+        "node_ECS02",
+        "node_ECS03",
+        "node_ECS04",
+        "node_ECS05"
+      ],
+      "unique_pages": 2473,
+      "choices": [
+        "わたしも",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "うちに寄ってって"
+      ],
+      "ends": [
+        "story_end_c.rpy"
+      ],
+      "missing_nodes": [],
+      "unlocked": true,
+      "status": "PASS"
+    },
+    {
+      "route": "D",
+      "reread": true,
+      "elapsed": 51.95299999997951,
+      "nodes": [
+        "node_C01S01",
+        "node_C01S02",
+        "node_C01S03",
+        "node_C01S04",
+        "node_C01S05",
+        "node_C01S06",
+        "node_C02S01",
+        "node_C02S02",
+        "node_C02S03",
+        "node_C02S04",
+        "node_C02S05",
+        "node_C02S06",
+        "node_C03S01",
+        "node_C03S02",
+        "node_C03S03",
+        "node_C03S04",
+        "node_C03S05",
+        "node_C04S01",
+        "node_C04S02",
+        "node_C04S03",
+        "node_C04S04",
+        "node_C04S05",
+        "node_C04S06",
+        "node_C05S01",
+        "node_C05S02",
+        "node_C05S03",
+        "node_C05S04",
+        "node_C05S05",
+        "node_C05S06",
+        "node_C05S07",
+        "node_C06S01",
+        "node_C06S02",
+        "node_C06S03",
+        "node_C06S04",
+        "node_C06S05",
+        "node_C06S05_opt2",
+        "node_C06S05_join",
+        "node_C06S06",
+        "node_C07S01",
+        "node_C07S02",
+        "node_C07S03",
+        "node_C07S04",
+        "node_C07S05",
+        "node_C08S01",
+        "node_C08S02",
+        "node_C08S03",
+        "node_C08S04",
+        "node_C08S05",
+        "node_C08S06",
+        "node_C08S07",
+        "node_C09S01",
+        "node_C09S02",
+        "node_C09S03",
+        "node_C09S04",
+        "node_C09S05",
+        "node_C09S06",
+        "node_C09S07",
+        "node_C10S01",
+        "node_C10S02",
+        "node_C10S03",
+        "node_C10S04",
+        "node_C10S05",
+        "node_C10S06",
+        "node_C10S07",
+        "node_C11S01",
+        "node_C11S02",
+        "node_C11S03",
+        "node_C11S04",
+        "node_C11S05",
+        "node_C11S06",
+        "node_C11S07",
+        "node_C12S01",
+        "node_C12S02",
+        "node_C12S03",
+        "node_C12S04",
+        "node_C12S05",
+        "node_C12S06",
+        "node_ERS01",
+        "node_ERS02",
+        "node_ESS01",
+        "node_EDS01",
+        "node_EDS02",
+        "node_EDS03",
+        "node_EDS04",
+        "node_EDS05"
+      ],
+      "unique_pages": 2481,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "透花、もうひとつ聞いて"
+      ],
+      "ends": [
+        "story_end_d.rpy"
+      ],
+      "missing_nodes": [],
+      "unlocked": true,
+      "status": "PASS"
+    }
+  ],
+  "captures": [
+    {
+      "file": "first/001-node_C01S01.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C01S01",
+      "tags": [
+        "cg_bridge_hello__0"
+      ],
+      "anchors": [],
+      "source": "story_ch01.rpy",
+      "line": 34,
+      "part": 0,
+      "text": "「おはよう」"
+    },
+    {
+      "file": "first/002-node_C01S02.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C01S02",
+      "tags": [
+        "cg_seat_intro__0"
+      ],
+      "anchors": [],
+      "source": "story_ch01.rpy",
+      "line": 64,
+      "part": 0,
+      "text": "「透花です。透き通るに、お花の花」"
+    },
+    {
+      "file": "first/003-node_C01S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C01S04",
+      "tags": [
+        "cg_child_name__0"
+      ],
+      "anchors": [],
+      "source": "story_ch01.rpy",
+      "line": 130,
+      "part": 0,
+      "text": "小学一年の教室で、わたしには一つ自慢があった。ひらがなだけで書いてある名札より、漢字のほうがいくつか先に読めた。"
+    },
+    {
+      "file": "first/004-node_C01S05.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C01S05",
+      "tags": [
+        "cg_test_dog__0"
+      ],
+      "anchors": [],
+      "source": "story_ch01.rpy",
+      "line": 177,
+      "part": 0,
+      "text": "翌週、小テストの答え合わせをした。透花さんが自分の答案をわたしのほうへ二センチほどずらした。余白に細長いものが描いてあった。体のわりに脚が妙に長く、間違えた計算を消した線をくちばしにくわえていた。"
+    },
+    {
+      "file": "first/005-node_C01S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C01S06",
+      "tags": [
+        "cg_wire__0"
+      ],
+      "anchors": [],
+      "source": "story_ch01.rpy",
+      "line": 219,
+      "part": 0,
+      "text": "橋の手前で何かが足元から飛んだ。驚いて見上げると、鳥が電線と電線の間を、落ちるような速さで横切った。あれなら透花さんが描いたのより脚が短い、と思った。飛んでいる鳥の脚なんか、ほんとうは見えもしなかったのに。"
+    },
+    {
+      "file": "first/006-node_C01S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C01S06",
+      "tags": [
+        "cg_wire__1a"
+      ],
+      "anchors": [],
+      "source": "story_ch01.rpy",
+      "line": 228,
+      "part": 0,
+      "text": "二本の電線のあいだだけ、空が青かった。"
+    },
+    {
+      "file": "first/007-node_C02S03.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C02S03",
+      "tags": [
+        "cg_river_stone__1a"
+      ],
+      "anchors": [],
+      "source": "story_ch02.rpy",
+      "line": 93,
+      "part": 0,
+      "text": "帰り道の途中で透花さんはほんとうに石を拾った。きれいな石ではなかった。親指でつまむと半分隠れる、箸置きにすると転がりそうな形だった。"
+    },
+    {
+      "file": "first/008-node_C02S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C02S04",
+      "tags": [
+        "cg_rabbit__1a"
+      ],
+      "anchors": [],
+      "source": "story_ch02.rpy",
+      "line": 139,
+      "part": 0,
+      "text": "肩のすぐ上から「あ」と声がした。"
+    },
+    {
+      "file": "first/009-node_C02S05.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C02S05",
+      "tags": [
+        "cg_child_drain__0"
+      ],
+      "anchors": [],
+      "source": "story_ch02.rpy",
+      "line": 190,
+      "part": 0,
+      "text": "小学校の帰り道には、ハナちゃんと二人で一つずつ、道に落ちているものに名前をつける遊びをした。わたしはどんどんつけて、ハナちゃんはたまにしか名づけなかった。川の橋の手前に歯が一つ欠けた側溝のふたがあって、わたしが「おばあちゃんの歯」と言ったら、ハナちゃんは「子供の歯だよ」と言った。これから生えてくるんだと言った。二人で毎日見に行った。とうとう生えてこなかった。わたしは数えて途中で飽きたけれど、あの子はまだ覚えていたかもしれない。"
+    },
+    {
+      "file": "first/010-node_C02S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C02S06",
+      "tags": [
+        "cg_stone_pot__1a"
+      ],
+      "anchors": [],
+      "source": "story_ch02.rpy",
+      "line": 232,
+      "part": 0,
+      "text": "スマホを出して見せてくれた。玄関の植木鉢の下。歪んだ鉢皿の端に小さな石がきっちり挟まって、ぐらぐらしなくなっていた。拡大した写真の隅に、植木の名札があった。花が咲いたらそれも見せてもらおうと思った。"
+    },
+    {
+      "file": "first/011-node_C03S01.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C03S01",
+      "tags": [
+        "cg_ballot_box__1a"
+      ],
+      "anchors": [],
+      "source": "story_ch03.rpy",
+      "line": 9,
+      "part": 0,
+      "text": "くじ引きの箱を作ったのはわたしだった。倉庫に余っていたコピー用紙の空き箱に、腕を通せるくらいの穴を開ける。大きく開けすぎると次の人が番号を覗けるし、小さすぎると拳が抜けなくなる。透花さんが試しに手を入れ、中で何かを握った。"
+    },
+    {
+      "file": "first/012-node_C03S02.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C03S02",
+      "tags": [
+        "cg_hippo__1a"
+      ],
+      "anchors": [],
+      "source": "story_ch03.rpy",
+      "line": 48,
+      "part": 0,
+      "text": "新しい右隣は、消しゴムをしまう人だった。白い厚紙のケースに消しゴムをしまって、その上から小さな巾着の紐をきっちり結ぶ。休み時間に入るたびに結ぶので、一時間に一度、結び目をほどく用事がある。"
+    },
+    {
+      "file": "first/013-node_C03S02.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C03S02",
+      "tags": [
+        "cg_river_view__1b"
+      ],
+      "anchors": [],
+      "source": "story_ch03.rpy",
+      "line": 80,
+      "part": 0,
+      "text": "ずっと遠くの、水のひらくところが青かった。銀紙のように眩しくて、その奥から、小さな波ごとに青がほどけては沈んだ。橋の空で見た色を、ならべてもう一度見たいと思った。似ていたはずなのに、こんなふうに手前から向こうへ深くなる感じは、あの空にはなかった。"
+    },
+    {
+      "file": "first/014-node_C03S03.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C03S03",
+      "tags": [
+        "cg_wrong_umbrella__1b"
+      ],
+      "anchors": [],
+      "source": "story_ch03.rpy",
+      "line": 108,
+      "part": 0,
+      "text": "「ん？　どうしたの？」"
+    },
+    {
+      "file": "first/015-node_C03S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C03S04",
+      "tags": [
+        "cg_erase_tag__1b"
+      ],
+      "anchors": [],
+      "source": "story_ch03.rpy",
+      "line": 189,
+      "part": 0,
+      "text": "貸した消しゴムは、次の日のお昼、ケースに小さな字で「とうかです」と書いた付箋を貼られて戻ってきた。捨てるタイミングがわからなかった。わたしは四つ折りの紙を筆箱から出して、その内側に貼った。"
+    },
+    {
+      "file": "first/016-node_C04S01.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C04S01",
+      "tags": [
+        "cg_market_flyer__1b"
+      ],
+      "anchors": [],
+      "source": "story_ch04.rpy",
+      "line": 24,
+      "part": 0,
+      "text": "「あ、それ捨てるんですか」"
+    },
+    {
+      "file": "first/017-node_C04S05.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C04S05",
+      "tags": [
+        "cg_candy_turn__1b"
+      ],
+      "anchors": [],
+      "source": "story_ch04.rpy",
+      "line": 153,
+      "part": 0,
+      "text": "「透花、これ見て」"
+    },
+    {
+      "file": "first/018-node_C04S05.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C04S05",
+      "tags": [
+        "cg_bird_candy__1c"
+      ],
+      "anchors": [],
+      "source": "story_ch04.rpy",
+      "line": 162,
+      "part": 0,
+      "text": "五羽が一列で、少しずつわたしに背を向けるように並べてあった。一羽だけ、くちばしの先が曲がっていた。欠けた面が透けて、その奥にぽつんと小さな、煮詰めた蜜のような色があった。わたしが手をかざすと薄暗くなって、それでも消えなかった。"
+    },
+    {
+      "file": "first/019-node_C04S05.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C04S05",
+      "tags": [
+        "cg_candy_fingers__1c"
+      ],
+      "anchors": [],
+      "source": "story_ch04.rpy",
+      "line": 183,
+      "part": 0,
+      "text": "わたしはせまい路地の真ん中で透花の右隣に立った。陽に当ててみた。曲がった先が透けて、蜜色が少し薄まって、ふくらんだ面にもう一滴ごく浅く広がった。指で持ち上げるぶんには、指のほうはずっといつもと同じで、色が見えたところと見えないところが並んでそこにあった。"
+    },
+    {
+      "file": "first/020-node_C04S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C04S06",
+      "tags": [
+        "cg_train_shoulder__1c"
+      ],
+      "anchors": [],
+      "source": "story_ch04.rpy",
+      "line": 223,
+      "part": 0,
+      "text": "車窓の外に、もう刈られた麦畑があった。平らに走る畑の向こうで、川の水面にだけ空の青がところどころ滑った。電柱が立つたびに細い影が座席を横切った。二つの駅を通り過ぎた。触れているところが汗ばんでも、二人とも同じ姿勢を直さなかった。"
+    },
+    {
+      "file": "first/021-node_C05S02.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C05S02",
+      "tags": [
+        "cg_obi__1c"
+      ],
+      "anchors": [],
+      "source": "story_ch05.rpy",
+      "line": 46,
+      "part": 0,
+      "text": "一時間前、お母さんは正座して、スマホで浴衣の結び方の動画を見ていた。何かの授業みたいだった。"
+    },
+    {
+      "file": "first/022-node_C05S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C05S04",
+      "tags": [
+        "cg_lost__1c"
+      ],
+      "anchors": [],
+      "source": "story_ch05.rpy",
+      "line": 115,
+      "part": 0,
+      "text": "人の流れが変わったのは、透花が立ってすぐのことだった。仮設の柵を運ぶ人が来て、ここはコーンの内側にするから、すみません、と言われた。自分の座っていたところに大きな支柱が入った。向こうへ行くにも引き返すにも、人数が膨れてくる時間だった。"
+    },
+    {
+      "file": "first/023-node_C05S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C05S06",
+      "tags": [
+        "cg_hands__1c"
+      ],
+      "anchors": [
+        0
+      ],
+      "source": "story_ch05.rpy",
+      "line": 215,
+      "part": 0,
+      "text": "指を入れた。両方の手がくっついて、もう一度ぎゅっとしたのは、どちらかわからなかった。わたしは歩きだすまで思ったより長くそこにいた。歩きだすときの小さい動きで、指の根元の、昼に日を受けたところと風車の棒の陰だったところのあいだへ、行灯の明かりが入った。"
+    },
+    {
+      "file": "first/024-node_C05S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C05S06",
+      "tags": [
+        "cg_hands__2"
+      ],
+      "anchors": [
+        1
+      ],
+      "source": "story_ch05.rpy",
+      "line": 224,
+      "part": 0,
+      "text": "透花の指に色があった。親指の根元の少し奥、熱の残っていたところから、いま握り直したわたしの指に添って。空や川やお菓子に見つけたときより、目に近づけないで見たかった。何か言ってここで立ち止まれば、この人の手とわたしの手が、いいものを見るために一度離れるかもしれなかった。"
+    },
+    {
+      "file": "first/025-node_C05S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C05S06",
+      "tags": [
+        "cg_hands__2"
+      ],
+      "anchors": [
+        2
+      ],
+      "source": "story_ch05.rpy",
+      "line": 225,
+      "part": 0,
+      "text": "顔の前に上げなくても、足と同じ速さで揺れているところで、それは透花の肌の色だった。歩くたび、指の根元から、重ねた手の縁を伝うように色が広がった。指の間に見える肌も、揺れる手の甲も、同じ色になっていく。行灯から遠ざかっても、その色は消えなかった。"
+    },
+    {
+      "file": "first/026-node_C05S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C05S06",
+      "tags": [
+        "cg_hands__2"
+      ],
+      "anchors": [
+        3
+      ],
+      "source": "story_ch05.rpy",
+      "line": 225,
+      "part": 1,
+      "text": "一歩ごとに手と手とのあいだに光が入り、また合わさる。閉じても熱はそこにあった。わたしの小指の爪のきわを、向こうの人差し指の柔らかいところがときどき擦った。"
+    },
+    {
+      "file": "first/027-node_C05S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C05S06",
+      "tags": [
+        "cg_hands__2"
+      ],
+      "anchors": [],
+      "source": "story_ch05.rpy",
+      "line": 226,
+      "part": 0,
+      "text": "川のほうで最後の花火が上がった。振り返ると手の甲を動かしてしまう。音だけが来て、建物の壁にとても大きな花が空から落ちてきたような明かりが映った。わたしの隣で、透花もその壁を見ていた。"
+    },
+    {
+      "file": "first/028-node_C05S07.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C05S07",
+      "tags": [
+        "bg_station__2"
+      ],
+      "anchors": [
+        4
+      ],
+      "source": "story_ch05.rpy",
+      "line": 239,
+      "part": 0,
+      "text": "駅で手を離した。二人とも切符を持っていないので、改札を通るにはそれぞれ籠か巾着からカードを出すしかなかった。つまらない理由だった。そのまま改札に並んでいる間、わたしはさっきまで人がいたところに、硬いカードの角をくいこませて持った。"
+    },
+    {
+      "file": "first/029-node_C06S03.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C06S03",
+      "tags": [
+        "cg_table_drink__2"
+      ],
+      "anchors": [],
+      "source": "story_ch06.rpy",
+      "line": 95,
+      "part": 0,
+      "text": "「ありがと、透花」"
+    },
+    {
+      "file": "first/030-node_C06S03.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C06S03",
+      "tags": [
+        "cg_ear_blush__2"
+      ],
+      "anchors": [
+        12
+      ],
+      "source": "story_ch06.rpy",
+      "line": 104,
+      "part": 0,
+      "text": "机に近づいた耳の端に、赤いところがあった。わたしはボトルを持つ指と、そこを見比べた。髪はまだ、いつもの墨の濃さだった。"
+    },
+    {
+      "file": "first/031-node_C06S03.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C06S03",
+      "tags": [
+        "cg_ear_blush__2"
+      ],
+      "anchors": [],
+      "source": "story_ch06.rpy",
+      "line": 105,
+      "part": 0,
+      "text": "透花が耳に髪をかけようとして、途中でやめた。指が耳のふちに触れ、そこだけ色が重なった。暑いのだろうか。さっきまでそんなふうだったか、思い出せなかった。"
+    },
+    {
+      "file": "first/032-node_C06S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C06S04",
+      "tags": [
+        "bg_cafe__2"
+      ],
+      "anchors": [
+        13
+      ],
+      "source": "story_ch06.rpy",
+      "line": 124,
+      "part": 0,
+      "text": "文化祭当日、わたしの四番は子供に人気があった。屋根が低いので、テーブルに顎をのせると煙突の上から覗けるらしい。交代で片手を顔の横に添え、側面に開けた飾り穴を覗いていた。わたしも真似してみたら、向こう側の椅子の背だけが無駄に立派に見えた。"
+    },
+    {
+      "file": "first/033-node_C06S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C06S06",
+      "tags": [
+        "cg_wet_shoes__2"
+      ],
+      "anchors": [],
+      "source": "story_ch06.rpy",
+      "line": 236,
+      "part": 0,
+      "text": "下駄箱の上の古新聞は、うちで揚げ物をした日は減るのが早い。今日は野球の結果をまとめた紙しか残っていなかった。見てもちっともわからない成績を丸めて、足のいちばん奥まで押し込んだ。電話は、玄関で鳴った。"
+    },
+    {
+      "file": "first/034-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "bg_field__2"
+      ],
+      "anchors": [
+        14
+      ],
+      "source": "story_ch07.rpy",
+      "line": 118,
+      "part": 0,
+      "text": "「なに、澄ちゃん。撮れた？」"
+    },
+    {
+      "file": "first/035-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_sleeve_find__2"
+      ],
+      "anchors": [
+        15
+      ],
+      "source": "story_ch07.rpy",
+      "line": 119,
+      "part": 0,
+      "text": "その返事で、伸ばしかけた手の行き先が決まった。袖をつまんで、みんなのいるほうへ引いた。透花は鞄を机に置いたまま、ついてきた。"
+    },
+    {
+      "file": "first/036-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_sleeve_find__2"
+      ],
+      "anchors": [],
+      "source": "story_ch07.rpy",
+      "line": 120,
+      "part": 0,
+      "text": "「透花、そっちに立って」"
+    },
+    {
+      "file": "first/037-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "bg_field__2"
+      ],
+      "anchors": [
+        16
+      ],
+      "source": "story_ch07.rpy",
+      "line": 123,
+      "part": 0,
+      "text": "透花がポケットからスマホを出した。わたしは袖を離して、それを受け取った。"
+    },
+    {
+      "file": "first/038-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__2"
+      ],
+      "anchors": [],
+      "source": "story_ch07.rpy",
+      "line": 147,
+      "part": 0,
+      "text": "「わたしが持ってたいから」"
+    },
+    {
+      "file": "first/039-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__2"
+      ],
+      "anchors": [
+        5
+      ],
+      "source": "story_ch07.rpy",
+      "line": 150,
+      "part": 0,
+      "text": "風が一房だけ、耳のところにかけた髪を持っていった。"
+    },
+    {
+      "file": "first/040-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__3"
+      ],
+      "anchors": [
+        6,
+        7
+      ],
+      "source": "story_ch07.rpy",
+      "line": 159,
+      "part": 0,
+      "text": "目の前を知らない色が通る。上のほうは深いのに、毛先だけが夕日の端を透かしてまるく光った。栗を茹でた皮を、お母さんがざるへあけたときの、まだ乾ききらない外側。わたしは秋の匂いを先に思い出し、それから栗色という言葉を見つけた。風に戻った一房の色を、つながった髪の根元まで目で追った。"
+    },
+    {
+      "file": "first/041-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__3"
+      ],
+      "anchors": [
+        8
+      ],
+      "source": "story_ch07.rpy",
+      "line": 159,
+      "part": 1,
+      "text": "肩に落ちる束にも、その下の毛先にも、同じ栗色がゆっくり広がっていた。"
+    },
+    {
+      "file": "first/042-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__3"
+      ],
+      "anchors": [
+        9
+      ],
+      "source": "story_ch07.rpy",
+      "line": 160,
+      "part": 0,
+      "text": "気づいたらシャッターを押していた。ピンを手のひらに乗せたまま、その上に落ちかけた髪も画面に入っていた。逆光で肩は薄くほどけた。わたしの画面に、その子の顔はまだなかった。"
+    },
+    {
+      "file": "first/043-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__3"
+      ],
+      "anchors": [],
+      "source": "story_ch07.rpy",
+      "line": 161,
+      "part": 0,
+      "text": "「うまくいった？」"
+    },
+    {
+      "file": "first/044-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__3"
+      ],
+      "anchors": [
+        10
+      ],
+      "source": "story_ch07.rpy",
+      "line": 164,
+      "part": 0,
+      "text": "今の色がまた見えなくなるかどうか、わたしは首を傾けてしばらく目の前の髪を追った。雲が日を遮ると、深い部分と水で透かしたような部分が近づいた。日陰になった髪も、根元から毛先まで栗色のままだった。揺れるたびに濃さは変わっても、もう墨だけの束には戻らなかった。"
+    },
+    {
+      "file": "first/045-node_C07S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_screen_portrait__3"
+      ],
+      "anchors": [
+        11
+      ],
+      "source": "story_ch07.rpy",
+      "line": 174,
+      "part": 0,
+      "text": "その夕方、風呂上がりに画面を明るくして確認した。栗色はまだそこにいた。透花に送った。『すごい髪！　こんななってた？』とすぐに返信が来た。いつも人に写真を渡してたくさんお礼をもらっている人が、自分に届いた一枚にもこんなに早く返事をするのを、わたしは家で初めて知った。"
+    },
+    {
+      "file": "first/046-node_C08S01.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C08S01",
+      "tags": [
+        "cg_bath_print__3"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 9,
+      "part": 0,
+      "text": "放課後のわたしの机に、ひとの家の脱衣場が広がっていた。"
+    },
+    {
+      "file": "first/047-node_C08S03.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C08S03",
+      "tags": [
+        "cg_lattice__3"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 113,
+      "part": 0,
+      "text": "透花は小さく跳ねた。地面に踵が二度、ほとんど同時に当たった。そのあとカメラを構えて、でも撮らなかった。"
+    },
+    {
+      "file": "first/048-node_C08S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C08S06",
+      "tags": [
+        "cg_can_pause__3"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 222,
+      "part": 0,
+      "text": "「向こうはもう覚えてないと思う」"
+    },
+    {
+      "file": "first/049-node_C08S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C08S06",
+      "tags": [
+        "cg_can_reply__3"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 230,
+      "part": 0,
+      "text": "「何でもないよ」"
+    },
+    {
+      "file": "first/050-node_C08S07.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C08S07",
+      "tags": [
+        "cg_garden_plan__3"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 247,
+      "part": 0,
+      "text": "次の朝、写真が一枚来ていた。透花が昨夜描いた、あの庭の見取り図だった。真ん中に大きい塀。風車は練習問題だから描いていなかった。押し車のそばに軍手が一つと、蛇口が二つ。よく見たら、一つはひねるところだけ取れている。"
+    },
+    {
+      "file": "first/051-node_C08S07.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C08S07",
+      "tags": [
+        "cg_garden_joined__3"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 257,
+      "part": 0,
+      "text": "『いいよ。庭の右側はわたし。左は透花』"
+    },
+    {
+      "file": "first/052-node_C09S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C09S06",
+      "tags": [
+        "cg_gift__3"
+      ],
+      "anchors": [],
+      "source": "story_ch09.rpy",
+      "line": 197,
+      "part": 0,
+      "text": "風が冷えたので、二人で駅ビルの通路へ入った。ツリーの前がいっぱいなのに、奥の、配電盤が並んだ通路のベンチは一つも埋まっていなかった。透花は買い物袋を膝に置いて、お菓子を食べるよりずっと楽しそうに紙袋を鳴らした。"
+    },
+    {
+      "file": "first/053-node_C09S07.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C09S07",
+      "tags": [
+        "cg_glove__3"
+      ],
+      "anchors": [],
+      "source": "story_ch09.rpy",
+      "line": 248,
+      "part": 0,
+      "text": "透花は手袋をしたまま、裸になったわたしの手を自分の両手で挟んでくれた。それはそのままで、とてもあたたかかった。"
+    },
+    {
+      "file": "first/054-node_C10S03.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C10S03",
+      "tags": [
+        "cg_bento_jan__3"
+      ],
+      "anchors": [],
+      "source": "story_ch10.rpy",
+      "line": 57,
+      "part": 0,
+      "text": "弁当には、昆布をくるくる巻いて楊枝で留めたのが一つ入っていた。お正月の余りだ。正月の間じゅう見向きもしなかったものが、弁当に一つだけ入ると、押さえたほうの楊枝まで妙に立派に見える。"
+    },
+    {
+      "file": "first/055-node_C10S07.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C10S07",
+      "tags": [
+        "cg_bridge_ask__3"
+      ],
+      "anchors": [],
+      "source": "story_ch10.rpy",
+      "line": 218,
+      "part": 0,
+      "text": "「おはよう。早かった？」"
+    },
+    {
+      "file": "first/056-node_C10S07.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C10S07",
+      "tags": [
+        "cg_first_face__4"
+      ],
+      "anchors": [],
+      "source": "story_ch10.rpy",
+      "line": 254,
+      "part": 0,
+      "text": "片方の眉が少し高かった。高いほうの端だけがきつく寄って、もう片方は、どうしていいかわからないみたいにそこに残っていた。寒さで赤くなった鼻のすぐ下、唇を結んだ端に、小さな紙の繊維がついていた。風が来てそこだけが持ち上がった。"
+    },
+    {
+      "file": "first/057-node_C11S04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C11S04",
+      "tags": [
+        "cg_choco__4"
+      ],
+      "anchors": [],
+      "source": "story_ch11.rpy",
+      "line": 105,
+      "part": 0,
+      "text": "帰る前に机の横から鞄を引くと、薄い紙の擦れる音がした。"
+    },
+    {
+      "file": "first/058-node_C11S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C11S06",
+      "tags": [
+        "cg_solo__4"
+      ],
+      "anchors": [],
+      "source": "story_ch11.rpy",
+      "line": 170,
+      "part": 0,
+      "text": "昼前に降った雨が上がって、空いた机の木目の上を、窓枠とおんなじ形の影が少しずつ渡っていった。"
+    },
+    {
+      "file": "first/059-node_C11S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C11S06",
+      "tags": [
+        "cg_solo__5"
+      ],
+      "anchors": [],
+      "source": "story_ch11.rpy",
+      "line": 190,
+      "part": 0,
+      "text": "花の形をしたにんじんが、橙色だった。"
+    },
+    {
+      "file": "first/060-node_C12S05.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C12S05",
+      "tags": [
+        "cg_lunch_last__5"
+      ],
+      "anchors": [],
+      "source": "story_ch12.rpy",
+      "line": 145,
+      "part": 0,
+      "text": "「透花。一緒に食べよう」"
+    },
+    {
+      "file": "first/061-node_C12S06.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_C12S06",
+      "tags": [
+        "cg_book_march__5"
+      ],
+      "anchors": [],
+      "source": "story_ch12.rpy",
+      "line": 187,
+      "part": 0,
+      "text": "差し出された一冊の糸は栗色だった。わたしは手に取って光にかざした。春に外へ出ていてすっかり明るくなった透花の髪の、内側の少し濃いところに似ていた。"
+    },
+    {
+      "file": "first/062-node_EAS02.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_EAS02",
+      "tags": [
+        "cg_book_stamp__5"
+      ],
+      "anchors": [],
+      "source": "story_end_a.rpy",
+      "line": 73,
+      "part": 0,
+      "text": "おばあさんは後ろへ戻って、レシートの束の上から小さな四角い判を取った。茶色くなった朱肉にぐりぐりとして、ページの右下に押した。住所と店の名前、もう使う人のいなさそうな桁数の電話番号。かすれた店名の最後の一文字に、おばあさんはボールペンでひとつ丸を描いた。"
+    },
+    {
+      "file": "first/063-node_EAS03.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_EAS03",
+      "tags": [
+        "cg_again__5"
+      ],
+      "anchors": [],
+      "source": "story_end_a.rpy",
+      "line": 117,
+      "part": 0,
+      "text": "「透花、またね」"
+    },
+    {
+      "file": "first/064-node_EAS04.png",
+      "route": "A",
+      "reread": false,
+      "node": "node_EAS04",
+      "tags": [
+        "cg_child_drawing__5"
+      ],
+      "anchors": [],
+      "source": "story_end_a.rpy",
+      "line": 137,
+      "part": 0,
+      "text": "小さいとき、澄ちゃんがクレヨンで紙に描いた花は、茎から描き始めた。先生が「花びらは上からね」と言った次の週にも下から描いた。私が真似をしたら紙の上に花びらの入る場所がなくなって、澄ちゃんは自分の画用紙をその上に置いてくれた。二人で立ち上がって続きを描いた。あとで絵をはがしてもらうと、私のは茎しかなかった。あの茎がどこかにあるのなら、私は今でもそのままがいい。上がないから、そこにいてくれた子のことがよくわかる。"
+    },
+    {
+      "file": "first/065-node_ERS01.png",
+      "route": "B",
+      "reread": false,
+      "node": "node_ERS01",
+      "tags": [
+        "cg_hedge_book__5"
+      ],
+      "anchors": [],
+      "source": "story_end_r.rpy",
+      "line": 31,
+      "part": 0,
+      "text": "「二等、何だったか覚えてる？」"
+    },
+    {
+      "file": "first/066-node_ERS01.png",
+      "route": "B",
+      "reread": false,
+      "node": "node_ERS01",
+      "tags": [
+        "cg_whistle__5"
+      ],
+      "anchors": [],
+      "source": "story_end_r.rpy",
+      "line": 43,
+      "part": 0,
+      "text": "「水、入れて鳴らすんだよ。袋捨てちゃってたでしょう、説明、裏にあったのに。引っ越した先でお母さんが、お風呂で試してみようって言って」"
+    },
+    {
+      "file": "first/067-node_ERS02.png",
+      "route": "B",
+      "reread": false,
+      "node": "node_ERS02",
+      "tags": [
+        "cg_hedge_book__5"
+      ],
+      "anchors": [],
+      "source": "story_end_r.rpy",
+      "line": 57,
+      "part": 0,
+      "text": "ポケットの底で鍵の頭に指が当たった。うちに入る鍵は、四年生のときと鍵穴が同じだ。あの日ランドセルに入っていた小さな鍵を、いまはわたしの指がすっぽり隠す。それくらいの時間が、わたしにも、この人にも、同じだけ経ったのだった。"
+    },
+    {
+      "file": "first/068-node_ERS02.png",
+      "route": "B",
+      "reread": false,
+      "node": "node_ERS02",
+      "tags": [
+        "cg_hedge_reveal__5"
+      ],
+      "anchors": [],
+      "source": "story_end_r.rpy",
+      "line": 66,
+      "part": 0,
+      "text": "「ちがう。いつから、わたしだって知ってたの」"
+    },
+    {
+      "file": "first/069-node_EBS01.png",
+      "route": "B",
+      "reread": false,
+      "node": "node_EBS01",
+      "tags": [
+        "cg_hedge_book__5"
+      ],
+      "anchors": [],
+      "source": "story_end_b.rpy",
+      "line": 9,
+      "part": 0,
+      "text": "「今日はここまでにしていい？」"
+    },
+    {
+      "file": "first/070-node_EBS02.png",
+      "route": "B",
+      "reread": false,
+      "node": "node_EBS02",
+      "tags": [
+        "cg_scissors__5"
+      ],
+      "anchors": [],
+      "source": "story_end_b.rpy",
+      "line": 63,
+      "part": 0,
+      "text": "わたしは子供部屋の机からはさみを出して、通学用の筆箱に収めようとした。先がちょっと出る。紙で包んでテープを貼ったら、余計に大きくなった。小旅行の日に持っていく薬を入れる袋を空けて、そこに入れた。古くなった絆創膏が三枚出てきた。薄い紙がふくらんで、爪で押すとぺこんとへこんだ。"
+    },
+    {
+      "file": "first/071-node_EBS03.png",
+      "route": "B",
+      "reread": false,
+      "node": "node_EBS03",
+      "tags": [
+        "cg_binding__5"
+      ],
+      "anchors": [],
+      "source": "story_end_b.rpy",
+      "line": 114,
+      "part": 0,
+      "text": "紙を折るとき、端を揃えようと気張ったら真ん中に皺が寄った。折ったところから両側へ少しずつ擦ると、皺は隣へ逃げて、最後に端から外へ出た。二人で紙の目を調べて、糸穴を開けて、三つ並んだ穴の真ん中から針を通す。わたしはなぜか二度とも最初の穴へ戻ってきてしまい、紙の上に短い糸をくるくるまとった。"
+    },
+    {
+      "file": "first/072-node_EBS04.png",
+      "route": "B",
+      "reread": false,
+      "node": "node_EBS04",
+      "tags": [
+        "cg_binding__5"
+      ],
+      "anchors": [],
+      "source": "story_end_b.rpy",
+      "line": 140,
+      "part": 0,
+      "text": "席に戻ると、彼女は一冊を外結びにして、余っていた表紙をもう一枚選んでいた。二冊目を作って、好きなほうを私にくれるつもりだったらしい。先にそう言ってしまえば、私に選ばれるまでのあいだ、彼女が二冊を気に入って持っていられる時間が短くなる気がした。私は湯呑みを二つ、机に並べた。"
+    },
+    {
+      "file": "first/073-node_ESS01.png",
+      "route": "C",
+      "reread": false,
+      "node": "node_ESS01",
+      "tags": [
+        "cg_hedge_book__5"
+      ],
+      "anchors": [],
+      "source": "story_end_s.rpy",
+      "line": 9,
+      "part": 0,
+      "text": "「あの日、下まで行きたかった」"
+    },
+    {
+      "file": "first/074-node_ESS01.png",
+      "route": "C",
+      "reread": false,
+      "node": "node_ESS01",
+      "tags": [
+        "cg_embrace__5"
+      ],
+      "anchors": [],
+      "source": "story_end_s.rpy",
+      "line": 44,
+      "part": 0,
+      "text": "わたしは片方の手が空かずに、しばらく不自由な抱き方をした。持っていた冊子を膝から下に落としたら、両方の手が空いた。透花の首の後ろの短い毛に指が触れた。涙が耳のすぐ下、よく脈が打つところを通っていった。ぬれたのはどちらの涙かわからなかった。"
+    },
+    {
+      "file": "first/075-node_ECS01.png",
+      "route": "C",
+      "reread": false,
+      "node": "node_ECS01",
+      "tags": [
+        "cg_book_ground__5"
+      ],
+      "anchors": [],
+      "source": "story_end_c.rpy",
+      "line": 19,
+      "part": 0,
+      "text": "植え込みの縁から立って、二人でしゃがみ、一冊の本を拾った。ちょっとひしゃげた表紙なら辞書で押せばいい。袖で払ったら栗色の綴じ糸から細かい砂が出て、わたしの掌に三粒残った。"
+    },
+    {
+      "file": "first/076-node_ECS05.png",
+      "route": "C",
+      "reread": false,
+      "node": "node_ECS05",
+      "tags": [
+        "cg_touka_night__5"
+      ],
+      "anchors": [],
+      "source": "story_end_c.rpy",
+      "line": 197,
+      "part": 0,
+      "text": "スマホを開いた。昼から撮った写真を順々に送って、最後に空の画面を眺めた。明日もハナちゃんって呼んで、と打った。それ以上のことは打たなかった。"
+    },
+    {
+      "file": "first/077-node_EDS01.png",
+      "route": "D",
+      "reread": false,
+      "node": "node_EDS01",
+      "tags": [
+        "cg_confess__5"
+      ],
+      "anchors": [],
+      "source": "story_end_d.rpy",
+      "line": 28,
+      "part": 0,
+      "text": "「先のことまで、一緒に考えてもいい人になりたい。透花が好き。わたしと付き合ってほしい」"
+    },
+    {
+      "file": "first/078-node_EDS02.png",
+      "route": "D",
+      "reread": false,
+      "node": "node_EDS02",
+      "tags": [
+        "cg_cheek__5"
+      ],
+      "anchors": [],
+      "source": "story_end_d.rpy",
+      "line": 101,
+      "part": 0,
+      "text": "小さく笑ったあと、透花はわたしの右頬に片手を当てて、「ほっぺにキスしてもいい？」と聞き直した。"
+    },
+    {
+      "file": "first/079-node_EDS04.png",
+      "route": "D",
+      "reread": false,
+      "node": "node_EDS04",
+      "tags": [
+        "cg_lovers__5"
+      ],
+      "anchors": [],
+      "source": "story_end_d.rpy",
+      "line": 191,
+      "part": 0,
+      "text": "「ハナちゃん、これ見て」"
+    },
+    {
+      "file": "first/080-node_EDS05.png",
+      "route": "D",
+      "reread": false,
+      "node": "node_EDS05",
+      "tags": [
+        "cg_lovers__5"
+      ],
+      "anchors": [],
+      "source": "story_end_d.rpy",
+      "line": 215,
+      "part": 0,
+      "text": "あのとき「うさぎ？」と得意になって聞かなかったのは、澄ちゃんがちゃんと私のほうへ見せるまで、この肩に髪がかかっている感じを、この子にももうしばらく味わわせたかったからだ。私は昨日から少し、性格が悪くなった。"
+    },
+    {
+      "file": "full/081-node_C01S01.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C01S01",
+      "tags": [
+        "cg_bridge_hello__full"
+      ],
+      "anchors": [],
+      "source": "story_ch01.rpy",
+      "line": 34,
+      "part": 0,
+      "text": "「おはよう」"
+    },
+    {
+      "file": "full/082-node_C01S02.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C01S02",
+      "tags": [
+        "cg_seat_intro__full"
+      ],
+      "anchors": [],
+      "source": "story_ch01.rpy",
+      "line": 64,
+      "part": 0,
+      "text": "「透花です。透き通るに、お花の花」"
+    },
+    {
+      "file": "full/083-node_C01S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C01S04",
+      "tags": [
+        "cg_child_name__full"
+      ],
+      "anchors": [],
+      "source": "story_ch01.rpy",
+      "line": 130,
+      "part": 0,
+      "text": "小学一年の教室で、わたしには一つ自慢があった。ひらがなだけで書いてある名札より、漢字のほうがいくつか先に読めた。"
+    },
+    {
+      "file": "full/084-node_C01S05.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C01S05",
+      "tags": [
+        "cg_test_dog__full"
+      ],
+      "anchors": [],
+      "source": "story_ch01.rpy",
+      "line": 177,
+      "part": 0,
+      "text": "翌週、小テストの答え合わせをした。透花さんが自分の答案をわたしのほうへ二センチほどずらした。余白に細長いものが描いてあった。体のわりに脚が妙に長く、間違えた計算を消した線をくちばしにくわえていた。"
+    },
+    {
+      "file": "full/085-node_C01S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C01S06",
+      "tags": [
+        "cg_wire__full"
+      ],
+      "anchors": [],
+      "source": "story_ch01.rpy",
+      "line": 219,
+      "part": 0,
+      "text": "橋の手前で何かが足元から飛んだ。驚いて見上げると、鳥が電線と電線の間を、落ちるような速さで横切った。あれなら透花さんが描いたのより脚が短い、と思った。飛んでいる鳥の脚なんか、ほんとうは見えもしなかったのに。"
+    },
+    {
+      "file": "full/086-node_C02S03.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C02S03",
+      "tags": [
+        "cg_river_stone__full"
+      ],
+      "anchors": [],
+      "source": "story_ch02.rpy",
+      "line": 93,
+      "part": 0,
+      "text": "帰り道の途中で透花さんはほんとうに石を拾った。きれいな石ではなかった。親指でつまむと半分隠れる、箸置きにすると転がりそうな形だった。"
+    },
+    {
+      "file": "full/087-node_C02S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C02S04",
+      "tags": [
+        "cg_rabbit__full"
+      ],
+      "anchors": [],
+      "source": "story_ch02.rpy",
+      "line": 139,
+      "part": 0,
+      "text": "肩のすぐ上から「あ」と声がした。"
+    },
+    {
+      "file": "full/088-node_C02S05.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C02S05",
+      "tags": [
+        "cg_child_drain__full"
+      ],
+      "anchors": [],
+      "source": "story_ch02.rpy",
+      "line": 190,
+      "part": 0,
+      "text": "小学校の帰り道には、ハナちゃんと二人で一つずつ、道に落ちているものに名前をつける遊びをした。わたしはどんどんつけて、ハナちゃんはたまにしか名づけなかった。川の橋の手前に歯が一つ欠けた側溝のふたがあって、わたしが「おばあちゃんの歯」と言ったら、ハナちゃんは「子供の歯だよ」と言った。これから生えてくるんだと言った。二人で毎日見に行った。とうとう生えてこなかった。わたしは数えて途中で飽きたけれど、あの子はまだ覚えていたかもしれない。"
+    },
+    {
+      "file": "full/089-node_C02S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C02S06",
+      "tags": [
+        "cg_stone_pot__full"
+      ],
+      "anchors": [],
+      "source": "story_ch02.rpy",
+      "line": 232,
+      "part": 0,
+      "text": "スマホを出して見せてくれた。玄関の植木鉢の下。歪んだ鉢皿の端に小さな石がきっちり挟まって、ぐらぐらしなくなっていた。拡大した写真の隅に、植木の名札があった。花が咲いたらそれも見せてもらおうと思った。"
+    },
+    {
+      "file": "full/090-node_C03S01.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C03S01",
+      "tags": [
+        "cg_ballot_box__full"
+      ],
+      "anchors": [],
+      "source": "story_ch03.rpy",
+      "line": 9,
+      "part": 0,
+      "text": "くじ引きの箱を作ったのはわたしだった。倉庫に余っていたコピー用紙の空き箱に、腕を通せるくらいの穴を開ける。大きく開けすぎると次の人が番号を覗けるし、小さすぎると拳が抜けなくなる。透花さんが試しに手を入れ、中で何かを握った。"
+    },
+    {
+      "file": "full/091-node_C03S02.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C03S02",
+      "tags": [
+        "cg_hippo__full"
+      ],
+      "anchors": [],
+      "source": "story_ch03.rpy",
+      "line": 48,
+      "part": 0,
+      "text": "新しい右隣は、消しゴムをしまう人だった。白い厚紙のケースに消しゴムをしまって、その上から小さな巾着の紐をきっちり結ぶ。休み時間に入るたびに結ぶので、一時間に一度、結び目をほどく用事がある。"
+    },
+    {
+      "file": "full/092-node_C03S02.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C03S02",
+      "tags": [
+        "cg_river_view__full"
+      ],
+      "anchors": [],
+      "source": "story_ch03.rpy",
+      "line": 80,
+      "part": 0,
+      "text": "ずっと遠くの、水のひらくところが青かった。銀紙のように眩しくて、その奥から、小さな波ごとに青がほどけては沈んだ。橋の空で見た色を、ならべてもう一度見たいと思った。似ていたはずなのに、こんなふうに手前から向こうへ深くなる感じは、あの空にはなかった。"
+    },
+    {
+      "file": "full/093-node_C03S03.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C03S03",
+      "tags": [
+        "cg_wrong_umbrella__full"
+      ],
+      "anchors": [],
+      "source": "story_ch03.rpy",
+      "line": 108,
+      "part": 0,
+      "text": "「ん？　どうしたの？」"
+    },
+    {
+      "file": "full/094-node_C03S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C03S04",
+      "tags": [
+        "cg_erase_tag__full"
+      ],
+      "anchors": [],
+      "source": "story_ch03.rpy",
+      "line": 189,
+      "part": 0,
+      "text": "貸した消しゴムは、次の日のお昼、ケースに小さな字で「とうかです」と書いた付箋を貼られて戻ってきた。捨てるタイミングがわからなかった。わたしは四つ折りの紙を筆箱から出して、その内側に貼った。"
+    },
+    {
+      "file": "full/095-node_C04S01.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C04S01",
+      "tags": [
+        "cg_market_flyer__full"
+      ],
+      "anchors": [],
+      "source": "story_ch04.rpy",
+      "line": 24,
+      "part": 0,
+      "text": "「あ、それ捨てるんですか」"
+    },
+    {
+      "file": "full/096-node_C04S05.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C04S05",
+      "tags": [
+        "cg_candy_turn__full"
+      ],
+      "anchors": [],
+      "source": "story_ch04.rpy",
+      "line": 153,
+      "part": 0,
+      "text": "「透花、これ見て」"
+    },
+    {
+      "file": "full/097-node_C04S05.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C04S05",
+      "tags": [
+        "cg_bird_candy__full"
+      ],
+      "anchors": [],
+      "source": "story_ch04.rpy",
+      "line": 162,
+      "part": 0,
+      "text": "五羽が一列で、少しずつわたしに背を向けるように並べてあった。一羽だけ、くちばしの先が曲がっていた。欠けた面が透けて、その奥にぽつんと小さな、煮詰めた蜜のような色があった。わたしが手をかざすと薄暗くなって、それでも消えなかった。"
+    },
+    {
+      "file": "full/098-node_C04S05.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C04S05",
+      "tags": [
+        "cg_candy_fingers__full"
+      ],
+      "anchors": [],
+      "source": "story_ch04.rpy",
+      "line": 183,
+      "part": 0,
+      "text": "わたしはせまい路地の真ん中で透花の右隣に立った。陽に当ててみた。曲がった先が透けて、蜜色が少し薄まって、ふくらんだ面にもう一滴ごく浅く広がった。指で持ち上げるぶんには、指のほうはずっといつもと同じで、色が見えたところと見えないところが並んでそこにあった。"
+    },
+    {
+      "file": "full/099-node_C04S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C04S06",
+      "tags": [
+        "cg_train_shoulder__full"
+      ],
+      "anchors": [],
+      "source": "story_ch04.rpy",
+      "line": 223,
+      "part": 0,
+      "text": "車窓の外に、もう刈られた麦畑があった。平らに走る畑の向こうで、川の水面にだけ空の青がところどころ滑った。電柱が立つたびに細い影が座席を横切った。二つの駅を通り過ぎた。触れているところが汗ばんでも、二人とも同じ姿勢を直さなかった。"
+    },
+    {
+      "file": "full/100-node_C05S02.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C05S02",
+      "tags": [
+        "cg_obi__full"
+      ],
+      "anchors": [],
+      "source": "story_ch05.rpy",
+      "line": 46,
+      "part": 0,
+      "text": "一時間前、お母さんは正座して、スマホで浴衣の結び方の動画を見ていた。何かの授業みたいだった。"
+    },
+    {
+      "file": "full/101-node_C05S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C05S04",
+      "tags": [
+        "cg_lost__full"
+      ],
+      "anchors": [],
+      "source": "story_ch05.rpy",
+      "line": 115,
+      "part": 0,
+      "text": "人の流れが変わったのは、透花が立ってすぐのことだった。仮設の柵を運ぶ人が来て、ここはコーンの内側にするから、すみません、と言われた。自分の座っていたところに大きな支柱が入った。向こうへ行くにも引き返すにも、人数が膨れてくる時間だった。"
+    },
+    {
+      "file": "full/102-node_C05S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C05S06",
+      "tags": [
+        "cg_hands__full"
+      ],
+      "anchors": [
+        0
+      ],
+      "source": "story_ch05.rpy",
+      "line": 215,
+      "part": 0,
+      "text": "指を入れた。両方の手がくっついて、もう一度ぎゅっとしたのは、どちらかわからなかった。わたしは歩きだすまで思ったより長くそこにいた。歩きだすときの小さい動きで、指の根元の、昼に日を受けたところと風車の棒の陰だったところのあいだへ、行灯の明かりが入った。"
+    },
+    {
+      "file": "full/103-node_C05S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C05S06",
+      "tags": [
+        "cg_hands__full"
+      ],
+      "anchors": [
+        1
+      ],
+      "source": "story_ch05.rpy",
+      "line": 224,
+      "part": 0,
+      "text": "透花の指に色があった。親指の根元の少し奥、熱の残っていたところから、いま握り直したわたしの指に添って。空や川やお菓子に見つけたときより、目に近づけないで見たかった。何か言ってここで立ち止まれば、この人の手とわたしの手が、いいものを見るために一度離れるかもしれなかった。"
+    },
+    {
+      "file": "full/104-node_C05S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C05S06",
+      "tags": [
+        "cg_hands__full"
+      ],
+      "anchors": [
+        2
+      ],
+      "source": "story_ch05.rpy",
+      "line": 225,
+      "part": 0,
+      "text": "顔の前に上げなくても、足と同じ速さで揺れているところで、それは透花の肌の色だった。歩くたび、指の根元から、重ねた手の縁を伝うように色が広がった。指の間に見える肌も、揺れる手の甲も、同じ色になっていく。行灯から遠ざかっても、その色は消えなかった。"
+    },
+    {
+      "file": "full/105-node_C05S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C05S06",
+      "tags": [
+        "cg_hands__full"
+      ],
+      "anchors": [
+        3
+      ],
+      "source": "story_ch05.rpy",
+      "line": 225,
+      "part": 1,
+      "text": "一歩ごとに手と手とのあいだに光が入り、また合わさる。閉じても熱はそこにあった。わたしの小指の爪のきわを、向こうの人差し指の柔らかいところがときどき擦った。"
+    },
+    {
+      "file": "full/106-node_C05S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C05S06",
+      "tags": [
+        "cg_hands__full"
+      ],
+      "anchors": [],
+      "source": "story_ch05.rpy",
+      "line": 226,
+      "part": 0,
+      "text": "川のほうで最後の花火が上がった。振り返ると手の甲を動かしてしまう。音だけが来て、建物の壁にとても大きな花が空から落ちてきたような明かりが映った。わたしの隣で、透花もその壁を見ていた。"
+    },
+    {
+      "file": "full/107-node_C05S07.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C05S07",
+      "tags": [
+        "bg_station__full"
+      ],
+      "anchors": [
+        4
+      ],
+      "source": "story_ch05.rpy",
+      "line": 239,
+      "part": 0,
+      "text": "駅で手を離した。二人とも切符を持っていないので、改札を通るにはそれぞれ籠か巾着からカードを出すしかなかった。つまらない理由だった。そのまま改札に並んでいる間、わたしはさっきまで人がいたところに、硬いカードの角をくいこませて持った。"
+    },
+    {
+      "file": "full/108-node_C06S03.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C06S03",
+      "tags": [
+        "cg_table_drink__full"
+      ],
+      "anchors": [],
+      "source": "story_ch06.rpy",
+      "line": 95,
+      "part": 0,
+      "text": "「ありがと、透花」"
+    },
+    {
+      "file": "full/109-node_C06S03.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C06S03",
+      "tags": [
+        "cg_ear_blush__full"
+      ],
+      "anchors": [
+        12
+      ],
+      "source": "story_ch06.rpy",
+      "line": 104,
+      "part": 0,
+      "text": "机に近づいた耳の端に、赤いところがあった。わたしはボトルを持つ指と、そこを見比べた。髪はまだ、いつもの墨の濃さだった。"
+    },
+    {
+      "file": "full/110-node_C06S03.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C06S03",
+      "tags": [
+        "cg_ear_blush__full"
+      ],
+      "anchors": [],
+      "source": "story_ch06.rpy",
+      "line": 105,
+      "part": 0,
+      "text": "透花が耳に髪をかけようとして、途中でやめた。指が耳のふちに触れ、そこだけ色が重なった。暑いのだろうか。さっきまでそんなふうだったか、思い出せなかった。"
+    },
+    {
+      "file": "full/111-node_C06S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C06S04",
+      "tags": [
+        "bg_cafe__full"
+      ],
+      "anchors": [
+        13
+      ],
+      "source": "story_ch06.rpy",
+      "line": 124,
+      "part": 0,
+      "text": "文化祭当日、わたしの四番は子供に人気があった。屋根が低いので、テーブルに顎をのせると煙突の上から覗けるらしい。交代で片手を顔の横に添え、側面に開けた飾り穴を覗いていた。わたしも真似してみたら、向こう側の椅子の背だけが無駄に立派に見えた。"
+    },
+    {
+      "file": "full/112-node_C06S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C06S06",
+      "tags": [
+        "cg_wet_shoes__full"
+      ],
+      "anchors": [],
+      "source": "story_ch06.rpy",
+      "line": 236,
+      "part": 0,
+      "text": "下駄箱の上の古新聞は、うちで揚げ物をした日は減るのが早い。今日は野球の結果をまとめた紙しか残っていなかった。見てもちっともわからない成績を丸めて、足のいちばん奥まで押し込んだ。電話は、玄関で鳴った。"
+    },
+    {
+      "file": "full/113-node_C07S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C07S04",
+      "tags": [
+        "bg_field__full"
+      ],
+      "anchors": [
+        14
+      ],
+      "source": "story_ch07.rpy",
+      "line": 118,
+      "part": 0,
+      "text": "「なに、澄ちゃん。撮れた？」"
+    },
+    {
+      "file": "full/114-node_C07S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_sleeve_find__full"
+      ],
+      "anchors": [
+        15
+      ],
+      "source": "story_ch07.rpy",
+      "line": 119,
+      "part": 0,
+      "text": "その返事で、伸ばしかけた手の行き先が決まった。袖をつまんで、みんなのいるほうへ引いた。透花は鞄を机に置いたまま、ついてきた。"
+    },
+    {
+      "file": "full/115-node_C07S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_sleeve_find__full"
+      ],
+      "anchors": [],
+      "source": "story_ch07.rpy",
+      "line": 120,
+      "part": 0,
+      "text": "「透花、そっちに立って」"
+    },
+    {
+      "file": "full/116-node_C07S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C07S04",
+      "tags": [
+        "bg_field__full"
+      ],
+      "anchors": [
+        16
+      ],
+      "source": "story_ch07.rpy",
+      "line": 123,
+      "part": 0,
+      "text": "透花がポケットからスマホを出した。わたしは袖を離して、それを受け取った。"
+    },
+    {
+      "file": "full/117-node_C07S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__full"
+      ],
+      "anchors": [],
+      "source": "story_ch07.rpy",
+      "line": 147,
+      "part": 0,
+      "text": "「わたしが持ってたいから」"
+    },
+    {
+      "file": "full/118-node_C07S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__full"
+      ],
+      "anchors": [
+        5
+      ],
+      "source": "story_ch07.rpy",
+      "line": 150,
+      "part": 0,
+      "text": "風が一房だけ、耳のところにかけた髪を持っていった。"
+    },
+    {
+      "file": "full/119-node_C07S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__full"
+      ],
+      "anchors": [
+        6,
+        7
+      ],
+      "source": "story_ch07.rpy",
+      "line": 159,
+      "part": 0,
+      "text": "目の前を知らない色が通る。上のほうは深いのに、毛先だけが夕日の端を透かしてまるく光った。栗を茹でた皮を、お母さんがざるへあけたときの、まだ乾ききらない外側。わたしは秋の匂いを先に思い出し、それから栗色という言葉を見つけた。風に戻った一房の色を、つながった髪の根元まで目で追った。"
+    },
+    {
+      "file": "full/120-node_C07S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__full"
+      ],
+      "anchors": [
+        8
+      ],
+      "source": "story_ch07.rpy",
+      "line": 159,
+      "part": 1,
+      "text": "肩に落ちる束にも、その下の毛先にも、同じ栗色がゆっくり広がっていた。"
+    },
+    {
+      "file": "full/121-node_C07S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__full"
+      ],
+      "anchors": [
+        9
+      ],
+      "source": "story_ch07.rpy",
+      "line": 160,
+      "part": 0,
+      "text": "気づいたらシャッターを押していた。ピンを手のひらに乗せたまま、その上に落ちかけた髪も画面に入っていた。逆光で肩は薄くほどけた。わたしの画面に、その子の顔はまだなかった。"
+    },
+    {
+      "file": "full/122-node_C07S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_hair_wind__full"
+      ],
+      "anchors": [
+        10
+      ],
+      "source": "story_ch07.rpy",
+      "line": 164,
+      "part": 0,
+      "text": "今の色がまた見えなくなるかどうか、わたしは首を傾けてしばらく目の前の髪を追った。雲が日を遮ると、深い部分と水で透かしたような部分が近づいた。日陰になった髪も、根元から毛先まで栗色のままだった。揺れるたびに濃さは変わっても、もう墨だけの束には戻らなかった。"
+    },
+    {
+      "file": "full/123-node_C07S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C07S04",
+      "tags": [
+        "cg_screen_portrait__full"
+      ],
+      "anchors": [
+        11
+      ],
+      "source": "story_ch07.rpy",
+      "line": 174,
+      "part": 0,
+      "text": "その夕方、風呂上がりに画面を明るくして確認した。栗色はまだそこにいた。透花に送った。『すごい髪！　こんななってた？』とすぐに返信が来た。いつも人に写真を渡してたくさんお礼をもらっている人が、自分に届いた一枚にもこんなに早く返事をするのを、わたしは家で初めて知った。"
+    },
+    {
+      "file": "full/124-node_C08S01.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C08S01",
+      "tags": [
+        "cg_bath_print__full"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 9,
+      "part": 0,
+      "text": "放課後のわたしの机に、ひとの家の脱衣場が広がっていた。"
+    },
+    {
+      "file": "full/125-node_C08S03.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C08S03",
+      "tags": [
+        "cg_lattice__full"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 113,
+      "part": 0,
+      "text": "透花は小さく跳ねた。地面に踵が二度、ほとんど同時に当たった。そのあとカメラを構えて、でも撮らなかった。"
+    },
+    {
+      "file": "full/126-node_C08S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C08S06",
+      "tags": [
+        "cg_can_pause__full"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 222,
+      "part": 0,
+      "text": "「向こうはもう覚えてないと思う」"
+    },
+    {
+      "file": "full/127-node_C08S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C08S06",
+      "tags": [
+        "cg_can_reply__full"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 230,
+      "part": 0,
+      "text": "「何でもないよ」"
+    },
+    {
+      "file": "full/128-node_C08S07.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C08S07",
+      "tags": [
+        "cg_garden_plan__full"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 247,
+      "part": 0,
+      "text": "次の朝、写真が一枚来ていた。透花が昨夜描いた、あの庭の見取り図だった。真ん中に大きい塀。風車は練習問題だから描いていなかった。押し車のそばに軍手が一つと、蛇口が二つ。よく見たら、一つはひねるところだけ取れている。"
+    },
+    {
+      "file": "full/129-node_C08S07.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C08S07",
+      "tags": [
+        "cg_garden_joined__full"
+      ],
+      "anchors": [],
+      "source": "story_ch08.rpy",
+      "line": 257,
+      "part": 0,
+      "text": "『いいよ。庭の右側はわたし。左は透花』"
+    },
+    {
+      "file": "full/130-node_C09S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C09S06",
+      "tags": [
+        "cg_gift__full"
+      ],
+      "anchors": [],
+      "source": "story_ch09.rpy",
+      "line": 197,
+      "part": 0,
+      "text": "風が冷えたので、二人で駅ビルの通路へ入った。ツリーの前がいっぱいなのに、奥の、配電盤が並んだ通路のベンチは一つも埋まっていなかった。透花は買い物袋を膝に置いて、お菓子を食べるよりずっと楽しそうに紙袋を鳴らした。"
+    },
+    {
+      "file": "full/131-node_C09S07.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C09S07",
+      "tags": [
+        "cg_glove__full"
+      ],
+      "anchors": [],
+      "source": "story_ch09.rpy",
+      "line": 248,
+      "part": 0,
+      "text": "透花は手袋をしたまま、裸になったわたしの手を自分の両手で挟んでくれた。それはそのままで、とてもあたたかかった。"
+    },
+    {
+      "file": "full/132-node_C10S03.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C10S03",
+      "tags": [
+        "cg_bento_jan__full"
+      ],
+      "anchors": [],
+      "source": "story_ch10.rpy",
+      "line": 57,
+      "part": 0,
+      "text": "弁当には、昆布をくるくる巻いて楊枝で留めたのが一つ入っていた。お正月の余りだ。正月の間じゅう見向きもしなかったものが、弁当に一つだけ入ると、押さえたほうの楊枝まで妙に立派に見える。"
+    },
+    {
+      "file": "full/133-node_C10S07.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C10S07",
+      "tags": [
+        "cg_bridge_ask__full"
+      ],
+      "anchors": [],
+      "source": "story_ch10.rpy",
+      "line": 218,
+      "part": 0,
+      "text": "「おはよう。早かった？」"
+    },
+    {
+      "file": "full/134-node_C10S07.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C10S07",
+      "tags": [
+        "cg_first_face__full"
+      ],
+      "anchors": [],
+      "source": "story_ch10.rpy",
+      "line": 254,
+      "part": 0,
+      "text": "片方の眉が少し高かった。高いほうの端だけがきつく寄って、もう片方は、どうしていいかわからないみたいにそこに残っていた。寒さで赤くなった鼻のすぐ下、唇を結んだ端に、小さな紙の繊維がついていた。風が来てそこだけが持ち上がった。"
+    },
+    {
+      "file": "full/135-node_C11S04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C11S04",
+      "tags": [
+        "cg_choco__full"
+      ],
+      "anchors": [],
+      "source": "story_ch11.rpy",
+      "line": 105,
+      "part": 0,
+      "text": "帰る前に机の横から鞄を引くと、薄い紙の擦れる音がした。"
+    },
+    {
+      "file": "full/136-node_C11S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C11S06",
+      "tags": [
+        "cg_solo__full"
+      ],
+      "anchors": [],
+      "source": "story_ch11.rpy",
+      "line": 170,
+      "part": 0,
+      "text": "昼前に降った雨が上がって、空いた机の木目の上を、窓枠とおんなじ形の影が少しずつ渡っていった。"
+    },
+    {
+      "file": "full/137-node_C12S05.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C12S05",
+      "tags": [
+        "cg_lunch_last__full"
+      ],
+      "anchors": [],
+      "source": "story_ch12.rpy",
+      "line": 145,
+      "part": 0,
+      "text": "「透花。一緒に食べよう」"
+    },
+    {
+      "file": "full/138-node_C12S06.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_C12S06",
+      "tags": [
+        "cg_book_march__full"
+      ],
+      "anchors": [],
+      "source": "story_ch12.rpy",
+      "line": 187,
+      "part": 0,
+      "text": "差し出された一冊の糸は栗色だった。わたしは手に取って光にかざした。春に外へ出ていてすっかり明るくなった透花の髪の、内側の少し濃いところに似ていた。"
+    },
+    {
+      "file": "full/139-node_EAS02.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_EAS02",
+      "tags": [
+        "cg_book_stamp__full"
+      ],
+      "anchors": [],
+      "source": "story_end_a.rpy",
+      "line": 73,
+      "part": 0,
+      "text": "おばあさんは後ろへ戻って、レシートの束の上から小さな四角い判を取った。茶色くなった朱肉にぐりぐりとして、ページの右下に押した。住所と店の名前、もう使う人のいなさそうな桁数の電話番号。かすれた店名の最後の一文字に、おばあさんはボールペンでひとつ丸を描いた。"
+    },
+    {
+      "file": "full/140-node_EAS03.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_EAS03",
+      "tags": [
+        "cg_again__full"
+      ],
+      "anchors": [],
+      "source": "story_end_a.rpy",
+      "line": 117,
+      "part": 0,
+      "text": "「透花、またね」"
+    },
+    {
+      "file": "full/141-node_EAS04.png",
+      "route": "A",
+      "reread": true,
+      "node": "node_EAS04",
+      "tags": [
+        "cg_child_drawing__full"
+      ],
+      "anchors": [],
+      "source": "story_end_a.rpy",
+      "line": 137,
+      "part": 0,
+      "text": "小さいとき、澄ちゃんがクレヨンで紙に描いた花は、茎から描き始めた。先生が「花びらは上からね」と言った次の週にも下から描いた。私が真似をしたら紙の上に花びらの入る場所がなくなって、澄ちゃんは自分の画用紙をその上に置いてくれた。二人で立ち上がって続きを描いた。あとで絵をはがしてもらうと、私のは茎しかなかった。あの茎がどこかにあるのなら、私は今でもそのままがいい。上がないから、そこにいてくれた子のことがよくわかる。"
+    },
+    {
+      "file": "full/142-node_ERS01.png",
+      "route": "B",
+      "reread": true,
+      "node": "node_ERS01",
+      "tags": [
+        "cg_hedge_book__full"
+      ],
+      "anchors": [],
+      "source": "story_end_r.rpy",
+      "line": 31,
+      "part": 0,
+      "text": "「二等、何だったか覚えてる？」"
+    },
+    {
+      "file": "full/143-node_ERS01.png",
+      "route": "B",
+      "reread": true,
+      "node": "node_ERS01",
+      "tags": [
+        "cg_whistle__full"
+      ],
+      "anchors": [],
+      "source": "story_end_r.rpy",
+      "line": 43,
+      "part": 0,
+      "text": "「水、入れて鳴らすんだよ。袋捨てちゃってたでしょう、説明、裏にあったのに。引っ越した先でお母さんが、お風呂で試してみようって言って」"
+    },
+    {
+      "file": "full/144-node_ERS02.png",
+      "route": "B",
+      "reread": true,
+      "node": "node_ERS02",
+      "tags": [
+        "cg_hedge_book__full"
+      ],
+      "anchors": [],
+      "source": "story_end_r.rpy",
+      "line": 57,
+      "part": 0,
+      "text": "ポケットの底で鍵の頭に指が当たった。うちに入る鍵は、四年生のときと鍵穴が同じだ。あの日ランドセルに入っていた小さな鍵を、いまはわたしの指がすっぽり隠す。それくらいの時間が、わたしにも、この人にも、同じだけ経ったのだった。"
+    },
+    {
+      "file": "full/145-node_ERS02.png",
+      "route": "B",
+      "reread": true,
+      "node": "node_ERS02",
+      "tags": [
+        "cg_hedge_reveal__full"
+      ],
+      "anchors": [],
+      "source": "story_end_r.rpy",
+      "line": 66,
+      "part": 0,
+      "text": "「ちがう。いつから、わたしだって知ってたの」"
+    },
+    {
+      "file": "full/146-node_EBS01.png",
+      "route": "B",
+      "reread": true,
+      "node": "node_EBS01",
+      "tags": [
+        "cg_hedge_book__full"
+      ],
+      "anchors": [],
+      "source": "story_end_b.rpy",
+      "line": 9,
+      "part": 0,
+      "text": "「今日はここまでにしていい？」"
+    },
+    {
+      "file": "full/147-node_EBS02.png",
+      "route": "B",
+      "reread": true,
+      "node": "node_EBS02",
+      "tags": [
+        "cg_scissors__full"
+      ],
+      "anchors": [],
+      "source": "story_end_b.rpy",
+      "line": 63,
+      "part": 0,
+      "text": "わたしは子供部屋の机からはさみを出して、通学用の筆箱に収めようとした。先がちょっと出る。紙で包んでテープを貼ったら、余計に大きくなった。小旅行の日に持っていく薬を入れる袋を空けて、そこに入れた。古くなった絆創膏が三枚出てきた。薄い紙がふくらんで、爪で押すとぺこんとへこんだ。"
+    },
+    {
+      "file": "full/148-node_EBS03.png",
+      "route": "B",
+      "reread": true,
+      "node": "node_EBS03",
+      "tags": [
+        "cg_binding__full"
+      ],
+      "anchors": [],
+      "source": "story_end_b.rpy",
+      "line": 114,
+      "part": 0,
+      "text": "紙を折るとき、端を揃えようと気張ったら真ん中に皺が寄った。折ったところから両側へ少しずつ擦ると、皺は隣へ逃げて、最後に端から外へ出た。二人で紙の目を調べて、糸穴を開けて、三つ並んだ穴の真ん中から針を通す。わたしはなぜか二度とも最初の穴へ戻ってきてしまい、紙の上に短い糸をくるくるまとった。"
+    },
+    {
+      "file": "full/149-node_EBS04.png",
+      "route": "B",
+      "reread": true,
+      "node": "node_EBS04",
+      "tags": [
+        "cg_binding__full"
+      ],
+      "anchors": [],
+      "source": "story_end_b.rpy",
+      "line": 140,
+      "part": 0,
+      "text": "席に戻ると、彼女は一冊を外結びにして、余っていた表紙をもう一枚選んでいた。二冊目を作って、好きなほうを私にくれるつもりだったらしい。先にそう言ってしまえば、私に選ばれるまでのあいだ、彼女が二冊を気に入って持っていられる時間が短くなる気がした。私は湯呑みを二つ、机に並べた。"
+    },
+    {
+      "file": "full/150-node_ESS01.png",
+      "route": "C",
+      "reread": true,
+      "node": "node_ESS01",
+      "tags": [
+        "cg_hedge_book__full"
+      ],
+      "anchors": [],
+      "source": "story_end_s.rpy",
+      "line": 9,
+      "part": 0,
+      "text": "「あの日、下まで行きたかった」"
+    },
+    {
+      "file": "full/151-node_ESS01.png",
+      "route": "C",
+      "reread": true,
+      "node": "node_ESS01",
+      "tags": [
+        "cg_embrace__full"
+      ],
+      "anchors": [],
+      "source": "story_end_s.rpy",
+      "line": 44,
+      "part": 0,
+      "text": "わたしは片方の手が空かずに、しばらく不自由な抱き方をした。持っていた冊子を膝から下に落としたら、両方の手が空いた。透花の首の後ろの短い毛に指が触れた。涙が耳のすぐ下、よく脈が打つところを通っていった。ぬれたのはどちらの涙かわからなかった。"
+    },
+    {
+      "file": "full/152-node_ECS01.png",
+      "route": "C",
+      "reread": true,
+      "node": "node_ECS01",
+      "tags": [
+        "cg_book_ground__full"
+      ],
+      "anchors": [],
+      "source": "story_end_c.rpy",
+      "line": 19,
+      "part": 0,
+      "text": "植え込みの縁から立って、二人でしゃがみ、一冊の本を拾った。ちょっとひしゃげた表紙なら辞書で押せばいい。袖で払ったら栗色の綴じ糸から細かい砂が出て、わたしの掌に三粒残った。"
+    },
+    {
+      "file": "full/153-node_ECS05.png",
+      "route": "C",
+      "reread": true,
+      "node": "node_ECS05",
+      "tags": [
+        "cg_touka_night__full"
+      ],
+      "anchors": [],
+      "source": "story_end_c.rpy",
+      "line": 197,
+      "part": 0,
+      "text": "スマホを開いた。昼から撮った写真を順々に送って、最後に空の画面を眺めた。明日もハナちゃんって呼んで、と打った。それ以上のことは打たなかった。"
+    },
+    {
+      "file": "full/154-node_EDS01.png",
+      "route": "D",
+      "reread": true,
+      "node": "node_EDS01",
+      "tags": [
+        "cg_confess__full"
+      ],
+      "anchors": [],
+      "source": "story_end_d.rpy",
+      "line": 28,
+      "part": 0,
+      "text": "「先のことまで、一緒に考えてもいい人になりたい。透花が好き。わたしと付き合ってほしい」"
+    },
+    {
+      "file": "full/155-node_EDS02.png",
+      "route": "D",
+      "reread": true,
+      "node": "node_EDS02",
+      "tags": [
+        "cg_cheek__full"
+      ],
+      "anchors": [],
+      "source": "story_end_d.rpy",
+      "line": 101,
+      "part": 0,
+      "text": "小さく笑ったあと、透花はわたしの右頬に片手を当てて、「ほっぺにキスしてもいい？」と聞き直した。"
+    },
+    {
+      "file": "full/156-node_EDS04.png",
+      "route": "D",
+      "reread": true,
+      "node": "node_EDS04",
+      "tags": [
+        "cg_lovers__full"
+      ],
+      "anchors": [],
+      "source": "story_end_d.rpy",
+      "line": 191,
+      "part": 0,
+      "text": "「ハナちゃん、これ見て」"
+    },
+    {
+      "file": "full/157-node_EDS05.png",
+      "route": "D",
+      "reread": true,
+      "node": "node_EDS05",
+      "tags": [
+        "cg_lovers__full"
+      ],
+      "anchors": [],
+      "source": "story_end_d.rpy",
+      "line": 215,
+      "part": 0,
+      "text": "あのとき「うさぎ？」と得意になって聞かなかったのは、澄ちゃんがちゃんと私のほうへ見せるまで、この肩に髪がかかっている感じを、この子にももうしばらく味わわせたかったからだ。私は昨日から少し、性格が悪くなった。"
+    }
+  ]
+}
