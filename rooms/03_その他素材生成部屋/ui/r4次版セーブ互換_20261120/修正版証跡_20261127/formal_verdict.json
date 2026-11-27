@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "4f35504e7f2c7acca6265e73198103b6adb4cb5c6fe4ba7ff0470ecf9750117e",
+  "cases": 16,
+  "visual_pass": 16,
+  "load_advance_resave_pass": 16,
+  "second_choice_pass": 2,
+  "first_choice_destination": "story_end_a.rpy",
+  "second_choice_destination": "story_end_r.rpy",
+  "fixed_files_unchanged": true,
+  "original_saves_unchanged": true,
+  "visual_review": "16 loaded captures inspected; both final choices visible in first and reread; K1 partial color and no-face / FULL checked.",
+  "branch2": [
+    {
+      "slot": "r4-first_final_choice",
+      "selected": "あのお店の話、続きがあるの",
+      "destination": {
+        "node": "('game/story_end_r.rpy', 1334522732, 6885)",
+        "file": "story_end_r.rpy",
+        "line": 9,
+        "type": "Say",
+        "text": "「あのお店の話、続きがあるの」",
+        "reread": false,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_gate_mar__5",
+            []
+          ]
+        ],
+        "last_say": "「あのお店の話、続きがあるの」"
+      },
+      "save_sha256": "8d61aa24a6b0a7f2a0bc98286c0e5ab1e1a7edf1af853516f7c5ffce3a69da9d"
+    },
+    {
+      "slot": "r4-full_final_choice",
+      "selected": "あのお店の話、続きがあるの",
+      "destination": {
+        "node": "('game/story_end_r.rpy', 1334522732, 6885)",
+        "file": "story_end_r.rpy",
+        "line": 9,
+        "type": "Say",
+        "text": "「あのお店の話、続きがあるの」",
+        "reread": true,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_gate_mar__full",
+            []
+          ]
+        ],
+        "last_say": "「あのお店の話、続きがあるの」"
+      },
+      "save_sha256": "bde421ead94a374272d63b6fa10afdaf33c65ee8ecef9edf9f3b2d851c477358"
+    }
+  ],
+  "scope": "16 old saves and both immediate final-choice branches; not all-route completion or audio review"
+}

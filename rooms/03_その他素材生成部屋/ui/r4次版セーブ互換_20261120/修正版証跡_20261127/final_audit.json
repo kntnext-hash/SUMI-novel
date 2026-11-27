@@ -1,0 +1,706 @@
+{
+  "manifest_sha256": "4f35504e7f2c7acca6265e73198103b6adb4cb5c6fe4ba7ff0470ecf9750117e",
+  "fixed_files": 404,
+  "fixed_files_unchanged": true,
+  "sources_match": true,
+  "original_saves_unchanged": true,
+  "complete": true,
+  "errors": [],
+  "rows": [
+    {
+      "slot": "r4-first_opening",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/story_ch01.rpy', 1334522602, 2737)",
+        "file": "story_ch01.rpy",
+        "line": 13,
+        "type": "Say",
+        "text": "「澄、お弁当」",
+        "reread": false,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_home_entry__0",
+            []
+          ]
+        ],
+        "last_say": "「澄、お弁当」"
+      },
+      "advanced": {
+        "node": "('game/story_ch01.rpy', 1334522602, 2738)",
+        "file": "story_ch01.rpy",
+        "line": 14,
+        "type": "Say",
+        "text": "玄関を出てから呼ばれるのがいちばん困る。せっかく履いた靴を脱いで、靴を履く前より遠いところまで取りに戻らなくてはいけない。",
+        "reread": false,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_home_entry__0",
+            []
+          ]
+        ],
+        "last_say": "玄関を出てから呼ばれるのがいちばん困る。せっかく履いた靴を脱いで、靴を履く前より遠いところまで取りに戻らなくてはいけない。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "7a77bb3838578eb936dfcb052956ef79e90dda796dd5b5a375ae81a46fc83a47",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-first_rewrite_split",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1008)",
+        "file": "adv_passages.rpy",
+        "line": 282,
+        "type": "Say",
+        "text": "わたしはいちばん背の低い四番をよけた。",
+        "reread": false,
+        "stack": "['adv_return_C06S02_6']",
+        "images": [
+          [
+            "bg_cafe_prep__2",
+            []
+          ]
+        ],
+        "last_say": "わたしはいちばん背の低い四番をよけた。"
+      },
+      "advanced": {
+        "node": "('game/story_ch06.rpy', 1334522637, 4168)",
+        "file": "story_ch06.rpy",
+        "line": 49,
+        "type": "Say",
+        "text": "透花が札を取りに来て、わたしの頬の横で手を止めた。「紙、ついてる。取るね」。うなずくと、指の先が一度だけ触れた。",
+        "reread": false,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_cafe_prep__2",
+            []
+          ]
+        ],
+        "last_say": "透花が札を取りに来て、わたしの頬の横で手を止めた。「紙、ついてる。取るね」。うなずくと、指の先が一度だけ触れた。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "6c94fe739759fe01fad1922b83a8d6c787e7d938744a739a31e455ab30781c95",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-first_before_k1",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/story_ch06.rpy', 1334522637, 4228)",
+        "file": "story_ch06.rpy",
+        "line": 102,
+        "type": "Say",
+        "text": "「ありがと。透花」",
+        "reread": false,
+        "stack": "[]",
+        "images": [
+          [
+            "cg_table_drink__2",
+            []
+          ]
+        ],
+        "last_say": "「ありがと。透花」"
+      },
+      "advanced": {
+        "node": "('game/story_ch06.rpy', 1334522637, 4229)",
+        "file": "story_ch06.rpy",
+        "line": 103,
+        "type": "Say",
+        "text": "透花はわたしの机の前でしゃがんだ。立っていたら声がほかの人にまで届く高さだったけれど、今はわたしがひじを立てるだけで、その間を隠せた。",
+        "reread": false,
+        "stack": "[]",
+        "images": [
+          [
+            "cg_table_drink__2",
+            []
+          ]
+        ],
+        "last_say": "透花はわたしの机の前でしゃがんだ。立っていたら声がほかの人にまで届く高さだったけれど、今はわたしがひじを立てるだけで、その間を隠せた。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "750399690c138129fc3b57bbcd0e2a81143801cc45b4dfd5358ee3db8bfb813b",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-first_after_k1",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/story_ch06.rpy', 1334522637, 4241)",
+        "file": "story_ch06.rpy",
+        "line": 114,
+        "type": "Say",
+        "text": "「透花。わたしの水、取って」",
+        "reread": false,
+        "stack": "[]",
+        "images": [
+          [
+            "cg_ear_blush__2",
+            []
+          ]
+        ],
+        "last_say": "「透花。わたしの水、取って」"
+      },
+      "advanced": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1024)",
+        "file": "adv_passages.rpy",
+        "line": 308,
+        "type": "Say",
+        "text": "渡してもらった水を飲むあいだも、透花はしゃがんでいた。",
+        "reread": false,
+        "stack": "['adv_return_C06S03_33']",
+        "images": [
+          [
+            "cg_ear_blush__2",
+            []
+          ]
+        ],
+        "last_say": "渡してもらった水を飲むあいだも、透花はしゃがんでいた。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "5016b9ce5c0cc84abb875c6c47c99ada89087021ae5babb2aeb9f4a4db1022fd",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-first_rewritten_paragraph",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/story_ch07.rpy', 1334522643, 4429)",
+        "file": "story_ch07.rpy",
+        "line": 9,
+        "type": "Say",
+        "text": "十月の初めに上履きを洗った。ゴムの先に滲んでいた自分の名前まで薄くなったので、澄、ともういちど書いた。左の靴にはうまく書けたけれど、右のはさんずいが前のさんずいとずれて、にわか雨が六滴降っている。",
+        "reread": false,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_home_sink__2",
+            []
+          ]
+        ],
+        "last_say": "十月の初めに上履きを洗った。ゴムの先に滲んでいた自分の名前まで薄くなったので、澄、ともういちど書いた。左の靴にはうまく書けたけれど、右のはさんずいが前のさんずいとずれて、にわか雨が六滴降っている。"
+      },
+      "advanced": {
+        "node": "('game/story_ch07.rpy', 1334522643, 4430)",
+        "file": "story_ch07.rpy",
+        "line": 10,
+        "type": "Say",
+        "text": "家を出るとき、お母さんが襟を上げた。",
+        "reread": false,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_home_sink__2",
+            []
+          ]
+        ],
+        "last_say": "家を出るとき、お母さんが襟を上げた。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "0d22977d11bd84e14cef1b92bb85dfddb401c4037be00bfc78dd6567591b9ae6",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-first_after_m1_split",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1058)",
+        "file": "adv_passages.rpy",
+        "line": 360,
+        "type": "Say",
+        "text": "一斉に息が弾けた。いいのかしらと思うぐらいみんな体を崩した。その瞬間一枚撮って、それから、無事に背丈を揃えてもう一枚撮った。撮れたよと声をかけたら何人かが駆けてきて、わたしの手の中のスマホを覗いた。",
+        "reread": false,
+        "stack": "['adv_return_C07S04_16']",
+        "images": [
+          [
+            "bg_field__2",
+            []
+          ]
+        ],
+        "last_say": "一斉に息が弾けた。いいのかしらと思うぐらいみんな体を崩した。その瞬間一枚撮って、それから、無事に背丈を揃えてもう一枚撮った。撮れたよと声をかけたら何人かが駆けてきて、わたしの手の中のスマホを覗いた。"
+      },
+      "advanced": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1059)",
+        "file": "adv_passages.rpy",
+        "line": 361,
+        "type": "Say",
+        "text": "「あ、その一枚目、ほしい」とみんなばらばらの場所を指した。",
+        "reread": false,
+        "stack": "['adv_return_C07S04_16']",
+        "images": [
+          [
+            "bg_field__2",
+            []
+          ]
+        ],
+        "last_say": "「あ、その一枚目、ほしい」とみんなばらばらの場所を指した。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "f3e8d99ef2de296b2338f152e6b73243b9be0da03e748bf110d9e87d47209db4",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-first_mid_split",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1073)",
+        "file": "adv_passages.rpy",
+        "line": 385,
+        "type": "Say",
+        "text": "尋ねると「道路。撮った人の靴、まだ土の上なのか、それだけわかればいい」と言った。",
+        "reread": false,
+        "stack": "['adv_return_C08S01_4']",
+        "images": [
+          [
+            "cg_bath_print__3",
+            []
+          ]
+        ],
+        "last_say": "尋ねると「道路。撮った人の靴、まだ土の上なのか、それだけわかればいい」と言った。"
+      },
+      "advanced": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1074)",
+        "file": "adv_passages.rpy",
+        "line": 386,
+        "type": "Say",
+        "text": "写真を撮る人の言うことは変だ。わたしは一枚の写真の外で、他人の靴がどこを踏んでいるか考えたことがなかった。",
+        "reread": false,
+        "stack": "['adv_return_C08S01_4']",
+        "images": [
+          [
+            "cg_bath_print__3",
+            []
+          ]
+        ],
+        "last_say": "写真を撮る人の言うことは変だ。わたしは一枚の写真の外で、他人の靴がどこを踏んでいるか考えたことがなかった。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "60fe77b9d294de5c051e57791dd49aae479c00cc8055f6a5ebe3497c6ea58001",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-first_final_choice",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/story_ch12.rpy', 1334522694, 6017)",
+        "file": "story_ch12.rpy",
+        "line": 201,
+        "type": "Menu",
+        "text": "",
+        "reread": false,
+        "stack": "[]",
+        "images": [
+          [
+            "cg_book_march__5",
+            []
+          ]
+        ],
+        "last_say": "「もう一軒だけ寄ってく？」"
+      },
+      "advanced": {
+        "node": "('game/story_end_a.rpy', 1334522703, 6029)",
+        "file": "story_end_a.rpy",
+        "line": 9,
+        "type": "Say",
+        "text": "「あの飴、買いに行こう。あの瓶、あと一個だったでしょう」",
+        "reread": false,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_gate_mar__5",
+            []
+          ]
+        ],
+        "last_say": "「あの飴、買いに行こう。あの瓶、あと一個だったでしょう」"
+      },
+      "resave_valid": true,
+      "resave_sha256": "d73324c1855b3bb393d7960bfd685c6923cb41bb99dfd80744e282c14d57da6c",
+      "choices": [
+        "あの飴、買いに行こう",
+        "あのお店の話、続きがあるの"
+      ],
+      "pass": true
+    },
+    {
+      "slot": "r4-full_opening",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/story_ch01.rpy', 1334522602, 2737)",
+        "file": "story_ch01.rpy",
+        "line": 13,
+        "type": "Say",
+        "text": "「澄、お弁当」",
+        "reread": true,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_home_entry__full",
+            []
+          ]
+        ],
+        "last_say": "「澄、お弁当」"
+      },
+      "advanced": {
+        "node": "('game/story_ch01.rpy', 1334522602, 2738)",
+        "file": "story_ch01.rpy",
+        "line": 14,
+        "type": "Say",
+        "text": "玄関を出てから呼ばれるのがいちばん困る。せっかく履いた靴を脱いで、靴を履く前より遠いところまで取りに戻らなくてはいけない。",
+        "reread": true,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_home_entry__full",
+            []
+          ]
+        ],
+        "last_say": "玄関を出てから呼ばれるのがいちばん困る。せっかく履いた靴を脱いで、靴を履く前より遠いところまで取りに戻らなくてはいけない。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "0984b88fc1364d6ab33b394a5d3b5d953218e43baf183555b5386a76a12cf567",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-full_rewrite_split",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1008)",
+        "file": "adv_passages.rpy",
+        "line": 282,
+        "type": "Say",
+        "text": "わたしはいちばん背の低い四番をよけた。",
+        "reread": true,
+        "stack": "['adv_return_C06S02_6']",
+        "images": [
+          [
+            "bg_cafe_prep__full",
+            []
+          ]
+        ],
+        "last_say": "わたしはいちばん背の低い四番をよけた。"
+      },
+      "advanced": {
+        "node": "('game/story_ch06.rpy', 1334522637, 4168)",
+        "file": "story_ch06.rpy",
+        "line": 49,
+        "type": "Say",
+        "text": "透花が札を取りに来て、わたしの頬の横で手を止めた。「紙、ついてる。取るね」。うなずくと、指の先が一度だけ触れた。",
+        "reread": true,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_cafe_prep__full",
+            []
+          ]
+        ],
+        "last_say": "透花が札を取りに来て、わたしの頬の横で手を止めた。「紙、ついてる。取るね」。うなずくと、指の先が一度だけ触れた。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "7a9ae7a9aaa9bb04229d0ac52e939044818fbc3e4bac972e67d2d4dff11186f7",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-full_before_k1",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/story_ch06.rpy', 1334522637, 4228)",
+        "file": "story_ch06.rpy",
+        "line": 102,
+        "type": "Say",
+        "text": "「ありがと。透花」",
+        "reread": true,
+        "stack": "[]",
+        "images": [
+          [
+            "cg_table_drink__full",
+            []
+          ]
+        ],
+        "last_say": "「ありがと。透花」"
+      },
+      "advanced": {
+        "node": "('game/story_ch06.rpy', 1334522637, 4229)",
+        "file": "story_ch06.rpy",
+        "line": 103,
+        "type": "Say",
+        "text": "透花はわたしの机の前でしゃがんだ。立っていたら声がほかの人にまで届く高さだったけれど、今はわたしがひじを立てるだけで、その間を隠せた。",
+        "reread": true,
+        "stack": "[]",
+        "images": [
+          [
+            "cg_table_drink__full",
+            []
+          ]
+        ],
+        "last_say": "透花はわたしの机の前でしゃがんだ。立っていたら声がほかの人にまで届く高さだったけれど、今はわたしがひじを立てるだけで、その間を隠せた。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "672965c578da7f78a92b745a8af84fa358fb387b9da133341d695d63f2eec259",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-full_after_k1",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/story_ch06.rpy', 1334522637, 4241)",
+        "file": "story_ch06.rpy",
+        "line": 114,
+        "type": "Say",
+        "text": "「透花。わたしの水、取って」",
+        "reread": true,
+        "stack": "[]",
+        "images": [
+          [
+            "cg_ear_blush__full",
+            []
+          ]
+        ],
+        "last_say": "「透花。わたしの水、取って」"
+      },
+      "advanced": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1024)",
+        "file": "adv_passages.rpy",
+        "line": 308,
+        "type": "Say",
+        "text": "渡してもらった水を飲むあいだも、透花はしゃがんでいた。",
+        "reread": true,
+        "stack": "['adv_return_C06S03_33']",
+        "images": [
+          [
+            "cg_ear_blush__full",
+            []
+          ]
+        ],
+        "last_say": "渡してもらった水を飲むあいだも、透花はしゃがんでいた。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "575f681fa6ca39534d151d4f4016e30fdc4cd2f1445b0e1cca3e3f893a33735b",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-full_rewritten_paragraph",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/story_ch07.rpy', 1334522643, 4429)",
+        "file": "story_ch07.rpy",
+        "line": 9,
+        "type": "Say",
+        "text": "十月の初めに上履きを洗った。ゴムの先に滲んでいた自分の名前まで薄くなったので、澄、ともういちど書いた。左の靴にはうまく書けたけれど、右のはさんずいが前のさんずいとずれて、にわか雨が六滴降っている。",
+        "reread": true,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_home_sink__full",
+            []
+          ]
+        ],
+        "last_say": "十月の初めに上履きを洗った。ゴムの先に滲んでいた自分の名前まで薄くなったので、澄、ともういちど書いた。左の靴にはうまく書けたけれど、右のはさんずいが前のさんずいとずれて、にわか雨が六滴降っている。"
+      },
+      "advanced": {
+        "node": "('game/story_ch07.rpy', 1334522643, 4430)",
+        "file": "story_ch07.rpy",
+        "line": 10,
+        "type": "Say",
+        "text": "家を出るとき、お母さんが襟を上げた。",
+        "reread": true,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_home_sink__full",
+            []
+          ]
+        ],
+        "last_say": "家を出るとき、お母さんが襟を上げた。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "b36ed445c6a1f9fa6b94e44c40b47edf73e463eb9149fa7d0f3b6027e64330f2",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-full_after_m1_split",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1058)",
+        "file": "adv_passages.rpy",
+        "line": 360,
+        "type": "Say",
+        "text": "一斉に息が弾けた。いいのかしらと思うぐらいみんな体を崩した。その瞬間一枚撮って、それから、無事に背丈を揃えてもう一枚撮った。撮れたよと声をかけたら何人かが駆けてきて、わたしの手の中のスマホを覗いた。",
+        "reread": true,
+        "stack": "['adv_return_C07S04_16']",
+        "images": [
+          [
+            "bg_field__full",
+            []
+          ]
+        ],
+        "last_say": "一斉に息が弾けた。いいのかしらと思うぐらいみんな体を崩した。その瞬間一枚撮って、それから、無事に背丈を揃えてもう一枚撮った。撮れたよと声をかけたら何人かが駆けてきて、わたしの手の中のスマホを覗いた。"
+      },
+      "advanced": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1059)",
+        "file": "adv_passages.rpy",
+        "line": 361,
+        "type": "Say",
+        "text": "「あ、その一枚目、ほしい」とみんなばらばらの場所を指した。",
+        "reread": true,
+        "stack": "['adv_return_C07S04_16']",
+        "images": [
+          [
+            "bg_field__full",
+            []
+          ]
+        ],
+        "last_say": "「あ、その一枚目、ほしい」とみんなばらばらの場所を指した。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "759b07d5a857912690e8ce243d1454d7ee519f2413ee054030fbcf7faf886535",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-full_mid_split",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1073)",
+        "file": "adv_passages.rpy",
+        "line": 385,
+        "type": "Say",
+        "text": "尋ねると「道路。撮った人の靴、まだ土の上なのか、それだけわかればいい」と言った。",
+        "reread": true,
+        "stack": "['adv_return_C08S01_4']",
+        "images": [
+          [
+            "cg_bath_print__full",
+            []
+          ]
+        ],
+        "last_say": "尋ねると「道路。撮った人の靴、まだ土の上なのか、それだけわかればいい」と言った。"
+      },
+      "advanced": {
+        "node": "('game/adv_passages.rpy', 1334522511, 1074)",
+        "file": "adv_passages.rpy",
+        "line": 386,
+        "type": "Say",
+        "text": "写真を撮る人の言うことは変だ。わたしは一枚の写真の外で、他人の靴がどこを踏んでいるか考えたことがなかった。",
+        "reread": true,
+        "stack": "['adv_return_C08S01_4']",
+        "images": [
+          [
+            "cg_bath_print__full",
+            []
+          ]
+        ],
+        "last_say": "写真を撮る人の言うことは変だ。わたしは一枚の写真の外で、他人の靴がどこを踏んでいるか考えたことがなかった。"
+      },
+      "resave_valid": true,
+      "resave_sha256": "c66db048e65cee0d224a845e0a1d3499966d6b78c9d8052d186ad763345f8a84",
+      "choices": [],
+      "pass": true
+    },
+    {
+      "slot": "r4-full_final_choice",
+      "text_equal": true,
+      "location_ok": true,
+      "reread_equal": true,
+      "stack_equal": true,
+      "loaded": {
+        "node": "('game/story_ch12.rpy', 1334522694, 6017)",
+        "file": "story_ch12.rpy",
+        "line": 201,
+        "type": "Menu",
+        "text": "",
+        "reread": true,
+        "stack": "[]",
+        "images": [
+          [
+            "cg_book_march__full",
+            []
+          ]
+        ],
+        "last_say": "「もう一軒だけ寄ってく？」"
+      },
+      "advanced": {
+        "node": "('game/story_end_a.rpy', 1334522703, 6029)",
+        "file": "story_end_a.rpy",
+        "line": 9,
+        "type": "Say",
+        "text": "「あの飴、買いに行こう。あの瓶、あと一個だったでしょう」",
+        "reread": true,
+        "stack": "[]",
+        "images": [
+          [
+            "bg_gate_mar__full",
+            []
+          ]
+        ],
+        "last_say": "「あの飴、買いに行こう。あの瓶、あと一個だったでしょう」"
+      },
+      "resave_valid": true,
+      "resave_sha256": "27f7ff636237d89f412b86dedb839a0f0a1166a062ed959374c68f3893a61d28",
+      "choices": [
+        "あの飴、買いに行こう",
+        "あのお店の話、続きがあるの"
+      ],
+      "pass": true
+    }
+  ],
+  "pass": true
+}

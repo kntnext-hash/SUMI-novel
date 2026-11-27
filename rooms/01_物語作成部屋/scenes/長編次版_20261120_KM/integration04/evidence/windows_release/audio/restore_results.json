@@ -1,0 +1,812 @@
+[
+  {
+    "name": "rain_0",
+    "location": [
+      "story_ch03.rpy",
+      141,
+      0
+    ],
+    "text": "わたしは傘を差した。肩にかかった水を手の甲で払って、透花さんと別の方向へ歩いた。ひたすら音の多い雨だった。手元の骨からも、縁からも、地面からも鳴っていて、そこにあるはずの靴音が全部消えていた。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/rain_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/rain_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "rain_0_stable",
+    "location": [
+      "story_ch03.rpy",
+      141,
+      0
+    ],
+    "text": "わたしは傘を差した。肩にかかった水を手の甲で払って、透花さんと別の方向へ歩いた。ひたすら音の多い雨だった。手元の骨からも、縁からも、地面からも鳴っていて、そこにあるはずの靴音が全部消えていた。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/rain_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/rain_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "rain_1",
+    "location": [
+      "story_ch03.rpy",
+      141,
+      0
+    ],
+    "text": "わたしは傘を差した。肩にかかった水を手の甲で払って、透花さんと別の方向へ歩いた。ひたすら音の多い雨だった。手元の骨からも、縁からも、地面からも鳴っていて、そこにあるはずの靴音が全部消えていた。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/rain_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/rain_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "rain_1_stable",
+    "location": [
+      "story_ch03.rpy",
+      141,
+      0
+    ],
+    "text": "わたしは傘を差した。肩にかかった水を手の甲で払って、透花さんと別の方向へ歩いた。ひたすら音の多い雨だった。手元の骨からも、縁からも、地面からも鳴っていて、そこにあるはずの靴音が全部消えていた。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/rain_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/rain_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "rain_2",
+    "location": [
+      "story_ch03.rpy",
+      141,
+      0
+    ],
+    "text": "わたしは傘を差した。肩にかかった水を手の甲で払って、透花さんと別の方向へ歩いた。ひたすら音の多い雨だった。手元の骨からも、縁からも、地面からも鳴っていて、そこにあるはずの靴音が全部消えていた。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/rain_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/rain_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "rain_2_stable",
+    "location": [
+      "story_ch03.rpy",
+      141,
+      0
+    ],
+    "text": "わたしは傘を差した。肩にかかった水を手の甲で払って、透花さんと別の方向へ歩いた。ひたすら音の多い雨だった。手元の骨からも、縁からも、地面からも鳴っていて、そこにあるはずの靴音が全部消えていた。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/rain_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/rain_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "wind_0",
+    "location": [
+      "story_ch01.rpy",
+      231,
+      0
+    ],
+    "text": "しばらく見ていたら、風に吹かれた前髪が額に貼りついてむずがゆかった。掻いているわたしの前を、買い物袋を二つ持った人と、ランドセルを背負った子が通った。同じ空の下でどちらもべつに立ち止まらなかった。それがありがたかった。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/park_wind_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/park_wind_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "wind_0_stable",
+    "location": [
+      "story_ch01.rpy",
+      231,
+      0
+    ],
+    "text": "しばらく見ていたら、風に吹かれた前髪が額に貼りついてむずがゆかった。掻いているわたしの前を、買い物袋を二つ持った人と、ランドセルを背負った子が通った。同じ空の下でどちらもべつに立ち止まらなかった。それがありがたかった。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/park_wind_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/park_wind_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "wind_1",
+    "location": [
+      "story_ch01.rpy",
+      231,
+      0
+    ],
+    "text": "しばらく見ていたら、風に吹かれた前髪が額に貼りついてむずがゆかった。掻いているわたしの前を、買い物袋を二つ持った人と、ランドセルを背負った子が通った。同じ空の下でどちらもべつに立ち止まらなかった。それがありがたかった。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/park_wind_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/park_wind_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "wind_1_stable",
+    "location": [
+      "story_ch01.rpy",
+      231,
+      0
+    ],
+    "text": "しばらく見ていたら、風に吹かれた前髪が額に貼りついてむずがゆかった。掻いているわたしの前を、買い物袋を二つ持った人と、ランドセルを背負った子が通った。同じ空の下でどちらもべつに立ち止まらなかった。それがありがたかった。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/park_wind_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/park_wind_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "wind_2",
+    "location": [
+      "story_ch01.rpy",
+      231,
+      0
+    ],
+    "text": "しばらく見ていたら、風に吹かれた前髪が額に貼りついてむずがゆかった。掻いているわたしの前を、買い物袋を二つ持った人と、ランドセルを背負った子が通った。同じ空の下でどちらもべつに立ち止まらなかった。それがありがたかった。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/park_wind_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/park_wind_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "wind_2_stable",
+    "location": [
+      "story_ch01.rpy",
+      231,
+      0
+    ],
+    "text": "しばらく見ていたら、風に吹かれた前髪が額に貼りついてむずがゆかった。掻いているわたしの前を、買い物袋を二つ持った人と、ランドセルを背負った子が通った。同じ空の下でどちらもべつに立ち止まらなかった。それがありがたかった。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/park_wind_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/park_wind_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "water_0",
+    "location": [
+      "story_end_r.rpy",
+      33,
+      0
+    ],
+    "text": "「二等？」",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/kitchen_sink_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/kitchen_sink_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "water_0_stable",
+    "location": [
+      "story_end_r.rpy",
+      33,
+      0
+    ],
+    "text": "「二等？」",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/kitchen_sink_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/kitchen_sink_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "water_1",
+    "location": [
+      "story_end_r.rpy",
+      33,
+      0
+    ],
+    "text": "「二等？」",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/kitchen_sink_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/kitchen_sink_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "water_1_stable",
+    "location": [
+      "story_end_r.rpy",
+      33,
+      0
+    ],
+    "text": "「二等？」",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/kitchen_sink_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/kitchen_sink_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "water_2",
+    "location": [
+      "story_end_r.rpy",
+      33,
+      0
+    ],
+    "text": "「二等？」",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/kitchen_sink_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/kitchen_sink_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "water_2_stable",
+    "location": [
+      "story_end_r.rpy",
+      33,
+      0
+    ],
+    "text": "「二等？」",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/kitchen_sink_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/kitchen_sink_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "fridge_0",
+    "location": [
+      "story_ch11.rpy",
+      57,
+      0
+    ],
+    "text": "大げさに「あらまあ」と喜ぶ人のはずなのに、板チョコの空袋はきっちり洗濯ばさみに留められた。閉めてあった冷蔵庫の音と、鍋のお湯をざぶっと捨てる音が、窓を曇らせた台所の中で二人を少し離した。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/fridge_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/fridge_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "fridge_0_stable",
+    "location": [
+      "story_ch11.rpy",
+      57,
+      0
+    ],
+    "text": "大げさに「あらまあ」と喜ぶ人のはずなのに、板チョコの空袋はきっちり洗濯ばさみに留められた。閉めてあった冷蔵庫の音と、鍋のお湯をざぶっと捨てる音が、窓を曇らせた台所の中で二人を少し離した。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/fridge_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/fridge_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "fridge_1",
+    "location": [
+      "story_ch11.rpy",
+      57,
+      0
+    ],
+    "text": "大げさに「あらまあ」と喜ぶ人のはずなのに、板チョコの空袋はきっちり洗濯ばさみに留められた。閉めてあった冷蔵庫の音と、鍋のお湯をざぶっと捨てる音が、窓を曇らせた台所の中で二人を少し離した。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/fridge_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/fridge_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "fridge_1_stable",
+    "location": [
+      "story_ch11.rpy",
+      57,
+      0
+    ],
+    "text": "大げさに「あらまあ」と喜ぶ人のはずなのに、板チョコの空袋はきっちり洗濯ばさみに留められた。閉めてあった冷蔵庫の音と、鍋のお湯をざぶっと捨てる音が、窓を曇らせた台所の中で二人を少し離した。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/fridge_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/fridge_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "fridge_2",
+    "location": [
+      "story_ch11.rpy",
+      57,
+      0
+    ],
+    "text": "大げさに「あらまあ」と喜ぶ人のはずなのに、板チョコの空袋はきっちり洗濯ばさみに留められた。閉めてあった冷蔵庫の音と、鍋のお湯をざぶっと捨てる音が、窓を曇らせた台所の中で二人を少し離した。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/fridge_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/fridge_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "fridge_2_stable",
+    "location": [
+      "story_ch11.rpy",
+      57,
+      0
+    ],
+    "text": "大げさに「あらまあ」と喜ぶ人のはずなのに、板チョコの空袋はきっちり洗濯ばさみに留められた。閉めてあった冷蔵庫の音と、鍋のお湯をざぶっと捨てる音が、窓を曇らせた台所の中で二人を少し離した。",
+    "active": {
+      "music": null,
+      "story_ambience": "audio/fridge_loop.wav",
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [],
+      "story_ambience": [
+        "audio/fridge_loop.wav"
+      ]
+    },
+    "play_calls": {
+      "music": 0,
+      "story_ambience": 1
+    },
+    "passed": true
+  },
+  {
+    "name": "ending_0",
+    "location": [
+      "story_end_a.rpy",
+      153,
+      0
+    ],
+    "text": "―― 終 ――",
+    "active": {
+      "music": "audio/spring_afterglow_original.wav",
+      "story_ambience": null,
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [
+        "audio/spring_afterglow_original.wav"
+      ],
+      "story_ambience": []
+    },
+    "play_calls": {
+      "music": 1,
+      "story_ambience": 0
+    },
+    "passed": true
+  },
+  {
+    "name": "ending_0_stable",
+    "location": [
+      "story_end_a.rpy",
+      153,
+      0
+    ],
+    "text": "―― 終 ――",
+    "active": {
+      "music": "audio/spring_afterglow_original.wav",
+      "story_ambience": null,
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [
+        "audio/spring_afterglow_original.wav"
+      ],
+      "story_ambience": []
+    },
+    "play_calls": {
+      "music": 1,
+      "story_ambience": 0
+    },
+    "passed": true
+  },
+  {
+    "name": "ending_1",
+    "location": [
+      "story_end_a.rpy",
+      153,
+      0
+    ],
+    "text": "―― 終 ――",
+    "active": {
+      "music": "audio/spring_afterglow_original.wav",
+      "story_ambience": null,
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [
+        "audio/spring_afterglow_original.wav"
+      ],
+      "story_ambience": []
+    },
+    "play_calls": {
+      "music": 1,
+      "story_ambience": 0
+    },
+    "passed": true
+  },
+  {
+    "name": "ending_1_stable",
+    "location": [
+      "story_end_a.rpy",
+      153,
+      0
+    ],
+    "text": "―― 終 ――",
+    "active": {
+      "music": "audio/spring_afterglow_original.wav",
+      "story_ambience": null,
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [
+        "audio/spring_afterglow_original.wav"
+      ],
+      "story_ambience": []
+    },
+    "play_calls": {
+      "music": 1,
+      "story_ambience": 0
+    },
+    "passed": true
+  },
+  {
+    "name": "ending_2",
+    "location": [
+      "story_end_a.rpy",
+      153,
+      0
+    ],
+    "text": "―― 終 ――",
+    "active": {
+      "music": "audio/spring_afterglow_original.wav",
+      "story_ambience": null,
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [
+        "audio/spring_afterglow_original.wav"
+      ],
+      "story_ambience": []
+    },
+    "play_calls": {
+      "music": 1,
+      "story_ambience": 0
+    },
+    "passed": true
+  },
+  {
+    "name": "ending_2_stable",
+    "location": [
+      "story_end_a.rpy",
+      153,
+      0
+    ],
+    "text": "―― 終 ――",
+    "active": {
+      "music": "audio/spring_afterglow_original.wav",
+      "story_ambience": null,
+      "sound": null,
+      "story_bicycle_near": null,
+      "story_bicycle_far": null
+    },
+    "loops": {
+      "music": [
+        "audio/spring_afterglow_original.wav"
+      ],
+      "story_ambience": []
+    },
+    "play_calls": {
+      "music": 1,
+      "story_ambience": 0
+    },
+    "passed": true
+  }
+]

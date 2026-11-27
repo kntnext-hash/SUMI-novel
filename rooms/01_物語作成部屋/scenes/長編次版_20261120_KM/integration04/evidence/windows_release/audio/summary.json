@@ -1,0 +1,41 @@
+{
+  "status": "PASSED",
+  "release_sha256": "4f35504e7f2c7acca6265e73198103b6adb4cb5c6fe4ba7ff0470ecf9750117e",
+  "game": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_release_6ad260202f04\\game",
+  "input_files": 404,
+  "source_contracts": 19,
+  "restore_checks": 30,
+  "loads": 15,
+  "save_types": 5,
+  "r4_text_identical": true,
+  "theme_checks": 10,
+  "sync_locations": 33,
+  "frozen_files_unchanged_after": true,
+  "hearing_review": "NOT_PERFORMED",
+  "tests": {
+    "restore": {
+      "case": "qa_km_audio_compat",
+      "status": "PASSED",
+      "elapsed_seconds": 52.751,
+      "pid": 130124,
+      "closed": true,
+      "log": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\07_音響部屋\\tests\\results\\formal_audio_orderfix_20261127\\restore.log"
+    },
+    "theme": {
+      "case": "qa_theme_music",
+      "status": "PASSED",
+      "elapsed_seconds": 21.494,
+      "pid": 56124,
+      "closed": true,
+      "log": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\07_音響部屋\\tests\\results\\formal_audio_orderfix_20261127\\theme.log"
+    },
+    "sync": {
+      "case": "qa_km_audio_sync",
+      "status": "PASSED",
+      "elapsed_seconds": 182.501,
+      "pid": 132748,
+      "closed": true,
+      "log": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\07_音響部屋\\tests\\results\\formal_audio_orderfix_20261127\\sync.log"
+    }
+  }
+}

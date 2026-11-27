@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "stage": "release-r2",
+  "zip_sha256": "12fe5ea1b65cc61dd3d721c3f150d06d77771fb85fe4017e2f5074e2662cd812",
+  "freeze_sha256": "4f35504e7f2c7acca6265e73198103b6adb4cb5c6fe4ba7ff0470ecf9750117e",
+  "exe": "game_copy/kaononaiharu.exe",
+  "exe_sha256": "712F35A72C2B8E5345FC7EB4CC37B5EB57DD3CA489EDA41B0DA5EF1EEC5DBF7E",
+  "arguments": [],
+  "game_files_verified": 404,
+  "save_pid": 10108,
+  "load_pid": 60984,
+  "save_sha256": "FCFA2BA5F1F2955BE6780F8DCE5E0264FFD1215B8626BE8332D710335293C9AD",
+  "save_slot": "1-1-LT1",
+  "saved_text": "「澄、お弁当」",
+  "loaded_text": "「澄、お弁当」",
+  "saved_and_loaded_background": "初周・無彩の玄関",
+  "slot_timestamp": "2026/11/27 14:20 JST",
+  "opening_scene": "無彩の教室",
+  "natural_title_observed": true,
+  "skip_key": "Space",
+  "normal_shutdown_observed": true,
+  "no_traceback": true
+}
