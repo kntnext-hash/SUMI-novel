@@ -10,6 +10,14 @@ def main(delivery):
  theme_fix=build.P/'rooms/07_音響部屋/audio/apply_km_theme_fix.py'
  theme_result=runpy.run_path(str(theme_fix))['patch_theme'](build.G)
  build.write(build.O/'growth_theme_fix.json',json.dumps(theme_result,ensure_ascii=False,indent=2))
+ # A restored menu may show the empty say screen after the choice screen.
+ # The framed say screen paints an opaque full-screen background; keep choices
+ # above it independently of the restored insertion order.
+ screens=build.G/'screens.rpy'
+ screen_text=screens.read_text(encoding='utf-8')
+ assert screen_text.count('screen choice(items):')==1
+ screen_text=screen_text.replace('screen choice(items):','screen choice(items):\n    zorder 10',1)
+ build.write(screens,screen_text)
  delivery=Path(delivery).resolve();data=build.read(delivery)
  tags=[r['tag'] for r in data['assets']]
  assert len(tags)==len(set(tags)),'Duplicate image definitions: merge hand/hair masks into one final image per tag'

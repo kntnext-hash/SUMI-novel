@@ -250,6 +250,7 @@ style input:
 ## https://www.renpy.org/doc/html/screen_special.html#choice
 
 screen choice(items):
+    zorder 10
     style_prefix "choice"
 
     vbox:

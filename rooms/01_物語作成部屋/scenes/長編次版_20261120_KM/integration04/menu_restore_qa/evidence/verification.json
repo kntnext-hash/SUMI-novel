@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "loaded": 16,
+  "advanced_resaved": 16,
+  "menus": 2,
+  "original_saves_unchanged": true,
+  "screens_sha256": "cbeaf7f44c24c77faf5cbff0144fb0d42269250b70ab8a067f7c99e74b2ef5d2",
+  "visual_review": [
+    "r4-first_final_choice_loaded.png",
+    "r4-full_final_choice_loaded.png"
+  ],
+  "fix": "choice zorder 10 above framed say zorder 0"
+}

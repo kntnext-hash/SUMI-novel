@@ -52,7 +52,10 @@ test_checksums={p.relative_to(test_game).as_posix():build.sha(p) for p in test_g
 comparison=dict(status='PASS' if test_checksums==checksums else 'FAIL',tested_game=str(test_game),release_game=str(R/'game'),compared_files=len(checksums),excluded=['zz_qa_growth.rpy','cache/','saves/','*.rpyc'],missing_in_test=sorted(checksums.keys()-test_checksums.keys()),extra_in_test=sorted(test_checksums.keys()-checksums.keys()),changed=sorted(n for n in checksums.keys()&test_checksums.keys() if checksums[n]!=test_checksums[n]))
 build.write(E/'release_comparison.json',json.dumps(comparison,ensure_ascii=False,indent=2))
 assert test_checksums==checksums,comparison
-build.write(O/'growth_release.json',json.dumps(dict(status='REVIEW',runtime=str(R),game=str(R/'game'),overlay=str(build.G),checksums=checksums,delivery_sha256=manifest['delivery_sha256'],captures=len(results),test_release_comparison=comparison),ensure_ascii=False,indent=2))
+menu_evidence=O/'menu_restore_qa/evidence/verification.json'
+menu_verification=build.read(menu_evidence)
+assert menu_verification['status']=='PASS' and menu_verification['screens_sha256']==checksums['screens.rpy']
+build.write(O/'growth_release.json',json.dumps(dict(status='REVIEW',runtime=str(R),game=str(R/'game'),overlay=str(build.G),checksums=checksums,delivery_sha256=manifest['delivery_sha256'],captures=len(results),test_release_comparison=comparison,menu_restore_verification=dict(path=str(menu_evidence),sha256=build.sha(menu_evidence),result=menu_verification)),ensure_ascii=False,indent=2))
 fs=sorted(E.glob('*.png'));out=Image.new('RGB',(1440,290*((len(fs)+2)//3)),'white');d=ImageDraw.Draw(out)
 for i,p in enumerate(fs):
  out.paste(ImageOps.contain(Image.open(p),(480,270)),(i%3*480,i//3*290));d.text((i%3*480,i//3*290+270),p.stem,fill='black')

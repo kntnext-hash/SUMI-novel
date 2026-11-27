@@ -1,7 +1,7 @@
 {
   "status": "PASS",
   "tested_game": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_growth\\game",
-  "release_game": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_release_3dc36e6b84c4\\game",
+  "release_game": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_release_6ad260202f04\\game",
   "compared_files": 404,
   "excluded": [
     "zz_qa_growth.rpy",

@@ -1,7 +1,7 @@
 {
   "status": "REVIEW",
-  "runtime": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_release_3dc36e6b84c4",
-  "game": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_release_3dc36e6b84c4\\game",
+  "runtime": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_release_6ad260202f04",
+  "game": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_release_6ad260202f04\\game",
   "overlay": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\generated\\game",
   "checksums": {
     "adv_passages.rpy": "264297ca25af4355ae84f6b2344da841e2b757ab85a1cbd253255b5c710ea17f",
@@ -21,7 +21,7 @@
     "options.rpy": "e145cd979f472b1370a01224ce11704251e6ad45ba3ac1cf96e38f9491bb5387",
     "paper_ui.rpy": "9a51740676d733a34a93d6d1c08333b8ea37e15321cbe2dbedaf0e46e8a066c0",
     "release_settings.rpy": "b418cf8e40c561ade68c9936c52193258ad9a7ff70fb998705ffce0ee6d2cbc2",
-    "screens.rpy": "55105e4999afafd4dba7a64f25d3ebae2c21cae9be30ae7de4a3da15f8d66fb2",
+    "screens.rpy": "cbeaf7f44c24c77faf5cbff0144fb0d42269250b70ab8a067f7c99e74b2ef5d2",
     "script.rpy": "39ce0b659b8d8a00484d03d9f8bce47d0991013a255fbdc28a1a4809795d1830",
     "story_ch01.rpy": "07614f88d9b9d782abbb8a18ecb55dccc1143bb9dad463d4e27550ff0c27ddee",
     "story_ch02.rpy": "a82e81c24170145c20d4224c66f68920aeb574fc71f7a5b088b87fb3ebdf9d99",
@@ -414,7 +414,7 @@
   "test_release_comparison": {
     "status": "PASS",
     "tested_game": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_growth\\game",
-    "release_game": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_release_3dc36e6b84c4\\game",
+    "release_game": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\runtime_release_6ad260202f04\\game",
     "compared_files": 404,
     "excluded": [
       "zz_qa_growth.rpy",
@@ -425,5 +425,22 @@
     "missing_in_test": [],
     "extra_in_test": [],
     "changed": []
+  },
+  "menu_restore_verification": {
+    "path": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\01_物語作成部屋\\scenes\\長編次版_20261120_KM\\integration04\\menu_restore_qa\\evidence\\verification.json",
+    "sha256": "0706675cc9277dc985f1206b18a59804bdcbd810009b4619ea9abe8034579f41",
+    "result": {
+      "status": "PASS",
+      "loaded": 16,
+      "advanced_resaved": 16,
+      "menus": 2,
+      "original_saves_unchanged": true,
+      "screens_sha256": "cbeaf7f44c24c77faf5cbff0144fb0d42269250b70ab8a067f7c99e74b2ef5d2",
+      "visual_review": [
+        "r4-first_final_choice_loaded.png",
+        "r4-full_final_choice_loaded.png"
+      ],
+      "fix": "choice zorder 10 above framed say zorder 0"
+    }
   }
 }
