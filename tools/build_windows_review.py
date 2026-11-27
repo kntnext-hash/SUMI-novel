@@ -30,6 +30,8 @@ def build(runtime, project, output):
                 game / "licenses/NotoSerifCJK-OFL.txt", game / "ui/app_icon.ico",
                 game / "audio/README.md", game / "licenses/AUDIO_SOURCES.md",
                 game / "licenses/CINEMA_SOUND_TIMELINE.json"]
+    if (game / "km_r4_restore.rpy").is_file():
+        required.append(game / "km_r4_pages.json")
     missing = [str(p) for p in required if not p.exists()]
     for name in re.findall(r'=\s*"(images/[^"\n]+)"', (game / "images.rpy").read_text(encoding="utf-8")):
         if not (game / name).is_file():
@@ -62,7 +64,7 @@ def build(runtime, project, output):
         if source.suffix.lower() in {".rpyc", ".bak", ".log", ".tmp"} or source.name.startswith("qa_"):
             continue
         if len(rel.parts) == 1:
-            if source.suffix != ".rpy":
+            if source.suffix != ".rpy" and source.name != "km_r4_pages.json":
                 continue
         elif rel.parts[0] not in allowed_assets:
             continue
