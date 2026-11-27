@@ -1,0 +1,19 @@
+{
+  "K1": {
+    "chromatic_pixels_outside_mask": 0,
+    "dimensions": [
+      1920,
+      1080
+    ]
+  },
+  "M1": {
+    "chromatic_pixels_outside_mask": 0,
+    "dimensions": [
+      1920,
+      1080
+    ]
+  },
+  "captures": 28,
+  "inputs_unchanged": true,
+  "production_and_r4_unchanged": true
+}

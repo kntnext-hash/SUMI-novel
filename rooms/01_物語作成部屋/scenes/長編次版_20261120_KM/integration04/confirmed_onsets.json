@@ -1,0 +1,14 @@
+{
+  "hands": {
+    "revision": "final_masks_r2_20261120",
+    "manifest_sha256": "35c2bd056151449ff84b151146470354caa3c1a729bf274dd27875dfe0b8d642",
+    "final_sha256": "f992ca86b6a653350d9b6e7187bd3ef3bf78b7b01210cf9b9c65b93ae86414a3",
+    "mask_sha256": "a82931100827481a92b104ed803c265a47e5aa79f620901cbeb9fefc1411e498"
+  },
+  "hair_wind": {
+    "revision": "hair_masks_r4_20261127",
+    "manifest_sha256": "b46390322a3437f4f12e8ec10c1273a01fd6b0d8e4e5ab579df17378492430e8",
+    "final_sha256": "4e828341c7f13731868c033a8586d298d7ff82ef933355466a2d55236fda8172",
+    "mask_sha256": "8fa1fa2c093006218b4c134420e160276d1ac444be529d6e525b569833901cae"
+  }
+}

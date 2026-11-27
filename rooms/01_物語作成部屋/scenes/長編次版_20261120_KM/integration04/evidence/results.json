@@ -1,0 +1,338 @@
+[
+  {
+    "name": "k1_first_before",
+    "expected": "cg_table_drink__2",
+    "tags": [
+      "cg_table_drink__2"
+    ],
+    "location": [
+      "story_ch06.rpy",
+      103
+    ],
+    "reread": false
+  },
+  {
+    "name": "k1_first_start",
+    "expected": "cg_ear_blush__2",
+    "tags": [
+      "cg_ear_blush__2"
+    ],
+    "location": [
+      "story_ch06.rpy",
+      104
+    ],
+    "reread": false
+  },
+  {
+    "name": "k1_first_last",
+    "expected": "cg_ear_blush__2",
+    "tags": [
+      "cg_ear_blush__2"
+    ],
+    "location": [
+      "story_ch06.rpy",
+      115
+    ],
+    "reread": false
+  },
+  {
+    "name": "k1_first_clear",
+    "expected": "bg_cafe__2",
+    "tags": [
+      "bg_cafe__2"
+    ],
+    "location": [
+      "story_ch06.rpy",
+      124
+    ],
+    "reread": false
+  },
+  {
+    "name": "m1_first_call_before_reply",
+    "expected": "bg_field__2",
+    "tags": [
+      "bg_field__2"
+    ],
+    "location": [
+      "story_ch07.rpy",
+      117
+    ],
+    "reread": false
+  },
+  {
+    "name": "m1_first_reply",
+    "expected": "bg_field__2",
+    "tags": [
+      "bg_field__2"
+    ],
+    "location": [
+      "story_ch07.rpy",
+      118
+    ],
+    "reread": false
+  },
+  {
+    "name": "m1_first_start",
+    "expected": "cg_sleeve_find__2",
+    "tags": [
+      "cg_sleeve_find__2"
+    ],
+    "location": [
+      "story_ch07.rpy",
+      119
+    ],
+    "reread": false
+  },
+  {
+    "name": "m1_first_last",
+    "expected": "cg_sleeve_find__2",
+    "tags": [
+      "cg_sleeve_find__2"
+    ],
+    "location": [
+      "story_ch07.rpy",
+      122
+    ],
+    "reread": false
+  },
+  {
+    "name": "m1_first_clear",
+    "expected": "bg_field__2",
+    "tags": [
+      "bg_field__2"
+    ],
+    "location": [
+      "story_ch07.rpy",
+      123
+    ],
+    "reread": false
+  },
+  {
+    "name": "cg_rabbit_first_show",
+    "expected": "cg_rabbit__1a",
+    "tags": [
+      "cg_rabbit__1a"
+    ],
+    "location": [
+      "story_ch02.rpy",
+      139
+    ],
+    "reread": false
+  },
+  {
+    "name": "cg_train_shoulder_first_show",
+    "expected": "cg_train_shoulder__1c",
+    "tags": [
+      "cg_train_shoulder__1c"
+    ],
+    "location": [
+      "story_ch04.rpy",
+      223
+    ],
+    "reread": false
+  },
+  {
+    "name": "portrait_first_before",
+    "expected": "bg_room_apr__0",
+    "tags": [
+      "bg_room_apr__0"
+    ],
+    "location": [
+      "story_ch01.rpy",
+      55
+    ],
+    "reread": false
+  },
+  {
+    "name": "portrait_first_recognition",
+    "expected": "bg_room_apr__0",
+    "tags": [
+      "bg_room_apr__0"
+    ],
+    "location": [
+      "story_ch01.rpy",
+      58
+    ],
+    "reread": false
+  },
+  {
+    "name": "portrait_first_cg",
+    "expected": "cg_seat_intro__0",
+    "tags": [
+      "cg_seat_intro__0"
+    ],
+    "location": [
+      "story_ch01.rpy",
+      64
+    ],
+    "reread": false
+  },
+  {
+    "name": "k1_full_before",
+    "expected": "cg_table_drink__full",
+    "tags": [
+      "cg_table_drink__full"
+    ],
+    "location": [
+      "story_ch06.rpy",
+      103
+    ],
+    "reread": true
+  },
+  {
+    "name": "k1_full_start",
+    "expected": "cg_ear_blush__full",
+    "tags": [
+      "cg_ear_blush__full"
+    ],
+    "location": [
+      "story_ch06.rpy",
+      104
+    ],
+    "reread": true
+  },
+  {
+    "name": "k1_full_last",
+    "expected": "cg_ear_blush__full",
+    "tags": [
+      "cg_ear_blush__full"
+    ],
+    "location": [
+      "story_ch06.rpy",
+      115
+    ],
+    "reread": true
+  },
+  {
+    "name": "k1_full_clear",
+    "expected": "bg_cafe__full",
+    "tags": [
+      "bg_cafe__full"
+    ],
+    "location": [
+      "story_ch06.rpy",
+      124
+    ],
+    "reread": true
+  },
+  {
+    "name": "m1_full_call_before_reply",
+    "expected": "bg_field__full",
+    "tags": [
+      "bg_field__full"
+    ],
+    "location": [
+      "story_ch07.rpy",
+      117
+    ],
+    "reread": true
+  },
+  {
+    "name": "m1_full_reply",
+    "expected": "bg_field__full",
+    "tags": [
+      "bg_field__full"
+    ],
+    "location": [
+      "story_ch07.rpy",
+      118
+    ],
+    "reread": true
+  },
+  {
+    "name": "m1_full_start",
+    "expected": "cg_sleeve_find__full",
+    "tags": [
+      "cg_sleeve_find__full"
+    ],
+    "location": [
+      "story_ch07.rpy",
+      119
+    ],
+    "reread": true
+  },
+  {
+    "name": "m1_full_last",
+    "expected": "cg_sleeve_find__full",
+    "tags": [
+      "cg_sleeve_find__full"
+    ],
+    "location": [
+      "story_ch07.rpy",
+      122
+    ],
+    "reread": true
+  },
+  {
+    "name": "m1_full_clear",
+    "expected": "bg_field__full",
+    "tags": [
+      "bg_field__full"
+    ],
+    "location": [
+      "story_ch07.rpy",
+      123
+    ],
+    "reread": true
+  },
+  {
+    "name": "cg_rabbit_full_show",
+    "expected": "cg_rabbit__full",
+    "tags": [
+      "cg_rabbit__full"
+    ],
+    "location": [
+      "story_ch02.rpy",
+      139
+    ],
+    "reread": true
+  },
+  {
+    "name": "cg_train_shoulder_full_show",
+    "expected": "cg_train_shoulder__full",
+    "tags": [
+      "cg_train_shoulder__full"
+    ],
+    "location": [
+      "story_ch04.rpy",
+      223
+    ],
+    "reread": true
+  },
+  {
+    "name": "portrait_full_before",
+    "expected": "bg_room_apr__full",
+    "tags": [
+      "bg_room_apr__full"
+    ],
+    "location": [
+      "story_ch01.rpy",
+      55
+    ],
+    "reread": true
+  },
+  {
+    "name": "portrait_full_recognition",
+    "expected": "bg_room_apr__full",
+    "tags": [
+      "bg_room_apr__full"
+    ],
+    "location": [
+      "story_ch01.rpy",
+      58
+    ],
+    "reread": true
+  },
+  {
+    "name": "portrait_full_cg",
+    "expected": "cg_seat_intro__full",
+    "tags": [
+      "cg_seat_intro__full"
+    ],
+    "location": [
+      "story_ch01.rpy",
+      64
+    ],
+    "reread": true
+  }
+]

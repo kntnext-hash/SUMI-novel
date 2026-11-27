@@ -1,0 +1,171 @@
+{
+  "status": "REVIEW",
+  "scope": "Confirmed hands r2 only; hair and followup art not accepted yet",
+  "pin": {
+    "revision": "final_masks_r2_20261120",
+    "manifest_sha256": "35c2bd056151449ff84b151146470354caa3c1a729bf274dd27875dfe0b8d642",
+    "final_sha256": "f992ca86b6a653350d9b6e7187bd3ef3bf78b7b01210cf9b9c65b93ae86414a3",
+    "mask_sha256": "a82931100827481a92b104ed803c265a47e5aa79f620901cbeb9fefc1411e498"
+  },
+  "frames": [
+    {
+      "name": "hands_seed",
+      "fraction": 0.0,
+      "location": [
+        "story_ch05.rpy",
+        224,
+        0
+      ],
+      "phase": "seed",
+      "reread": false,
+      "tags": [
+        "cg_hands__2"
+      ]
+    },
+    {
+      "name": "hands_start",
+      "fraction": 0.029374999976425897,
+      "location": [
+        "story_ch05.rpy",
+        225,
+        0
+      ],
+      "phase": "spread",
+      "reread": false,
+      "tags": [
+        "cg_hands__2"
+      ]
+    },
+    {
+      "name": "hands_finish",
+      "fraction": 1.0,
+      "location": [
+        "story_ch05.rpy",
+        225,
+        0
+      ],
+      "phase": "spread",
+      "reread": false,
+      "tags": [
+        "cg_hands__2"
+      ]
+    },
+    {
+      "name": "hands_next",
+      "fraction": 1.0,
+      "location": [
+        "story_ch05.rpy",
+        225,
+        1
+      ],
+      "phase": "complete",
+      "reread": false,
+      "tags": [
+        "cg_hands__2"
+      ]
+    },
+    {
+      "name": "hands_middle",
+      "fraction": 0.41500000002997695,
+      "location": [
+        "story_ch05.rpy",
+        225,
+        0
+      ],
+      "phase": "spread",
+      "reread": false,
+      "tags": [
+        "cg_hands__2"
+      ]
+    },
+    {
+      "name": "hands_loaded_middle",
+      "fraction": 1.0,
+      "location": [
+        "story_ch05.rpy",
+        225,
+        0
+      ],
+      "phase": "spread",
+      "reread": false,
+      "tags": [
+        "cg_hands__2"
+      ]
+    },
+    {
+      "name": "hands_rollback",
+      "fraction": 1.0,
+      "location": [
+        "story_ch05.rpy",
+        225,
+        0
+      ],
+      "phase": "spread",
+      "reread": false,
+      "tags": [
+        "cg_hands__2"
+      ]
+    },
+    {
+      "name": "hands_rollback_seed",
+      "fraction": 0.0,
+      "location": [
+        "story_ch05.rpy",
+        224,
+        0
+      ],
+      "phase": "seed",
+      "reread": false,
+      "tags": [
+        "cg_hands__2"
+      ]
+    },
+    {
+      "name": "hands_rollback_before",
+      "fraction": 0.0,
+      "location": [
+        "story_ch05.rpy",
+        215,
+        0
+      ],
+      "phase": "before",
+      "reread": false,
+      "tags": [
+        "cg_hands__1c"
+      ]
+    },
+    {
+      "name": "hands_full",
+      "fraction": 1.0,
+      "location": [
+        "story_ch05.rpy",
+        225,
+        0
+      ],
+      "phase": "spread",
+      "reread": true,
+      "tags": [
+        "cg_hands__full"
+      ]
+    },
+    {
+      "name": "hands_skip",
+      "fraction": 1.0,
+      "location": [
+        "story_ch05.rpy",
+        230,
+        0
+      ],
+      "phase": "complete",
+      "reread": false,
+      "tags": [
+        "cg_hands__2"
+      ]
+    }
+  ],
+  "pixel_differences": {
+    "start_middle": 8659,
+    "middle_finish": 8172,
+    "start_finish": 15281
+  }
+}

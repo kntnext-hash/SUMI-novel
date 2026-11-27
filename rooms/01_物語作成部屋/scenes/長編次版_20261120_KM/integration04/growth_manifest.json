@@ -1,0 +1,228 @@
+{
+  "contract": {
+    "hands": {
+      "source": "story_ch05.rpy",
+      "discover": [
+        224,
+        0
+      ],
+      "spread": [
+        225,
+        0
+      ],
+      "seconds": 3.2
+    },
+    "hair": {
+      "source": "story_ch07.rpy",
+      "discover": [
+        159,
+        0
+      ],
+      "spread": [
+        159,
+        1
+      ],
+      "seconds": 3.6
+    }
+  },
+  "files": {
+    "f992ca86b6a6_CG_hands__final.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hands\\CG_hands__final.webp",
+      "sha256": "f992ca86b6a653350d9b6e7187bd3ef3bf78b7b01210cf9b9c65b93ae86414a3"
+    },
+    "a82931100827_CG_hands_mask.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hands\\CG_hands_mask.png",
+      "sha256": "a82931100827481a92b104ed803c265a47e5aa79f620901cbeb9fefc1411e498"
+    },
+    "2194731cb3c7_CG_hands__before.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hands\\CG_hands__before.webp",
+      "sha256": "2194731cb3c7883e5b8905f23d64d02d507ef0c0aaa3a5d237bd15997ea49a83"
+    },
+    "7951f47b8c83_CG_hands__seed.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hands\\CG_hands__seed.webp",
+      "sha256": "7951f47b8c839c034c13bb0743a9601d0b3c2537b4fe6fd1464cd762b8784aae"
+    },
+    "e867290fc299_CG_hands_ramp.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hands\\CG_hands_ramp.png",
+      "sha256": "e867290fc2996a5ac18faf082bfec33104e2792334a385748ebd79e6b831d7c7"
+    },
+    "dd8a12305502_CG_hair_wind_base2.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hair_wind\\CG_hair_wind_base2.webp",
+      "sha256": "dd8a12305502d1342f013890d47aee73b869c0b3018a5bb2ed2d186e132d1676"
+    },
+    "1a474fb69cd2_CG_hair_wind_base2_allowed_mask.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hair_wind\\CG_hair_wind_base2_allowed_mask.png",
+      "sha256": "1a474fb69cd26d679302d9d47f92218e6953f0d0d24c73b8ed816885785d8bdb"
+    },
+    "4e828341c7f1_CG_hair_wind_final.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hair_wind\\CG_hair_wind_final.webp",
+      "sha256": "4e828341c7f13731868c033a8586d298d7ff82ef933355466a2d55236fda8172"
+    },
+    "8fa1fa2c0930_CG_hair_wind_hair_mask.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hair_wind\\CG_hair_wind_hair_mask.png",
+      "sha256": "8fa1fa2c093006218b4c134420e160276d1ac444be529d6e525b569833901cae"
+    },
+    "dd8a12305502_CG_hair_wind_before.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hair_wind\\CG_hair_wind_before.webp",
+      "sha256": "dd8a12305502d1342f013890d47aee73b869c0b3018a5bb2ed2d186e132d1676"
+    },
+    "76cd6b8a77e4_CG_hair_wind_seed.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hair_wind\\CG_hair_wind_seed.webp",
+      "sha256": "76cd6b8a77e41ec4f56c38c170fc7b586dd6e06d0d6897af9269212471b615f5"
+    },
+    "95d7d8e73b97_CG_hair_wind_ramp.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\hair_wind\\CG_hair_wind_ramp.png",
+      "sha256": "95d7d8e73b975a8958843aaefb09f6bbcba0f25c554497cf1f17d8c9011e12cf"
+    },
+    "aff09d7b7b13_CG_can_pause__3_expanded.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_hair\\CG_can_pause__3_expanded.webp",
+      "sha256": "aff09d7b7b1346f9d778947770d4382bd81c66392aef04d0338c33abc445bdbc"
+    },
+    "9c63a0abb912_CG_can_pause__3_allowed_mask.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_hair\\CG_can_pause__3_allowed_mask.png",
+      "sha256": "9c63a0abb9125c78827da822b71700285fce7c14b73afef02db06477808e59e3"
+    },
+    "af8384b1e675_CG_can_reply__3_expanded.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_hair\\CG_can_reply__3_expanded.webp",
+      "sha256": "af8384b1e675e187d113c30311bfdce3691a715edd2fc6b99d19c6d09612691d"
+    },
+    "8942ec197784_CG_can_reply__3_allowed_mask.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_hair\\CG_can_reply__3_allowed_mask.png",
+      "sha256": "8942ec19778482b0599562c0d14a281bb55edbdf5cb92a87da5b94618e54fd6e"
+    },
+    "00c7b140b7e0_CG_screen_portrait__3_expanded.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_hair\\CG_screen_portrait__3_expanded.webp",
+      "sha256": "00c7b140b7e060faaeaa711533f117d7e3767d9db82d81a5caffe374f607eb0c"
+    },
+    "3d5cb7731508_CG_screen_portrait__3_allowed_mask.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_hair\\CG_screen_portrait__3_allowed_mask.png",
+      "sha256": "3d5cb77315087f8df5c79142f231847db27be3d5b91468b10056ac83c1842f6e"
+    },
+    "e485a2ffe3ce_CG_bath_print__3_expanded.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_hair\\CG_bath_print__3_expanded.webp",
+      "sha256": "e485a2ffe3cefb3c34f853bf9e00a4424ef1d5d3104d50e8fcb63a6def79f778"
+    },
+    "765cc3b4f3b9_CG_bath_print__3_allowed_mask.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_hair\\CG_bath_print__3_allowed_mask.png",
+      "sha256": "765cc3b4f3b964db936178bf1dc58e2366e1e3fb8f1b04f60a7528292eed13b9"
+    },
+    "0b27684ceb3d_CG_gift__final.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_handshair_b\\CG_gift__final.webp",
+      "sha256": "0b27684ceb3dc7172e64ff00913066218318dc6d8edfeaacf6aaf04b014ebdb0"
+    },
+    "9dd007a84dfc_CG_gift_mask_union.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_handshair_b\\CG_gift_mask_union.png",
+      "sha256": "9dd007a84dfce0b33f410cd84dad21f5345cb49c6afd6bbffbc761beaabf1e32"
+    },
+    "f63935c7ade7_CG_glove__final.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_handshair_b\\CG_glove__final.webp",
+      "sha256": "f63935c7ade7a33db4585ee8ac7808ebacf852fc0bef95764ad7fcecad33f044"
+    },
+    "aa975c4b863e_CG_glove_mask_union.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_handshair_b\\CG_glove_mask_union.png",
+      "sha256": "aa975c4b863e026e4702f6a6b474e187fbcb4b15cbe627448e0fea30f14b3dff"
+    },
+    "c566c6765530_CG_bridge_ask__final.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_handshair_b\\CG_bridge_ask__final.webp",
+      "sha256": "c566c676553047fab40d67f7b57e1e1b7c454f14f01d39f43c9b968d7dcfc9d0"
+    },
+    "54e5d887b3ed_CG_bridge_ask_mask_union.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_handshair_b\\CG_bridge_ask_mask_union.png",
+      "sha256": "54e5d887b3ed179de51b0271b9222ac1b11595c7db6258831b90bd8ae625f299"
+    },
+    "1d0787b8f4b1_CG_first_face__final.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_handshair_b\\CG_first_face__final.webp",
+      "sha256": "1d0787b8f4b17152398e2452637be5ed1f74259f4b43723f170c23b9d8f4ae9a"
+    },
+    "dfc47520ec0b_CG_first_face_mask_union.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\followup_handshair_b\\CG_first_face_mask_union.png",
+      "sha256": "dfc47520ec0b9ae1f29a6d4ce5f6a4b8124b6dd49947438a30549ed8c13e1179"
+    },
+    "009784c42e94_CG_table_drink__2_retained.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\root_followup\\CG_table_drink__2_retained.webp",
+      "sha256": "009784c42e9432114c095a36fc24d2a3399dcb7f32c5dafa5ad56e0b19497b43"
+    },
+    "188ae103c797_CG_table_drink_hand_allowed.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\root_followup\\CG_table_drink_hand_allowed.png",
+      "sha256": "188ae103c797f8c9d9390b329d2043e8eff47274002223239534d755a1a6531a"
+    },
+    "d16d2ceda76f_CG_ear_blush__2_retained.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\root_followup\\CG_ear_blush__2_retained.webp",
+      "sha256": "d16d2ceda76f8115c4e7ded1efbdacf9bce1687959c68d6b01cf1f9c6440e8ab"
+    },
+    "49718e66e009_CG_ear_blush_hand_allowed.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\root_followup\\CG_ear_blush_hand_allowed.png",
+      "sha256": "49718e66e009b053aabe02038e7a1d22d97da13af5a2210cee3f9349e479b335"
+    },
+    "1a9cb6e8b4d1_CG_sleeve_find__2_retained.webp": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\root_followup\\CG_sleeve_find__2_retained.webp",
+      "sha256": "1a9cb6e8b4d18f5fd3738feecbbdac25eb4a957a0589caa335d828156c8fd347"
+    },
+    "feb1746d964b_CG_sleeve_find_hand_allowed.png": {
+      "source": "C:\\Users\\che22\\Documents\\ChatGPT\\SUMI\\SUMI-novel\\rooms\\02_イベント画像部屋\\private_sources\\色拡張マスク_20261120\\root_followup\\CG_sleeve_find_hand_allowed.png",
+      "sha256": "feb1746d964b96f35a88607e63c2110f4278988d2cd67cdb9e83c924ce01b1a9"
+    }
+  },
+  "qc": [
+    {
+      "tag": "cg_hands__2",
+      "changed_outside_mask": 0,
+      "seed_to_final_outside_mask": 0
+    },
+    {
+      "tag": "cg_hair_wind__2",
+      "changed_outside_mask": 0
+    },
+    {
+      "tag": "cg_hair_wind__3",
+      "changed_outside_mask": 0,
+      "seed_to_final_outside_mask": 0
+    },
+    {
+      "tag": "cg_can_pause__3",
+      "changed_outside_mask": 0
+    },
+    {
+      "tag": "cg_can_reply__3",
+      "changed_outside_mask": 0
+    },
+    {
+      "tag": "cg_screen_portrait__3",
+      "changed_outside_mask": 0
+    },
+    {
+      "tag": "cg_bath_print__3",
+      "changed_outside_mask": 0
+    },
+    {
+      "tag": "cg_gift__3",
+      "changed_outside_mask": 0
+    },
+    {
+      "tag": "cg_glove__3",
+      "changed_outside_mask": 0
+    },
+    {
+      "tag": "cg_bridge_ask__3",
+      "changed_outside_mask": 0
+    },
+    {
+      "tag": "cg_first_face__4",
+      "changed_outside_mask": 0
+    },
+    {
+      "tag": "cg_table_drink__2",
+      "changed_outside_mask": 0
+    },
+    {
+      "tag": "cg_ear_blush__2",
+      "changed_outside_mask": 0
+    },
+    {
+      "tag": "cg_sleeve_find__2",
+      "changed_outside_mask": 0
+    }
+  ],
+  "delivery_sha256": "db75f4a2bbef604c3c1e7f84a063931cf645dc94ee0c3b7a4dba062ed4cc8575",
+  "anchors_sha256": "a4829862ddb4b3865a0d9cdcaf773595db0246f697910e75f3c054ffe1ee7143"
+}

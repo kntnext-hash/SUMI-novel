@@ -1,0 +1,70 @@
+{
+  "files": {
+    "generated\\game\\adv_passages.rpy": "264297ca25af4355ae84f6b2344da841e2b757ab85a1cbd253255b5c710ea17f",
+    "generated\\game\\audio_cues.rpy": "0dae8a06fdd9835418c212933eddae192b03121630207ee7da1bded1512701c8",
+    "generated\\game\\cg_album.rpy": "ba97d4f2917283a9e2f83ea1a8059f4570bfbe334f13f3897a019819ef0a6660",
+    "generated\\game\\ending_revisit.rpy": "8b895afeb0cda8bb316cc11876a896bee6ef00881f8a0c550468eaf986205a54",
+    "generated\\game\\gui.rpy": "73cf36c60f092d8224a2ff88b95a88e6c23b2743dc86fdf6c25b540d72118f15",
+    "generated\\game\\guisupport.rpy": "d717b3f8e377b05c1768154cc4b206808321956de9c1fe541cae2d401f16a6b0",
+    "generated\\game\\images.rpy": "89e7088af81d0f4f8cec7caf3764e684bc543599cd12d9e76fa04f0a8aa98f38",
+    "generated\\game\\interface_translations.rpy": "8ace69e32cdc8c11fb51dc07c9f30e39224eac29ba65d2bbc7ef325a3fd4e144",
+    "generated\\game\\opening.rpy": "f47bb842eca0cea4b5d84b7171b8abd3d406fa9cf319d03710ecfea9625b9f74",
+    "generated\\game\\options.rpy": "e145cd979f472b1370a01224ce11704251e6ad45ba3ac1cf96e38f9491bb5387",
+    "generated\\game\\paper_ui.rpy": "9a51740676d733a34a93d6d1c08333b8ea37e15321cbe2dbedaf0e46e8a066c0",
+    "generated\\game\\screens.rpy": "55105e4999afafd4dba7a64f25d3ebae2c21cae9be30ae7de4a3da15f8d66fb2",
+    "generated\\game\\script.rpy": "39ce0b659b8d8a00484d03d9f8bce47d0991013a255fbdc28a1a4809795d1830",
+    "generated\\game\\story_ch01.rpy": "07614f88d9b9d782abbb8a18ecb55dccc1143bb9dad463d4e27550ff0c27ddee",
+    "generated\\game\\story_ch02.rpy": "a82e81c24170145c20d4224c66f68920aeb574fc71f7a5b088b87fb3ebdf9d99",
+    "generated\\game\\story_ch03.rpy": "3ff393d996c0e359fe6b356b297251fd8c209e3616984fc4594c1af47b7df9a7",
+    "generated\\game\\story_ch04.rpy": "e6efdd6c08c6cab500a9c615fefa9b3865ee33b509353fe984075481453b1076",
+    "generated\\game\\story_ch05.rpy": "2716bafa40e275031bc90228b3ed76858fd3c385b20a44a39b921ad22f90bced",
+    "generated\\game\\story_ch06.rpy": "80bd1931fb67e6979a709a736d794b46a12c9d94a8a33a7189155303c1fa1231",
+    "generated\\game\\story_ch07.rpy": "4a18ea4f43a83200c28edbd329261997ed93cc0d67b672c58fc7b5d1e811136d",
+    "generated\\game\\story_ch08.rpy": "9634232cc711db3e3e054de1bb47631e191894d9729b27997ea8eb2be8035af3",
+    "generated\\game\\story_ch09.rpy": "44886ec0210ff4a03d76d2e95d29472086a6d0555978ead3a7d82b1ce27ef1a2",
+    "generated\\game\\story_ch10.rpy": "afd7e7fbda98bba33b21cd32afbbb5513dcbbae847e53871fc6622618113f503",
+    "generated\\game\\story_ch11.rpy": "53b9da208f474496909ef933a8b2647d56cc9584e62f64ba7c3a0b93edea9e90",
+    "generated\\game\\story_ch12.rpy": "dc1b7c87ce9ab151dd581a36ee16493f1ebfec9a9f84f0b1aef51a3fcbed2b16",
+    "generated\\game\\story_end_a.rpy": "7ac0b0159d4a40fb6da3f87fa4942f398ae42c3c45d5985ec5d43409b9f2f180",
+    "generated\\game\\story_end_b.rpy": "5a2f82e7ea4d07ba5709ea775c6fb7c98c70f05d4cf918ba2ac2fec1ccd7b7c6",
+    "generated\\game\\story_end_c.rpy": "e7a9e47410ce6bea92b9b6f904e70a720c3f5285eb56e02a35bac8cad03e24b3",
+    "generated\\game\\story_end_d.rpy": "ee53163dbe9419bf0093e3b5e3e3d236abe7dabb06e5e5ef30808fbbf425513d",
+    "generated\\game\\story_end_r.rpy": "659d6f7226d0748f82724cedc94d245261b327374ff0eff7b067252c2b1238b2",
+    "generated\\game\\story_end_s.rpy": "130e67ed79507242ae55230ef38846551b5365852372f97ab6149553d99739e7",
+    "generated\\game\\theme_music.rpy": "37e9e775ade15d0894219590aa300fb8d71e62cf5da273285f9ba55b78b4e141",
+    "generated\\game\\zz_km_review_environment.rpy": "1ea0bdfacb7e4614ea2535ee39ae394a80558f5219f75439887bd294ddcc4d5a",
+    "制作\\scenario.json": "cbe5ef2f2db43a45bbb2bb8a21531f1d3d23025bd9ae8f498b9db8ef5ddb3c10",
+    "制作\\段落対応.json": "7bf8f61ce4bc7a249d785ab15d5686ef0d8ded20ecf5676164cc4af3192c1ea2",
+    "制作\\画像と演出\\K1_M1_挿入契約.json": "cda53586d8a412a458753259497fc87de242f084ec2a86bdb211944367b52ffb"
+  },
+  "assets": {
+    "CG_ear_blush__2.webp": {
+      "source": "rooms\\02_イベント画像部屋\\private_sources\\次版_KM_20261120\\K1\\CG_ear_blush__2.webp",
+      "sha256": "dbdd729f8e581a95dd1200928b642976d5481ee70f767b6bb7b1d52e82dfaa0a",
+      "quality": "rooms\\02_イベント画像部屋\\private_sources\\次版_KM_20261120\\K1\\derivation.json"
+    },
+    "CG_ear_blush__FULL.webp": {
+      "source": "rooms\\02_イベント画像部屋\\private_sources\\次版_KM_20261120\\K1\\CG_ear_blush__FULL.webp",
+      "sha256": "bd9f818aae5e78ad472ce017c6a4440fce4b0deb26b5ef02d0eba1126031f032",
+      "quality": "rooms\\02_イベント画像部屋\\private_sources\\次版_KM_20261120\\K1\\derivation.json"
+    },
+    "CG_sleeve_find__2.webp": {
+      "source": "rooms\\02_イベント画像部屋\\private_sources\\次版_KM_20261120\\M1\\CG_sleeve_find__2.webp",
+      "sha256": "a4d2ce2700b557d911f4db70f0ff6f5ba8096458ac831af4d792a339ae46b834",
+      "quality": "rooms\\02_イベント画像部屋\\private_sources\\次版_KM_20261120\\M1\\quality.json"
+    },
+    "CG_sleeve_find__FULL.webp": {
+      "source": "rooms\\02_イベント画像部屋\\private_sources\\次版_KM_20261120\\M1\\CG_sleeve_find__FULL.webp",
+      "sha256": "dbe42ace9b611e54eefb047add3b95b8798379c712110346180d7cdc22346fe7",
+      "quality": "rooms\\02_イベント画像部屋\\private_sources\\次版_KM_20261120\\M1\\quality.json"
+    },
+    "CG_train_shoulder__FULL.webp": {
+      "source": "rooms\\04_水墨・色彩演出部屋\\次版_K1_K2_20261120\\next\\game\\images\\CG_train_shoulder__FULL.webp",
+      "sha256": "c1b6962011a8c8d99c4d2f6be8e987dc0ba27e9067c851e128b18c6957cbd6e7"
+    },
+    "CG_rabbit__FULL.webp": {
+      "source": "rooms\\04_水墨・色彩演出部屋\\次版_K1_K2_20261120\\next\\game\\images\\CG_rabbit__FULL.webp",
+      "sha256": "97dfe04249fd7d5e5233778c2cfadbb29508958f553c62b2871eef0f57be7f3c"
+    }
+  }
+}
