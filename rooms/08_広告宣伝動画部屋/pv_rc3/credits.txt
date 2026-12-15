@@ -1,0 +1,21 @@
+『顔のない春 ――きみの色が見えるまで。』作品紹介PV
+制作　SUMI
+
+幻想百合ビジュアルノベル　Windows 64bit
+全12章　4つの結末
+
+本作のCGと、作品の美術をもとに制作した映像を使用しています。
+企画・物語・美術・音楽・映像制作に生成AIを使用しています。
+美術制作支援　ImageGen
+映像制作支援　Seedance、Codex
+音楽　「片耳」「電線のあいだ」「もう一度、そっちから」
+作曲・音源制作　Codex（プログラム合成）
+書体　Noto Serif JP
+
+録音素材　CC0 1.0（抜粋・加工）
+風　Thimras　https://opengameart.org/content/park-ambiences
+ベル　13gkopeckak　https://freesound.org/people/13gkopeckak/sounds/378911/
+自転車　beskhu　https://freesound.org/people/beskhu/sounds/276001/
+雨　YouMightLikeThis　https://freesound.org/people/YouMightLikeThis/sounds/787953/
+花火　Rudmer_Rotteveel　https://freesound.org/people/Rudmer_Rotteveel/sounds/336010/
+シャッター　themightyglider　https://opengameart.org/content/camera

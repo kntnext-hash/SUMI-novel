@@ -1,0 +1,97 @@
+{
+  "bridge_hello__0.webp": {
+    "source": "game/images/CG_bridge_hello__0.webp",
+    "input_sha256": "04a03d6d9a24dc06109333bd4b121aa5712b3d8cae056c5a8f9c49c255f28e3e",
+    "sha256": "04a03d6d9a24dc06109333bd4b121aa5712b3d8cae056c5a8f9c49c255f28e3e"
+  },
+  "seat_intro__0.webp": {
+    "source": "game/images/CG_seat_intro__0.webp",
+    "input_sha256": "f5b139241d930450abcfb16f0943cb5de169986c10132b1f4d5ec89e2e6bc92a",
+    "sha256": "f5b139241d930450abcfb16f0943cb5de169986c10132b1f4d5ec89e2e6bc92a"
+  },
+  "wire__0.webp": {
+    "source": "game/images/CG_wire__0.webp",
+    "input_sha256": "9c6e72dcb21d8c8dc8d845e904516c618b455f2993ee83deadf0a6793248359f",
+    "sha256": "9c6e72dcb21d8c8dc8d845e904516c618b455f2993ee83deadf0a6793248359f"
+  },
+  "wire__1A.webp": {
+    "source": "game/images/CG_wire__1A.webp",
+    "input_sha256": "34f5e207d5108cfa8067fbe8158338f847e282ae86c37e3f0a121592a7deeb89",
+    "sha256": "34f5e207d5108cfa8067fbe8158338f847e282ae86c37e3f0a121592a7deeb89"
+  },
+  "river_view__1B.webp": {
+    "source": "game/images/CG_river_view__1B.webp",
+    "input_sha256": "8102598122055f3259d1686af6995cd7bcd4aaea61827d1605f926d1c940b19b",
+    "sha256": "8102598122055f3259d1686af6995cd7bcd4aaea61827d1605f926d1c940b19b"
+  },
+  "rabbit__1A.webp": {
+    "source": "game/images/CG_rabbit__1A.webp",
+    "input_sha256": "5be90e449f6507048524a45afac9116935b53f64a1507f301c4766302fd1536e",
+    "sha256": "5be90e449f6507048524a45afac9116935b53f64a1507f301c4766302fd1536e"
+  },
+  "bird_candy__1C.webp": {
+    "source": "game/images/CG_bird_candy__1C.webp",
+    "input_sha256": "6f3c48d503ff04136a5d33836c550beecbe9b16e1f9a57a4ed0d37aa0e423bb6",
+    "sha256": "6f3c48d503ff04136a5d33836c550beecbe9b16e1f9a57a4ed0d37aa0e423bb6"
+  },
+  "hands0.webp": {
+    "source": "game/images/growth/2194731cb3c7_CG_hands__before.webp",
+    "input_sha256": "2194731cb3c7883e5b8905f23d64d02d507ef0c0aaa3a5d237bd15997ea49a83",
+    "sha256": "2194731cb3c7883e5b8905f23d64d02d507ef0c0aaa3a5d237bd15997ea49a83"
+  },
+  "hands1.webp": {
+    "source": "game/images/growth/7951f47b8c83_CG_hands__seed.webp",
+    "input_sha256": "7951f47b8c839c034c13bb0743a9601d0b3c2537b4fe6fd1464cd762b8784aae",
+    "sha256": "7951f47b8c839c034c13bb0743a9601d0b3c2537b4fe6fd1464cd762b8784aae"
+  },
+  "hands2.webp": {
+    "source": "game/images/growth/f992ca86b6a6_CG_hands__final.webp",
+    "input_sha256": "f992ca86b6a653350d9b6e7187bd3ef3bf78b7b01210cf9b9c65b93ae86414a3",
+    "sha256": "f992ca86b6a653350d9b6e7187bd3ef3bf78b7b01210cf9b9c65b93ae86414a3"
+  },
+  "hair0.webp": {
+    "source": "game/images/growth/dd8a12305502_CG_hair_wind_base2.webp",
+    "input_sha256": "dd8a12305502d1342f013890d47aee73b869c0b3018a5bb2ed2d186e132d1676",
+    "sha256": "dd8a12305502d1342f013890d47aee73b869c0b3018a5bb2ed2d186e132d1676"
+  },
+  "hair1.webp": {
+    "source": "game/images/growth/76cd6b8a77e4_CG_hair_wind_seed.webp",
+    "input_sha256": "76cd6b8a77e41ec4f56c38c170fc7b586dd6e06d0d6897af9269212471b615f5",
+    "sha256": "76cd6b8a77e41ec4f56c38c170fc7b586dd6e06d0d6897af9269212471b615f5"
+  },
+  "hair2.webp": {
+    "source": "game/images/growth/4e828341c7f1_CG_hair_wind_final.webp",
+    "input_sha256": "4e828341c7f13731868c033a8586d298d7ff82ef933355466a2d55236fda8172",
+    "sha256": "4e828341c7f13731868c033a8586d298d7ff82ef933355466a2d55236fda8172"
+  },
+  "bridge_ink.mp4": {
+    "source": "project/public/v3/bridge_ink.mp4",
+    "input_sha256": "e7bffb3a92439846275dfb47d3bdb689caeb70b4aa4e835577b059d1ebfc1e68",
+    "sha256": "4d3497bb2f8c817f4b671ab3394cad40522ab30204d40ef500e77fef1c247ca3"
+  },
+  "umbrella.mp4": {
+    "source": "project/public/v3/umbrella.mp4",
+    "input_sha256": "f7316bfc3e6c2e507cd6c70c294458e065a4605e68c440b80d8253bf27020512",
+    "sha256": "dad048059cef4740a08ce2457f77b186bac9e7e5dac92aa74d7674b29d4b6dc1"
+  },
+  "train.mp4": {
+    "source": "project/public/v3/train.mp4",
+    "input_sha256": "e930dae5ed24c5e5f417f5b128e0f3f9be6ae0aecee30e4803a462f2b38021ea",
+    "sha256": "150cb29125add39eecd6bd8dc57e30532c88e305733d2b39858d69bd45d38463"
+  },
+  "bridge.mp4": {
+    "source": "project/public/v3/bridge.mp4",
+    "input_sha256": "7e5ca4d5a9a46cbf1b84ee304a61315b7db334b7735d8db0b7d275c2b1bb5447",
+    "sha256": "b990f7b26197587106383b4df85df5a5f1294e7030b343ab8565bc23f0374973"
+  },
+  "mix.wav": {
+    "source": "pv_rc3/audio/mix.wav",
+    "input_sha256": "41d8feb38b68e57fe715625dbeedc66d3443de45fb57a7e510efd9deaae9c7a7",
+    "sha256": "41d8feb38b68e57fe715625dbeedc66d3443de45fb57a7e510efd9deaae9c7a7"
+  },
+  "NotoSerifJP-Regular.otf": {
+    "source": "project/public/NotoSerifJP-Regular.otf",
+    "input_sha256": "f6df0e5720ccd5bbab212245150db6c515d2de15d44304fd4101efb764293064",
+    "sha256": "f6df0e5720ccd5bbab212245150db6c515d2de15d44304fd4101efb764293064"
+  }
+}

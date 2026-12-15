@@ -1,0 +1,35 @@
+{
+  "file": "顔のない春_PV_45s.mp4",
+  "bytes": 65709291,
+  "sha256": "da6687406060de340ccc24bb545bccf023e4e4dc8fee93c39e1a1959bcf6d831",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "avg_frame_rate": "30/1",
+      "start_time": "0.000000",
+      "duration": "45.000000",
+      "nb_frames": "1350"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "45.000000",
+      "nb_frames": "2111"
+    }
+  ],
+  "full_decode": true,
+  "faststart": true,
+  "black_120ms_or_freeze_700ms": [],
+  "aac_lufs": -16.01,
+  "aac_dbtp": -1.83,
+  "aac_lra": 8.7
+}
