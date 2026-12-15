@@ -1,0 +1,44 @@
+{
+  "file": "顔のない春_PV_45s_KURO_KAGI.mp4",
+  "bytes": 65661157,
+  "sha256": "f79157e477e96553c3d0bea0287c2c1af1e6c1e8322c7ade17f1edc8e01dfab1",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/90000",
+      "start_time": "0.000000",
+      "duration": "45.000000",
+      "nb_frames": "1350",
+      "extradata_hash": "SHA256:ad2fe0e8c8c62c3f294c36bd05a11275270b19c8c5fd7c1aefad1320188aef48"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "time_base": "1/48000",
+      "start_time": "0.000000",
+      "duration": "45.000000",
+      "nb_frames": "2111",
+      "extradata_hash": "SHA256:b3108813350006ef07740046fab14af9c374938867d16db02fe1a8baa5e72f10"
+    }
+  ],
+  "source_sha256": "da6687406060de340ccc24bb545bccf023e4e4dc8fee93c39e1a1959bcf6d831",
+  "logo_sha256": "b600b44a2c80767280f8b5b952a3e6c7409c31cbe9b6e9f379171bb3ca58e0cc",
+  "original_picture_packets": 1128,
+  "identical_timed_audio_packets": 2111,
+  "new_picture_packets": 222,
+  "full_decode": true,
+  "faststart": true,
+  "black_120ms_or_freeze_700ms": [],
+  "aac_lufs": -16.01,
+  "aac_dbtp": -1.83,
+  "aac_lra": 8.7
+}

@@ -1,0 +1,14 @@
+{
+  "rc4_freeze_sha256": "1a12c9afde1cb4d2dd748177882798d45f2dc50f4e69eb4f8eafd0cb54a16f3f",
+  "mapping_sha256": "4941a603e73bc7dbefbacf4114b3265627ea7f078106b6d65cd5ce1407d92077",
+  "km_1127": {
+    "pages": 2850,
+    "menus": 4,
+    "missing": 0
+  },
+  "rc4": {
+    "pages": 2850,
+    "menus": 4,
+    "missing": 0
+  }
+}
