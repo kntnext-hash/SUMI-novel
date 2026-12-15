@@ -1,0 +1,12 @@
+{
+  "package": "kaononaiharu-1.0-rc3-win64.zip",
+  "sha256": "48a83cb87dba0d31e5fdc443c9920e46bebc36a9aaec18028d9dda481d871435",
+  "bytes": 627640320,
+  "files": 1875,
+  "game_files": 496,
+  "freeze": "668bc142d7a2e5d6d77170993f41ae07c97f8a66ae70ffbf5bf1e373343724aa",
+  "manifest": "e1463de83c55b719ee1e6adc46cbd9c816e318670eedce5d2efaecf2909ce056",
+  "exe": "712f35a72c2b8e5345fc7eb4cc37b5eb57dd3ca489eda41b0da5ef1eec5dbf7e",
+  "crc_ok": true,
+  "archive_and_extracted_match": true
+}

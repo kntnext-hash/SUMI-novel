@@ -1,0 +1,14 @@
+{
+  "rc3_freeze_sha256": "668bc142d7a2e5d6d77170993f41ae07c97f8a66ae70ffbf5bf1e373343724aa",
+  "mapping_sha256": "4941a603e73bc7dbefbacf4114b3265627ea7f078106b6d65cd5ce1407d92077",
+  "km_1127": {
+    "pages": 2850,
+    "menus": 4,
+    "missing": 0
+  },
+  "rc3": {
+    "pages": 2850,
+    "menus": 4,
+    "missing": 0
+  }
+}

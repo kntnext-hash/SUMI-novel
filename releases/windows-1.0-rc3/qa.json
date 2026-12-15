@@ -1,0 +1,626 @@
+{
+  "status": "REVIEW",
+  "package": {
+    "package": "kaononaiharu-1.0-rc3-win64.zip",
+    "sha256": "48a83cb87dba0d31e5fdc443c9920e46bebc36a9aaec18028d9dda481d871435",
+    "bytes": 627640320,
+    "files": 1875,
+    "game_files": 496,
+    "freeze": "668bc142d7a2e5d6d77170993f41ae07c97f8a66ae70ffbf5bf1e373343724aa",
+    "manifest": "e1463de83c55b719ee1e6adc46cbd9c816e318670eedce5d2efaecf2909ce056",
+    "exe": "712f35a72c2b8e5345fc7eb4cc37b5eb57dd3ca489eda41b0da5ef1eec5dbf7e",
+    "crc_ok": true,
+    "archive_and_extracted_match": true
+  },
+  "results": [
+    {
+      "route": "A",
+      "reread": false,
+      "status": "PASS",
+      "unique_pages": 2330,
+      "elapsed": 201.25,
+      "choices": [
+        "わたしも",
+        "あの飴、買いに行こう"
+      ],
+      "ends": [
+        "story_end_a.rpy"
+      ]
+    },
+    {
+      "route": "B",
+      "reread": false,
+      "status": "PASS",
+      "unique_pages": 2374,
+      "elapsed": 210.79699999999139,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "今日はここまでにしていい？"
+      ],
+      "ends": [
+        "story_end_b.rpy"
+      ]
+    },
+    {
+      "route": "C",
+      "reread": false,
+      "status": "PASS",
+      "unique_pages": 2473,
+      "elapsed": 99.51500000001397,
+      "choices": [
+        "わたしも",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "うちに寄ってって"
+      ],
+      "ends": [
+        "story_end_c.rpy"
+      ]
+    },
+    {
+      "route": "D",
+      "reread": false,
+      "status": "PASS",
+      "unique_pages": 2481,
+      "elapsed": 98.06299999999464,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "透花、もうひとつ聞いて"
+      ],
+      "ends": [
+        "story_end_d.rpy"
+      ]
+    },
+    {
+      "route": "A",
+      "reread": true,
+      "status": "PASS",
+      "unique_pages": 2330,
+      "elapsed": 156.53100000001723,
+      "choices": [
+        "わたしも",
+        "あの飴、買いに行こう"
+      ],
+      "ends": [
+        "story_end_a.rpy"
+      ]
+    },
+    {
+      "route": "B",
+      "reread": true,
+      "status": "PASS",
+      "unique_pages": 2374,
+      "elapsed": 161.45300000000861,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "今日はここまでにしていい？"
+      ],
+      "ends": [
+        "story_end_b.rpy"
+      ]
+    },
+    {
+      "route": "C",
+      "reread": true,
+      "status": "PASS",
+      "unique_pages": 2473,
+      "elapsed": 62.905999999988126,
+      "choices": [
+        "わたしも",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "うちに寄ってって"
+      ],
+      "ends": [
+        "story_end_c.rpy"
+      ]
+    },
+    {
+      "route": "D",
+      "reread": true,
+      "status": "PASS",
+      "unique_pages": 2481,
+      "elapsed": 59.578000000008615,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "透花、もうひとつ聞いて"
+      ],
+      "ends": [
+        "story_end_d.rpy"
+      ]
+    }
+  ],
+  "choices": 26,
+  "shots": 312,
+  "portrait_windows": {
+    "False": 146,
+    "True": 146
+  },
+  "cg_variants": 118,
+  "save_load": [
+    {
+      "reread": false,
+      "source": "story_ch01.rpy",
+      "line": 34,
+      "tags": [
+        "cg_bridge_hello__0"
+      ],
+      "sound": "audio/score_paper.wav",
+      "portrait": null
+    },
+    {
+      "reread": false,
+      "source": "story_ch04.rpy",
+      "line": 218,
+      "tags": [
+        "bg_train__1c"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/807e3ba4cf8a_stage_1.png"
+    },
+    {
+      "reread": false,
+      "source": "story_ch05.rpy",
+      "line": 225,
+      "tags": [
+        "cg_hands__2"
+      ],
+      "sound": "audio/score_threads.wav",
+      "portrait": null
+    },
+    {
+      "reread": false,
+      "source": "story_ch07.rpy",
+      "line": 159,
+      "tags": [
+        "cg_hair_wind__3"
+      ],
+      "sound": null,
+      "portrait": null
+    },
+    {
+      "reread": false,
+      "source": "story_end_a.rpy",
+      "line": 16,
+      "tags": [
+        "bg_gate_mar__5"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/3da4ef99cfb7_stage_5.png"
+    },
+    {
+      "reread": false,
+      "source": "story_end_b.rpy",
+      "line": 114,
+      "tags": [
+        "cg_binding__5"
+      ],
+      "sound": null,
+      "portrait": null
+    },
+    {
+      "reread": false,
+      "source": "story_end_c.rpy",
+      "line": 160,
+      "tags": [
+        "bg_home_entry__5"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/12b2527aefd9_touka_uniform_blazer_off_neutral_FULL.png"
+    },
+    {
+      "reread": false,
+      "source": "story_end_d.rpy",
+      "line": 101,
+      "tags": [
+        "cg_cheek__5"
+      ],
+      "sound": null,
+      "portrait": null
+    },
+    {
+      "reread": true,
+      "source": "story_ch01.rpy",
+      "line": 34,
+      "tags": [
+        "cg_bridge_hello__full"
+      ],
+      "sound": "audio/score_paper.wav",
+      "portrait": null
+    },
+    {
+      "reread": true,
+      "source": "story_ch04.rpy",
+      "line": 218,
+      "tags": [
+        "bg_train__full"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/9c5bb62d3f25_touka_casual_summer_seated_leaning_awake_soft_FULL_r2.png"
+    },
+    {
+      "reread": true,
+      "source": "story_ch05.rpy",
+      "line": 225,
+      "tags": [
+        "cg_hands__full"
+      ],
+      "sound": "audio/score_threads.wav",
+      "portrait": null
+    },
+    {
+      "reread": true,
+      "source": "story_ch07.rpy",
+      "line": 159,
+      "tags": [
+        "cg_hair_wind__full"
+      ],
+      "sound": null,
+      "portrait": null
+    },
+    {
+      "reread": true,
+      "source": "story_end_a.rpy",
+      "line": 16,
+      "tags": [
+        "bg_gate_mar__full"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/3da4ef99cfb7_stage_FULL.png"
+    },
+    {
+      "reread": true,
+      "source": "story_end_b.rpy",
+      "line": 114,
+      "tags": [
+        "cg_binding__full"
+      ],
+      "sound": null,
+      "portrait": null
+    },
+    {
+      "reread": true,
+      "source": "story_end_c.rpy",
+      "line": 160,
+      "tags": [
+        "bg_home_entry__full"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/12b2527aefd9_touka_uniform_blazer_off_neutral_FULL.png"
+    },
+    {
+      "reread": true,
+      "source": "story_end_d.rpy",
+      "line": 101,
+      "tags": [
+        "cg_cheek__full"
+      ],
+      "sound": null,
+      "portrait": null
+    }
+  ],
+  "gallery": [
+    {
+      "name": "gallery_cg_bath_print__3",
+      "fraction": 1,
+      "tag": "cg_bath_print__3",
+      "path": "images/growth/e485a2ffe3ce_CG_bath_print__3_expanded.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_bridge_ask__3",
+      "fraction": 1,
+      "tag": "cg_bridge_ask__3",
+      "path": "images/growth/c566c6765530_CG_bridge_ask__final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_can_pause__3",
+      "fraction": 1,
+      "tag": "cg_can_pause__3",
+      "path": "images/growth/aff09d7b7b13_CG_can_pause__3_expanded.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_can_reply__3",
+      "fraction": 1,
+      "tag": "cg_can_reply__3",
+      "path": "images/growth/b632997b244c_CG_can_reply__3_expanded.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_ear_blush__2",
+      "fraction": 1,
+      "tag": "cg_ear_blush__2",
+      "path": "images/supplement_20261130/dab3d8299def_CG_ear_blush__2.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_first_face__4",
+      "fraction": 1,
+      "tag": "cg_first_face__4",
+      "path": "images/growth/1d0787b8f4b1_CG_first_face__final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_gift__3",
+      "fraction": 1,
+      "tag": "cg_gift__3",
+      "path": "images/growth/0b27684ceb3d_CG_gift__final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_glove__3",
+      "fraction": 1,
+      "tag": "cg_glove__3",
+      "path": "images/growth/f63935c7ade7_CG_glove__final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_hair_wind__2",
+      "fraction": 1,
+      "tag": "cg_hair_wind__2",
+      "path": "images/growth/dd8a12305502_CG_hair_wind_base2.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_hair_wind__3",
+      "fraction": 1,
+      "tag": "cg_hair_wind__3",
+      "path": "images/growth/4e828341c7f1_CG_hair_wind_final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_hands__2",
+      "fraction": 1,
+      "tag": "cg_hands__2",
+      "path": "images/growth/f992ca86b6a6_CG_hands__final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_screen_portrait__3",
+      "fraction": 1,
+      "tag": "cg_screen_portrait__3",
+      "path": "images/growth/00c7b140b7e0_CG_screen_portrait__3_expanded.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_sleeve_find__2",
+      "fraction": 1,
+      "tag": "cg_sleeve_find__2",
+      "path": "images/supplement_20261130/2cda140cb536_CG_sleeve_find__2.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_table_drink__2",
+      "fraction": 1,
+      "tag": "cg_table_drink__2",
+      "path": "images/growth/009784c42e94_CG_table_drink__2_retained.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    }
+  ],
+  "legacy_qa": true,
+  "music_tests": [
+    [
+      0,
+      [
+        "story_ch01.rpy",
+        34,
+        0
+      ],
+      "audio/score_paper.wav",
+      "audio/score_paper.wav"
+    ],
+    [
+      1,
+      [
+        "story_ch01.rpy",
+        228,
+        0
+      ],
+      "audio/score_blue.wav",
+      "audio/score_blue.wav"
+    ],
+    [
+      2,
+      [
+        "story_ch03.rpy",
+        80,
+        0
+      ],
+      "audio/score_blue.wav",
+      "audio/score_blue.wav"
+    ],
+    [
+      3,
+      [
+        "story_ch04.rpy",
+        162,
+        0
+      ],
+      "audio/score_candy.wav",
+      "audio/score_candy.wav"
+    ],
+    [
+      4,
+      [
+        "story_ch04.rpy",
+        223,
+        0
+      ],
+      "audio/score_threads.wav",
+      "audio/score_threads.wav"
+    ],
+    [
+      5,
+      [
+        "story_ch05.rpy",
+        224,
+        0
+      ],
+      "audio/score_threads.wav",
+      "audio/score_threads.wav"
+    ],
+    [
+      6,
+      [
+        "story_ch07.rpy",
+        160,
+        0
+      ],
+      "audio/score_blue.wav",
+      "audio/score_blue.wav"
+    ],
+    [
+      7,
+      [
+        "story_ch08.rpy",
+        214,
+        0
+      ],
+      "audio/score_key.wav",
+      "audio/score_key.wav"
+    ],
+    [
+      8,
+      [
+        "story_ch10.rpy",
+        222,
+        0
+      ],
+      "audio/score_key.wav",
+      "audio/score_key.wav"
+    ],
+    [
+      9,
+      [
+        "story_ch10.rpy",
+        263,
+        0
+      ],
+      "audio/score_threads.wav",
+      "audio/score_threads.wav"
+    ],
+    [
+      10,
+      [
+        "story_ch11.rpy",
+        190,
+        0
+      ],
+      "audio/score_answer.wav",
+      "audio/score_answer.wav"
+    ],
+    [
+      11,
+      [
+        "story_ch12.rpy",
+        187,
+        0
+      ],
+      "audio/score_candy.wav",
+      "audio/score_candy.wav"
+    ],
+    [
+      12,
+      [
+        "story_end_r.rpy",
+        57,
+        0
+      ],
+      "audio/score_key.wav",
+      "audio/score_key.wav"
+    ],
+    [
+      13,
+      [
+        "story_end_s.rpy",
+        28,
+        0
+      ],
+      "audio/score_threads.wav",
+      "audio/score_threads.wav"
+    ],
+    [
+      14,
+      [
+        "story_end_a.rpy",
+        137,
+        0
+      ],
+      "audio/score_paper.wav",
+      "audio/score_paper.wav"
+    ],
+    [
+      15,
+      [
+        "story_end_b.rpy",
+        140,
+        0
+      ],
+      "audio/score_candy.wav",
+      "audio/score_candy.wav"
+    ],
+    [
+      16,
+      [
+        "story_end_c.rpy",
+        191,
+        0
+      ],
+      "audio/score_blue.wav",
+      "audio/score_blue.wav"
+    ],
+    [
+      17,
+      [
+        "story_end_d.rpy",
+        45,
+        0
+      ],
+      "audio/score_answer.wav",
+      "audio/score_answer.wav"
+    ],
+    [
+      18,
+      [
+        "story_end_d.rpy",
+        222,
+        0
+      ],
+      "audio/score_threads.wav",
+      "audio/score_threads.wav"
+    ]
+  ],
+  "legacy_files": 22,
+  "legacy_trials": 24,
+  "ui_tests": [
+    "opening",
+    "settings",
+    "choice",
+    "credits",
+    "post",
+    "ending_records",
+    "revisit"
+  ]
+}
