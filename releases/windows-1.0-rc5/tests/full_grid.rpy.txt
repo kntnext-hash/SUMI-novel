@@ -1,0 +1,752 @@
+python early:
+    config.savedir = config.basedir + "/cg_grid_saves"
+init 999 python:
+    config.savedir = config.basedir + "/cg_grid_saves"
+    from renpy.test.testsettings import _test
+    _test.timeout = 32.0
+    def ui_all_stages():
+        for group, stages in cg_album_entries:
+            for stage,path in stages:
+                renpy.mark_image_seen(path[7:-5].lower())
+            assert len(viewed_cg_stages(stages))==len(stages)
+            for stage,resolved in viewed_cg_stages(stages):
+                assert renpy.loadable(resolved)
+    def ui_grid_scope():
+        return renpy.get_screen("cg_album").scope
+testcase full_grid:
+    advance until screen "main_menu" timeout 120
+    $ ui_all_stages()
+    click "CGギャラリー"
+    advance until screen "cg_album" timeout 30
+    pause 0.5
+    $ assert len(cg_album_entries)==57
+    $ assert ui_grid_scope()["page"]==0
+    screenshot "full_grid/grid1.png"
+    click pos (345, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==0 and cg_album_entries[0][0]=='again'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==1 and cg_album_entries[1][0]=='ballot_box'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1A'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==2 and cg_album_entries[2][0]=='bath_print'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='3'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==3 and cg_album_entries[3][0]=='bento_jan'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='3'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (345, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==4 and cg_album_entries[4][0]=='binding'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==5 and cg_album_entries[5][0]=='bird_candy'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1C'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==6 and cg_album_entries[6][0]=='book_ground'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==7 and cg_album_entries[7][0]=='book_march'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (345, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==8 and cg_album_entries[8][0]=='book_stamp'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==9 and cg_album_entries[9][0]=='bridge_ask'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='3'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==10 and cg_album_entries[10][0]=='bridge_hello'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='0'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==11 and cg_album_entries[11][0]=='can_pause'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='3'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click "次へ"
+    pause 0.25
+    $ assert ui_grid_scope()["page"]==1
+    screenshot "full_grid/grid2.png"
+    click pos (345, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==12 and cg_album_entries[12][0]=='can_reply'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='3'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==13 and cg_album_entries[13][0]=='candy_fingers'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1C'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==14 and cg_album_entries[14][0]=='candy_turn'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1B'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==15 and cg_album_entries[15][0]=='cheek'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (345, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==16 and cg_album_entries[16][0]=='child_drain'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='0'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==17 and cg_album_entries[17][0]=='child_drawing'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==18 and cg_album_entries[18][0]=='child_name'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='0'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==19 and cg_album_entries[19][0]=='choco'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='4'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (345, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==20 and cg_album_entries[20][0]=='confess'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==21 and cg_album_entries[21][0]=='ear_blush'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='2'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==22 and cg_album_entries[22][0]=='embrace'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==23 and cg_album_entries[23][0]=='erase_tag'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1B'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click "次へ"
+    pause 0.25
+    $ assert ui_grid_scope()["page"]==2
+    screenshot "full_grid/grid3.png"
+    click pos (345, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==24 and cg_album_entries[24][0]=='first_face'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='4'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==25 and cg_album_entries[25][0]=='garden_joined'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='3'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==26 and cg_album_entries[26][0]=='garden_plan'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='3'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==27 and cg_album_entries[27][0]=='gift'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='3'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (345, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==28 and cg_album_entries[28][0]=='glove'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='3'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==29 and cg_album_entries[29][0]=='hair_wind'
+    click "初周 2"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='2'
+    screenshot "full_grid/detail29_0.png"
+    click "初周 3"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='3'
+    screenshot "full_grid/detail29_1.png"
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==2 and ui_grid_scope()["viewed"][2][0]=='FULL'
+    screenshot "full_grid/detail29_2.png"
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==30 and cg_album_entries[30][0]=='hands'
+    click "初周 1C"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1C'
+    screenshot "full_grid/detail30_0.png"
+    click "初周 2"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='2'
+    screenshot "full_grid/detail30_1.png"
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==2 and ui_grid_scope()["viewed"][2][0]=='FULL'
+    screenshot "full_grid/detail30_2.png"
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==31 and cg_album_entries[31][0]=='hedge_book'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (345, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==32 and cg_album_entries[32][0]=='hedge_reveal'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==33 and cg_album_entries[33][0]=='hippo'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1A'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==34 and cg_album_entries[34][0]=='lattice'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='3'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==35 and cg_album_entries[35][0]=='lost'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1C'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click "次へ"
+    pause 0.25
+    $ assert ui_grid_scope()["page"]==3
+    screenshot "full_grid/grid4.png"
+    click pos (345, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==36 and cg_album_entries[36][0]=='lovers'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==37 and cg_album_entries[37][0]=='lunch_last'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==38 and cg_album_entries[38][0]=='market_flyer'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1B'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==39 and cg_album_entries[39][0]=='obi'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1C'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (345, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==40 and cg_album_entries[40][0]=='rabbit'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1A'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==41 and cg_album_entries[41][0]=='river_stone'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1A'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==42 and cg_album_entries[42][0]=='river_view'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1B'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==43 and cg_album_entries[43][0]=='scissors'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (345, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==44 and cg_album_entries[44][0]=='screen_portrait'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='3'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==45 and cg_album_entries[45][0]=='seat_intro'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='0'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==46 and cg_album_entries[46][0]=='sleeve_find'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='2'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==47 and cg_album_entries[47][0]=='solo'
+    click "初周 4"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='4'
+    screenshot "full_grid/detail47_0.png"
+    click "初周 5"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='5'
+    screenshot "full_grid/detail47_1.png"
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==2 and ui_grid_scope()["viewed"][2][0]=='FULL'
+    screenshot "full_grid/detail47_2.png"
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click "次へ"
+    pause 0.25
+    $ assert ui_grid_scope()["page"]==4
+    screenshot "full_grid/grid5.png"
+    click pos (345, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==48 and cg_album_entries[48][0]=='stone_pot'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1A'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==49 and cg_album_entries[49][0]=='table_drink'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='2'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==50 and cg_album_entries[50][0]=='test_dog'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='0'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 298)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==51 and cg_album_entries[51][0]=='touka_night'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (345, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==52 and cg_album_entries[52][0]=='train_shoulder'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1C'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (753, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==53 and cg_album_entries[53][0]=='wet_shoes'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='2'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1161, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==54 and cg_album_entries[54][0]=='whistle'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='5'
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (1569, 541)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==55 and cg_album_entries[55][0]=='wire'
+    click "初周 0"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='0'
+    screenshot "full_grid/detail55_0.png"
+    click "初周 1A"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='1A'
+    screenshot "full_grid/detail55_1.png"
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==2 and ui_grid_scope()["viewed"][2][0]=='FULL'
+    screenshot "full_grid/detail55_2.png"
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click pos (345, 784)
+    pause 0.18
+    $ assert ui_grid_scope()["selected"]==56 and cg_album_entries[56][0]=='wrong_umbrella'
+    click "初周"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==0 and ui_grid_scope()["viewed"][0][0]=='1B'
+    screenshot "full_grid/detail56_0.png"
+    click "全彩再読"
+    pause 0.12
+    $ assert ui_grid_scope()["variant"]==1 and ui_grid_scope()["viewed"][1][0]=='FULL'
+    screenshot "full_grid/detail56_1.png"
+    click "一覧へ"
+    pause 0.16
+    $ assert ui_grid_scope()["selected"] is None
+    click "戻る"
+    advance until screen "main_menu" timeout 45

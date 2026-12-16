@@ -1,0 +1,785 @@
+{
+  "status": "REVIEW",
+  "package": {
+    "package": "kaononaiharu-1.0-rc5-win64.zip",
+    "sha256": "dc3cab2288d2d196abe61dca2ada3448db22f877a145d2d28ca7e9121cd4b4d5",
+    "bytes": 628603813,
+    "files": 1910,
+    "game_files": 531,
+    "freeze": "5d42c5f46bae1187227fa12c4317c280ad229239835803b8cd17d8673cb7567a",
+    "manifest": "aa80d92abac4ee76e876fcf6a0447fdb026a09127d891cbb6eb559ed4423dc0b",
+    "exe": "712f35a72c2b8e5345fc7eb4cc37b5eb57dd3ca489eda41b0da5ef1eec5dbf7e",
+    "crc_ok": true,
+    "archive_and_extracted_match": true
+  },
+  "results": [
+    {
+      "route": "A",
+      "reread": false,
+      "status": "PASS",
+      "unique_pages": 2330,
+      "elapsed": 265.73399999999674,
+      "choices": [
+        "わたしも",
+        "あの飴、買いに行こう"
+      ],
+      "ends": [
+        "story_end_a.rpy"
+      ]
+    },
+    {
+      "route": "B",
+      "reread": false,
+      "status": "PASS",
+      "unique_pages": 2374,
+      "elapsed": 235.59400000001187,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "今日はここまでにしていい？"
+      ],
+      "ends": [
+        "story_end_b.rpy"
+      ]
+    },
+    {
+      "route": "C",
+      "reread": false,
+      "status": "PASS",
+      "unique_pages": 2473,
+      "elapsed": 145.32800000000861,
+      "choices": [
+        "わたしも",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "うちに寄ってって"
+      ],
+      "ends": [
+        "story_end_c.rpy"
+      ]
+    },
+    {
+      "route": "D",
+      "reread": false,
+      "status": "PASS",
+      "unique_pages": 2481,
+      "elapsed": 149.29699999999139,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "透花、もうひとつ聞いて"
+      ],
+      "ends": [
+        "story_end_d.rpy"
+      ]
+    },
+    {
+      "route": "A",
+      "reread": true,
+      "status": "PASS",
+      "unique_pages": 2330,
+      "elapsed": 229.65600000001723,
+      "choices": [
+        "わたしも",
+        "あの飴、買いに行こう"
+      ],
+      "ends": [
+        "story_end_a.rpy"
+      ]
+    },
+    {
+      "route": "B",
+      "reread": true,
+      "status": "PASS",
+      "unique_pages": 2374,
+      "elapsed": 242.56200000000536,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "今日はここまでにしていい？"
+      ],
+      "ends": [
+        "story_end_b.rpy"
+      ]
+    },
+    {
+      "route": "C",
+      "reread": true,
+      "status": "PASS",
+      "unique_pages": 2473,
+      "elapsed": 103.13999999998487,
+      "choices": [
+        "わたしも",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "うちに寄ってって"
+      ],
+      "ends": [
+        "story_end_c.rpy"
+      ]
+    },
+    {
+      "route": "D",
+      "reread": true,
+      "status": "PASS",
+      "unique_pages": 2481,
+      "elapsed": 104.85899999999674,
+      "choices": [
+        "先に言われた",
+        "あのお店の話、続きがあるの",
+        "あの日、下まで行きたかった",
+        "透花、もうひとつ聞いて"
+      ],
+      "ends": [
+        "story_end_d.rpy"
+      ]
+    }
+  ],
+  "choices": 26,
+  "shots": 312,
+  "portrait_windows": {
+    "False": 146,
+    "True": 146
+  },
+  "cg_variants": 118,
+  "save_load": [
+    {
+      "reread": false,
+      "source": "story_ch01.rpy",
+      "line": 34,
+      "tags": [
+        "cg_bridge_hello__0"
+      ],
+      "sound": "audio/score_paper.wav",
+      "portrait": null
+    },
+    {
+      "reread": false,
+      "source": "story_ch04.rpy",
+      "line": 218,
+      "tags": [
+        "bg_train__1c"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/807e3ba4cf8a_stage_1.png"
+    },
+    {
+      "reread": false,
+      "source": "story_ch05.rpy",
+      "line": 225,
+      "tags": [
+        "cg_hands__2"
+      ],
+      "sound": "audio/score_threads.wav",
+      "portrait": null
+    },
+    {
+      "reread": false,
+      "source": "story_ch07.rpy",
+      "line": 159,
+      "tags": [
+        "cg_hair_wind__3"
+      ],
+      "sound": null,
+      "portrait": null
+    },
+    {
+      "reread": false,
+      "source": "story_end_a.rpy",
+      "line": 16,
+      "tags": [
+        "bg_gate_mar__5"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/3da4ef99cfb7_stage_5.png"
+    },
+    {
+      "reread": false,
+      "source": "story_end_b.rpy",
+      "line": 114,
+      "tags": [
+        "cg_binding__5"
+      ],
+      "sound": null,
+      "portrait": null
+    },
+    {
+      "reread": false,
+      "source": "story_end_c.rpy",
+      "line": 160,
+      "tags": [
+        "bg_home_entry__5"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/12b2527aefd9_touka_uniform_blazer_off_neutral_FULL.png"
+    },
+    {
+      "reread": false,
+      "source": "story_end_d.rpy",
+      "line": 101,
+      "tags": [
+        "cg_cheek__5"
+      ],
+      "sound": null,
+      "portrait": null
+    },
+    {
+      "reread": true,
+      "source": "story_ch01.rpy",
+      "line": 34,
+      "tags": [
+        "cg_bridge_hello__full"
+      ],
+      "sound": "audio/score_paper.wav",
+      "portrait": null
+    },
+    {
+      "reread": true,
+      "source": "story_ch04.rpy",
+      "line": 218,
+      "tags": [
+        "bg_train__full"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/9c5bb62d3f25_touka_casual_summer_seated_leaning_awake_soft_FULL_r2.png"
+    },
+    {
+      "reread": true,
+      "source": "story_ch05.rpy",
+      "line": 225,
+      "tags": [
+        "cg_hands__full"
+      ],
+      "sound": "audio/score_threads.wav",
+      "portrait": null
+    },
+    {
+      "reread": true,
+      "source": "story_ch07.rpy",
+      "line": 159,
+      "tags": [
+        "cg_hair_wind__full"
+      ],
+      "sound": null,
+      "portrait": null
+    },
+    {
+      "reread": true,
+      "source": "story_end_a.rpy",
+      "line": 16,
+      "tags": [
+        "bg_gate_mar__full"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/3da4ef99cfb7_stage_FULL.png"
+    },
+    {
+      "reread": true,
+      "source": "story_end_b.rpy",
+      "line": 114,
+      "tags": [
+        "cg_binding__full"
+      ],
+      "sound": null,
+      "portrait": null
+    },
+    {
+      "reread": true,
+      "source": "story_end_c.rpy",
+      "line": 160,
+      "tags": [
+        "bg_home_entry__full"
+      ],
+      "sound": null,
+      "portrait": "images/supplement_20261130/12b2527aefd9_touka_uniform_blazer_off_neutral_FULL.png"
+    },
+    {
+      "reread": true,
+      "source": "story_end_d.rpy",
+      "line": 101,
+      "tags": [
+        "cg_cheek__full"
+      ],
+      "sound": null,
+      "portrait": null
+    }
+  ],
+  "gallery": [
+    {
+      "name": "gallery_cg_bath_print__3",
+      "fraction": 1,
+      "tag": "cg_bath_print__3",
+      "path": "images/growth/e485a2ffe3ce_CG_bath_print__3_expanded.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_bridge_ask__3",
+      "fraction": 1,
+      "tag": "cg_bridge_ask__3",
+      "path": "images/growth/c566c6765530_CG_bridge_ask__final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_can_pause__3",
+      "fraction": 1,
+      "tag": "cg_can_pause__3",
+      "path": "images/growth/aff09d7b7b13_CG_can_pause__3_expanded.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_can_reply__3",
+      "fraction": 1,
+      "tag": "cg_can_reply__3",
+      "path": "images/growth/b632997b244c_CG_can_reply__3_expanded.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_ear_blush__2",
+      "fraction": 1,
+      "tag": "cg_ear_blush__2",
+      "path": "images/supplement_20261130/dab3d8299def_CG_ear_blush__2.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_first_face__4",
+      "fraction": 1,
+      "tag": "cg_first_face__4",
+      "path": "images/growth/1d0787b8f4b1_CG_first_face__final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_gift__3",
+      "fraction": 1,
+      "tag": "cg_gift__3",
+      "path": "images/growth/0b27684ceb3d_CG_gift__final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_glove__3",
+      "fraction": 1,
+      "tag": "cg_glove__3",
+      "path": "images/growth/f63935c7ade7_CG_glove__final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_hair_wind__2",
+      "fraction": 1,
+      "tag": "cg_hair_wind__2",
+      "path": "images/growth/dd8a12305502_CG_hair_wind_base2.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_hair_wind__3",
+      "fraction": 1,
+      "tag": "cg_hair_wind__3",
+      "path": "images/growth/4e828341c7f1_CG_hair_wind_final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_hands__2",
+      "fraction": 1,
+      "tag": "cg_hands__2",
+      "path": "images/growth/f992ca86b6a6_CG_hands__final.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_screen_portrait__3",
+      "fraction": 1,
+      "tag": "cg_screen_portrait__3",
+      "path": "images/growth/00c7b140b7e0_CG_screen_portrait__3_expanded.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_sleeve_find__2",
+      "fraction": 1,
+      "tag": "cg_sleeve_find__2",
+      "path": "images/supplement_20261130/2cda140cb536_CG_sleeve_find__2.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    },
+    {
+      "name": "gallery_cg_table_drink__2",
+      "fraction": 1,
+      "tag": "cg_table_drink__2",
+      "path": "images/growth/009784c42e94_CG_table_drink__2_retained.webp",
+      "locked_before": true,
+      "unlocked_variants": 1
+    }
+  ],
+  "legacy_qa": true,
+  "music_tests": [
+    [
+      0,
+      [
+        "story_ch01.rpy",
+        34,
+        0
+      ],
+      "audio/score_paper.wav",
+      "audio/score_paper.wav"
+    ],
+    [
+      1,
+      [
+        "story_ch01.rpy",
+        228,
+        0
+      ],
+      "audio/score_blue.wav",
+      "audio/score_blue.wav"
+    ],
+    [
+      2,
+      [
+        "story_ch03.rpy",
+        80,
+        0
+      ],
+      "audio/score_blue.wav",
+      "audio/score_blue.wav"
+    ],
+    [
+      3,
+      [
+        "story_ch04.rpy",
+        162,
+        0
+      ],
+      "audio/score_candy.wav",
+      "audio/score_candy.wav"
+    ],
+    [
+      4,
+      [
+        "story_ch04.rpy",
+        223,
+        0
+      ],
+      "audio/score_threads.wav",
+      "audio/score_threads.wav"
+    ],
+    [
+      5,
+      [
+        "story_ch05.rpy",
+        224,
+        0
+      ],
+      "audio/score_threads.wav",
+      "audio/score_threads.wav"
+    ],
+    [
+      6,
+      [
+        "story_ch07.rpy",
+        160,
+        0
+      ],
+      "audio/score_blue.wav",
+      "audio/score_blue.wav"
+    ],
+    [
+      7,
+      [
+        "story_ch08.rpy",
+        214,
+        0
+      ],
+      "audio/score_key.wav",
+      "audio/score_key.wav"
+    ],
+    [
+      8,
+      [
+        "story_ch10.rpy",
+        222,
+        0
+      ],
+      "audio/score_key.wav",
+      "audio/score_key.wav"
+    ],
+    [
+      9,
+      [
+        "story_ch10.rpy",
+        263,
+        0
+      ],
+      "audio/score_threads.wav",
+      "audio/score_threads.wav"
+    ],
+    [
+      10,
+      [
+        "story_ch11.rpy",
+        190,
+        0
+      ],
+      "audio/score_answer.wav",
+      "audio/score_answer.wav"
+    ],
+    [
+      11,
+      [
+        "story_ch12.rpy",
+        187,
+        0
+      ],
+      "audio/score_candy.wav",
+      "audio/score_candy.wav"
+    ],
+    [
+      12,
+      [
+        "story_end_r.rpy",
+        57,
+        0
+      ],
+      "audio/score_key.wav",
+      "audio/score_key.wav"
+    ],
+    [
+      13,
+      [
+        "story_end_s.rpy",
+        28,
+        0
+      ],
+      "audio/score_threads.wav",
+      "audio/score_threads.wav"
+    ],
+    [
+      14,
+      [
+        "story_end_a.rpy",
+        137,
+        0
+      ],
+      "audio/score_paper.wav",
+      "audio/score_paper.wav"
+    ],
+    [
+      15,
+      [
+        "story_end_b.rpy",
+        140,
+        0
+      ],
+      "audio/score_candy.wav",
+      "audio/score_candy.wav"
+    ],
+    [
+      16,
+      [
+        "story_end_c.rpy",
+        191,
+        0
+      ],
+      "audio/score_blue.wav",
+      "audio/score_blue.wav"
+    ],
+    [
+      17,
+      [
+        "story_end_d.rpy",
+        45,
+        0
+      ],
+      "audio/score_answer.wav",
+      "audio/score_answer.wav"
+    ],
+    [
+      18,
+      [
+        "story_end_d.rpy",
+        222,
+        0
+      ],
+      "audio/score_threads.wav",
+      "audio/score_threads.wav"
+    ]
+  ],
+  "legacy_files": 22,
+  "legacy_trials": 24,
+  "ui_tests": [
+    "opening",
+    "settings",
+    "choice",
+    "credits",
+    "post",
+    "ending_records",
+    "revisit"
+  ],
+  "rc4_import": {
+    "previous": "1a12c9afde1cb4d2dd748177882798d45f2dc50f4e69eb4f8eafd0cb54a16f3f",
+    "freeze": "5d42c5f46bae1187227fa12c4317c280ad229239835803b8cd17d8673cb7567a",
+    "restored": 16,
+    "click_skip": true,
+    "automatic": true,
+    "passed": true
+  },
+  "ui_cases": [
+    "ink_ui",
+    "reading_actions",
+    "reading_study",
+    "album_study",
+    "full_grid",
+    "slot_click",
+    "logo_skip"
+  ],
+  "ui_assets": {
+    "files": 30,
+    "svg_bytes": 16201,
+    "png_bytes": 49932
+  },
+  "all_unlocked_fixture": {
+    "groups": 57,
+    "variants": 118,
+    "pages": 5
+  },
+  "engine": {
+    "os": "Windows 11 10.0.26300",
+    "renderer": "Intel Iris Xe Graphics",
+    "renpy": "8.5.3.26051504",
+    "width": 1920,
+    "height": 1080
+  },
+  "studio_logo": "b600b44a2c80767280f8b5b952a3e6c7409c31cbe9b6e9f379171bb3ca58e0cc",
+  "delta": {
+    "updated": [
+      "interface_translations.rpy",
+      "licenses/CREDITS.txt",
+      "options.rpy",
+      "spring.rpy"
+    ],
+    "added": [
+      "ink_collection.rpy",
+      "ink_common.rpy",
+      "ink_preferences.rpy",
+      "ui/album/book.png",
+      "ui/album/bookmark.png",
+      "ui/album/lock.png",
+      "ui/ink/back.png",
+      "ui/ink/bough_ash.png",
+      "ui/ink/bough_wine.png",
+      "ui/ink/box.png",
+      "ui/ink/checked.png",
+      "ui/ink/knob.png",
+      "ui/ink/leaf_ash.png",
+      "ui/ink/leaf_wine.png",
+      "ui/ink/petals.png",
+      "ui/ink/picked.png",
+      "ui/ink/radio.png",
+      "ui/ink/sprig.png",
+      "ui/ink/water_ash.png",
+      "ui/ink/water_wine.png",
+      "ui/read/auto.png",
+      "ui/read/back.png",
+      "ui/read/book.png",
+      "ui/read/choice.png",
+      "ui/read/choice_on.png",
+      "ui/read/load.png",
+      "ui/read/page.png",
+      "ui/read/point.png",
+      "ui/read/prefs.png",
+      "ui/read/qload.png",
+      "ui/read/qsave.png",
+      "ui/read/save.png",
+      "ui/read/skip.png",
+      "zz_spring_read.rpy"
+    ]
+  },
+  "screens": {
+    "album_study/cg.png": "a6d9553b22d245cec05bac25257056f919c54f2ee4c5e62de74d53cab84b03cb",
+    "album_study/cg_locked.png": "10b3d917d5c5746b86cce8e4ce7a3c53d11bbb8391d91b9723970673aeb96f8c",
+    "album_study/choice.png": "48f0d05cad5cad1bf1631697902f2cd9c616c1e4eaab4935bdbdca920410101f",
+    "album_study/end.png": "1213a37b0b44ce2d44c82484a3684165be69f3313ce3bfaab7463e36d53bd886",
+    "album_study/end_locked.png": "e4a71cc14218f7969c0153d20eb40729fb2219ef1075508701ae1256d22bcfb9",
+    "album_study/full.png": "fa1b7fdbe0e93823453fac88236e3d04f32cf42751c1bd07affcddf217459007",
+    "album_study/load.png": "dbb2a1ddcf73158bc2b20d24af7c1c7f4be0eaddcfd37b8f4e9cea54d03a4315",
+    "album_study/page.png": "f6786edd31d4a3eff670b878aed676de599a8e2d493422520d78eb898d7b5010",
+    "album_study/save.png": "ffe7279b3df1fd4450fd94744678991f542703daee0a5260cf3031342a28ffa2",
+    "album_study/slot.png": "f4a99db558e3abb5dee96628b2775130c24f5effff79cfe8ca6cc7b4e7ec9dd8",
+    "album_study/viewer.png": "5d021534dda3b5e6f109469091947610c6e748d91a267e36d62291ab44600bbb",
+    "full_grid/detail29_0.png": "d07b1f60e83c68ab1f1c5a3a61fc82e1e1497de797621e808d32beb7472be227",
+    "full_grid/detail29_1.png": "5059af318dc60e85e63e211c4ce7a1677de2bbeaa5d5024df5b2d70693881d5b",
+    "full_grid/detail29_2.png": "a3794fe5a97e0a499213283e00256cea11dbabd9196fe9e63ef702cd89cbb6e6",
+    "full_grid/detail30_0.png": "9ca5c1f3abff23d6bd4375231e93acbcfcee2471b988ee8b94658965b34f5819",
+    "full_grid/detail30_1.png": "360980b5947435125ed15bef2e2d4bd27e4f48d1d1b03edbb14175a0530b73d1",
+    "full_grid/detail30_2.png": "24fa6bde4c0a667709d916cf85b812d1e9e5076e24f3bd679a6b2b2f4905a112",
+    "full_grid/detail47_0.png": "c9b6a99ce2fe41dd2c1cf86b05e8f5a71f41bb411dfe5d792db726e486684430",
+    "full_grid/detail47_1.png": "6ddb73db3dcaa099a31d6bb3280046dffa9b811e2efae0cf1de573d10faa7709",
+    "full_grid/detail47_2.png": "91496790002b0b2eb49881e9534651ab951ad2af0dc40469abbfaff4263cbe20",
+    "full_grid/detail55_0.png": "d6d14847a1a6f220b05f41867a718e0c4ba09f6908b6b5b338aaeaf832106915",
+    "full_grid/detail55_1.png": "08e1eabeb0670b25ec4ec9164fde6c0ac6c2e2c709fb2ea304a6e4573bf67f2d",
+    "full_grid/detail55_2.png": "4b7e31a28e6675e6ef5cc7ea986735c59257bf5fe85b3809db5fdd29016e6a17",
+    "full_grid/detail56_0.png": "77a52103d76e7d6094a918b7ea17203ad3296651a722cb4ff952eb2931395986",
+    "full_grid/detail56_1.png": "7ad4970dfc08085a26759b4e0c80a8ea51757a91c41d656dfb436c48e933bbcc",
+    "full_grid/grid1.png": "d6428276ce272875df59924a6574344f9d1167e248824d610014bdbbdbe7feeb",
+    "full_grid/grid2.png": "a7fad1b510d533b47c63eada3825e072a6bfe331bedf76d43279130be771a213",
+    "full_grid/grid3.png": "fdbad41738dc5b017a7537db3b77845e64358089b3bc2aec273b3f8c35cccd71",
+    "full_grid/grid4.png": "fa058d4fdc51138bebccd0e3d007134e3f87803cff2c62fa924e5be2d51b737a",
+    "full_grid/grid5.png": "0a8f69a01a3aeade4c605211969514b5a3615fb931e35dc244466a583b0f5618",
+    "ink_ui/about.png": "c074a5e54636e285f70816e321e76f2ab89e7f199a869c61d6a83ba79bce3f3e",
+    "ink_ui/changed.png": "f7f4b0c6c3bcd6cdeadce9c026e50d792c6520185f07a20c3f94566a923da3f3",
+    "ink_ui/confirm.png": "22ac802a759e61ca00899bfc7d8d436e400e8bd7daf369bb0588e256a1492072",
+    "ink_ui/help.png": "02a2a8ede1c98a6f6792bc27fe54e191e0da13fc1c78f5cbd57e0c8af250a276",
+    "ink_ui/history.png": "4214e5e3d290c836225f3df878b8e3d03ef2a973c26ee41539b2aeaa13165986",
+    "ink_ui/load.png": "9cb95c9e73307d1e75382058022dda7fbbf81cbe38a30b92d4c5ecd43065228e",
+    "ink_ui/mouse.png": "6ea61dc0058f234ecb1411364ba1fbbd960a398e625d3678c5941dadbe3d0653",
+    "ink_ui/opening.png": "1967a5833128af3a9a0c3806a2b603ec0989fe503f97e4f1eb9a0d3f57cd4e70",
+    "ink_ui/returned.png": "1967a5833128af3a9a0c3806a2b603ec0989fe503f97e4f1eb9a0d3f57cd4e70",
+    "ink_ui/save.png": "2997f240bdb017bb67988e07c3af984b85661149375959a9e1162bde30adfb50",
+    "ink_ui/settings.png": "dbdf107bf93c4506b15f028f72446aed1f989891ab7082c0ab79123a8d77e98f",
+    "ink_ui/slider.png": "277f37f557a3662957c3d4d6f420a70964b368165ad6760b21d0453adfc16622",
+    "ink_ui/title.png": "1a7cdcbb03fe179aec32238ba8d18a20a237fa94132afb2af91015461ba56a8f",
+    "reading_actions/back.png": "0c9cb792e388c4a214c8baffdb4d6db68adcfa271f0d96c41b5cd9ad896438a3",
+    "reading_actions/hover.png": "36e748079c431fb88a1219c077a74a66c1266133714190eed2efe113f80c2ce6",
+    "reading_actions/qprompt.png": "52a14e639357dbb247dcb946453f67e2bde29983ac5665f9362fca5548476d53",
+    "reading_actions/qreload.png": "0c9cb792e388c4a214c8baffdb4d6db68adcfa271f0d96c41b5cd9ad896438a3",
+    "reading_actions/qsave.png": "cc5f4026e516f0036a0f5ca066aaa9994f2d56d771ba7b15b50a93b880bf779e",
+    "reading_study/after.png": "b25f04f0a92a4d37b744aeb36131cfb391b26eda3819069b53a899ebb1497049",
+    "reading_study/auto.png": "37165b9ac0b3e3ff8bfb9897a124942b07b9203c6b3223ea6938a37a335f1b6c",
+    "reading_study/choice.png": "e02639221276108119ee30331668a5bd5ece6595fa7c72df1eb3bb040a516b15",
+    "reading_study/face.png": "91992dbf76036253211075be1b895fcc07eb368d31fa0a06a0f7376220d8e3ac",
+    "reading_study/history.png": "c72dec1caf57cdf0451667f27074e6f8669cf07c8a52c1d42a125356fc6dd6e5",
+    "reading_study/opening.png": "c227b5883f521f5bc59aca333babb76a4f635ac364e4cc5767e5c17d92258375"
+  },
+  "native_exe": {
+    "save_window": [
+      1739,
+      978
+    ],
+    "load_window": [
+      1738,
+      978
+    ],
+    "launched_from_zip_copy": true,
+    "distinct_processes": true,
+    "first_slot_restored": true,
+    "evidence": {
+      "load_menu.jpg": "cb08a9b36ce38f99690ff8efb5620408b10037d875335115e1707a45e661c731",
+      "load_restored.jpg": "f20d7f54b473bceb3540dbd4670653a49eca7cc9284da9b2ae6dec68ac3d3964",
+      "load_title.jpg": "740533133fbd8d36188fd3fa8e91a8f715425e91582920a10e18e82b00b44f64",
+      "save_back.jpg": "035b5bb562cabd20f6fc5c0593be62494783e67fa9e27006c31ad61ac2685f0a",
+      "save_preferences.jpg": "b3f2af03fdca4d1becfe99b3c4db4665c361957ccf128e87eaf1d150e171c4c0",
+      "save_saved.jpg": "ac63b8bb6686e4c3741d2e9b0869ff56ec0e02dfee29a3a28bc4e05f7316cd57",
+      "save_slots.jpg": "a23d73e44e54cf3414b847c0ce91fc7bc5becd7eab44cd43614c6e8793285266",
+      "save_start.jpg": "3afdd8322edc6b9fec764e0b4aa9799d03aded52ff8b56814f869e5507a20970",
+      "save_title.jpg": "035b5bb562cabd20f6fc5c0593be62494783e67fa9e27006c31ad61ac2685f0a"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+python early:
+    config.savedir = config.basedir + "/isolated_ui"
+
+init 999 python:
+    from renpy.test.testsettings import _test
+    _test.timeout = 20
+    _test.transition_timeout = 30
+    config.savedir = config.basedir + "/isolated_ui"
+    preferences.text_cps = 0
+
+testcase ink_ui:
+    advance until screen "main_menu" timeout 100
+    pause 0.6
+    screenshot "ink_ui/title.png"
+    click "設定"
+    pause 0.65
+    screenshot "ink_ui/settings.png"
+    $ old_skip = preferences.skip_unseen
+    click pos (1210,280)
+    pause 0.35
+    $ assert preferences.skip_unseen != old_skip
+    click pos (1210,913)
+    pause 0.4
+    $ assert study_selected(Preference("all mute", "toggle"))
+    screenshot "ink_ui/changed.png"
+    click pos (1210,913)
+    click pos (1210,280)
+    pause 0.3
+    $ assert preferences.skip_unseen == old_skip
+    $ assert not study_selected(Preference("all mute", "toggle"))
+    click pos (1350,690)
+    pause 0.4
+    $ assert 0.2 < preferences.get_mixer("music") < 0.8
+    screenshot "ink_ui/slider.png"
+    click "作品情報"
+    pause 0.6
+    screenshot "ink_ui/about.png"
+    click "操作方法"
+    pause 0.6
+    screenshot "ink_ui/help.png"
+    click "マウス"
+    pause 0.5
+    screenshot "ink_ui/mouse.png"
+    run Return()
+    advance until screen "main_menu" timeout 20
+    click "終了"
+    advance until screen "confirm" timeout 20
+    pause 0.45
+    screenshot "ink_ui/confirm.png"
+    click "いいえ"
+    advance until screen "main_menu" timeout 20
+    click "ロード"
+    pause 0.7
+    screenshot "ink_ui/load.png"
+    run Return()
+    advance until screen "main_menu" timeout 20
+    click "はじめから"
+    advance until screen "say" timeout 60
+    pause 0.65
+    screenshot "ink_ui/opening.png"
+    click pos (332,1046)
+    pause 0.7
+    screenshot "ink_ui/history.png"
+    click pos (150,990)
+    pause 0.8
+    screenshot "ink_ui/returned.png"
+    $ assert renpy.get_screen("say")
+    click pos (865,1046)
+    pause 0.7
+    screenshot "ink_ui/save.png"
+    $ assert renpy.get_screen("save")

@@ -1,0 +1,53 @@
+
+
+# Start from the regular main menu and click through the actual manual slot controls.
+testcase slot_click:
+    advance until screen "main_menu" timeout 120
+    click "はじめから"
+    advance until screen "say" timeout 120
+    pause 0.85
+    $ assert renpy.get_screen("say").scope["what"] == "「澄、お弁当」"
+    screenshot "slot_start.png"
+    run ShowMenu("save")
+    pause until screen "save" timeout 50
+    run FilePage("1")
+    pause 0.65
+    if eval FileLoadable(1):
+        run FilePage("2")
+        pause 0.65
+    $ assert not FileLoadable(1)
+    screenshot "slot_empty.png"
+    click pos (624, 374)
+    pause 0.85
+    $ assert FileLoadable(1)
+    screenshot "slot_saved.png"
+    click pos (624, 374)
+    pause until screen "confirm" timeout 30
+    pause 0.55
+    screenshot "slot_overwrite.png"
+    click "いいえ"
+    pause 0.55
+    $ assert FileLoadable(1) and not renpy.get_screen("confirm")
+    click pos (152, 990)
+    pause 0.65
+    screenshot "slot_return.png"
+    pause until screen "say" timeout 30
+    pause 0.7
+    click pos (880, 535)
+    pause 0.75
+    $ assert renpy.get_screen("say").scope["what"] != "「澄、お弁当」"
+    run ShowMenu("load")
+    pause until screen "load" timeout 30
+    pause 0.75
+    $ assert FileLoadable(1)
+    screenshot "slot_load.png"
+    click pos (624, 374)
+    pause until screen "confirm" timeout 30
+    pause 0.55
+    screenshot "slot_confirm.png"
+    click "はい"
+    pause 1.2
+    pause until screen "say" timeout 55
+    $ assert renpy.get_screen("say").scope["what"] == "「澄、お弁当」"
+    $ assert renpy.showing("bg_home_entry__0") and not reread
+    screenshot "slot_restored.png"

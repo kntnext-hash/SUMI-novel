@@ -1,0 +1,88 @@
+python early:
+    config.savedir=config.basedir + "/reading_study_saves"
+init 999 python:
+    from renpy.test.testsettings import _test
+    _test.timeout=30
+    _test.transition_timeout=30
+    config.savedir=config.basedir + "/reading_study_saves"
+    preferences.text_cps = 0
+
+label read_trial:
+    $ reread = False
+    jump node_C01S01
+
+label read_choice:
+    $ reread = True
+    jump node_C12S06
+
+testcase reading_study:
+    advance until screen "main_menu" timeout 60
+    run Start("read_choice")
+    advance until screen "choice" timeout 90
+    pause 0.5
+    screenshot "reading_study/choice.png"
+    click "あの飴、買いに行こう"
+    advance until screen "say" timeout 60
+    screenshot "reading_study/after.png"
+    run MainMenu(confirm=False)
+    advance until screen "main_menu" timeout 60
+    click "はじめから"
+    advance until screen "say" timeout 40
+    pause 0.45
+    screenshot "reading_study/opening.png"
+    advance until eval km_growth_location == ("story_ch01.rpy", 34, 0) timeout 60
+    pause 0.6
+    screenshot "reading_study/face.png"
+    click pos (686,1046)
+    pause 0.25
+    $ assert preferences.afm_enable
+    screenshot "reading_study/auto.png"
+    click pos (686,1046)
+    pause 0.2
+    $ assert not preferences.afm_enable
+    click pos (331,1046)
+    advance until screen "history" timeout 10
+    pause 0.65
+    screenshot "reading_study/history.png"
+
+testcase reading_actions:
+    advance until screen "main_menu" timeout 60
+    run Start("read_choice")
+    advance until screen "choice" timeout 60
+    move pos (827,808)
+    pause 0.5
+    screenshot "reading_study/hover.png"
+    click "あの飴、買いに行こう"
+    advance until screen "say" timeout 30
+    run MainMenu(confirm=False)
+    advance until screen "main_menu" timeout 60
+    click "はじめから"
+    advance until screen "say" timeout 60
+    pause 0.7
+    click pos (1263,1045)
+    pause 0.6
+    screenshot "reading_study/qsave.png"
+    click pos (580,441)
+    pause 0.4
+    click pos (1494,1045)
+    advance until screen "confirm" timeout 15
+    screenshot "reading_study/qprompt.png"
+    click "はい"
+    pause 1.2
+    screenshot "reading_study/qreload.png"
+    $ assert renpy.get_screen("say").scope["what"] == "「澄、お弁当」"
+    click pos (331,1046)
+    pause 0.8
+    $ assert renpy.get_screen("history")
+    click pos (147,991)
+    pause 0.8
+    screenshot "reading_study/back.png"
+    $ assert renpy.get_screen("say")
+    click pos (1038,1046)
+    pause 0.8
+    $ assert renpy.get_screen("load")
+    click pos (147,991)
+    pause 0.8
+    click pos (1731,1046)
+    pause 0.8
+    $ assert renpy.get_screen("preferences")

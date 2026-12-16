@@ -1,0 +1,90 @@
+python early:
+    config.savedir = config.basedir + "/study_saves"
+init 999 python:
+    config.savedir = config.basedir + "/study_saves"
+    preferences.text_cps = 0
+    from renpy.test.testsettings import _test
+    _test.timeout = 18.0
+    def leaf_fixture(n):
+        for i, (name, rows) in enumerate(cg_album_entries):
+            for j, (stage, path) in enumerate(rows):
+                if i < n and (j == 0 or i == 0):
+                    renpy.mark_image_seen(path[7:-5].lower())
+                else:
+                    renpy.mark_image_unseen(path[7:-5].lower())
+testcase album_study:
+    advance until screen "main_menu" timeout 90
+    $ persistent.completed_endings = set()
+    $ persistent.unlocked_reread = False
+    $ leaf_fixture(0)
+    run ShowMenu("cg_album")
+    pause 0.6
+    screenshot "album_study/cg_locked.png"
+    click "次へ"
+    pause 0.2
+    $ assert renpy.get_screen("cg_album").scope["page"]==1
+    click "前へ"
+    pause 0.2
+    $ assert renpy.get_screen("cg_album").scope["page"]==0
+    $ leaf_fixture(6)
+    $ renpy.restart_interaction()
+    pause 0.8
+    screenshot "album_study/cg.png"
+    click pos (315, 282)
+    pause 0.8
+    $ assert renpy.get_screen("cg_album").scope["selected"]==0
+    screenshot "album_study/viewer.png"
+    click "全彩再読"
+    pause 0.6
+    $ assert renpy.get_screen("cg_album").scope["variant"]>0
+    click "全画面で見る"
+    pause 0.65
+    $ assert renpy.get_screen("cg_album").scope["enlarged"]
+    screenshot "album_study/full.png"
+    click pos (700, 400)
+    pause 0.3
+    click "一覧へ"
+    pause 0.3
+    click "戻る"
+    advance until screen "main_menu" timeout 50
+    click "エンディング一覧"
+    pause 0.6
+    screenshot "album_study/end_locked.png"
+    $ persistent.completed_endings = {"A","C"}
+    $ persistent.unlocked_reread = True
+    $ renpy.restart_interaction()
+    pause 0.4
+    screenshot "album_study/end.png"
+    run ShowMenu("ending_revisit")
+    pause 0.6
+    screenshot "album_study/choice.png"
+    run Return()
+    advance until screen "main_menu" timeout 50
+    click "ロード"
+    pause 0.65
+    screenshot "album_study/load.png"
+    run Return()
+    advance until screen "main_menu" timeout 50
+    click "はじめから"
+    advance until screen "say" timeout 60
+    pause 0.6
+    click "セーブ"
+    advance until screen "save" timeout 30
+    pause 0.6
+    screenshot "album_study/save.png"
+    run FilePage(3)
+    pause 0.3
+    if eval FileLoadable(1):
+        run FileDelete(1, confirm=False)
+        pause 0.2
+    click pos (595, 354)
+    pause 1.1
+    screenshot "album_study/slot.png"
+    $ assert FileLoadable(1)
+    click pos (1578, 884)
+    pause 0.5
+    screenshot "album_study/page.png"
+    $ assert FilePageName()=="4"
+    click pos (556,884)
+    pause 0.5
+    $ assert FilePageName()=="3"
