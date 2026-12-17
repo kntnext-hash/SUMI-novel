@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+*.wav
+*.jpg
+*.mp4
+proof/
+exports/

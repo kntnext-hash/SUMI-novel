@@ -1,0 +1,124 @@
+{
+  "sources": {
+    "fonts/NotoSerifJP-Regular.otf": "f6df0e5720ccd5bbab212245150db6c515d2de15d44304fd4101efb764293064",
+    "images/BG_bridge_spring__0.webp": "977ff1c922773414a858d2b2d68eb629d6c6a46a67ea07b4acaa535755353742",
+    "images/BG_rice_spring__1A.webp": "01599f15133669b49ac9c242d6232424c8a225093bf79ed21e1e9563dcae7d83",
+    "images/BG_room_apr__0.webp": "1064fa155d4f4c1cff6d5750c1a5877230ef4f7268d8a1cb92a3dc38e18799c4",
+    "images/BG_school_corridor__1B.webp": "d26573319124f3ea17025438299c408ede86869900263d8695009af0e12f9d65",
+    "images/BG_shoes_rain__1B.webp": "992b9a34afc2b16e071ffee580651813599decd99c3fef77b55cb4dcb20cabb7",
+    "images/CG_bridge_hello__0.webp": "04a03d6d9a24dc06109333bd4b121aa5712b3d8cae056c5a8f9c49c255f28e3e",
+    "images/CG_candy_fingers__1C.webp": "39d4611d7b2b581dc46c217081348064ad93d74890aee08181bc1d951a59a33e",
+    "images/CG_ear_blush__2.webp": "dbdd729f8e581a95dd1200928b642976d5481ee70f767b6bb7b1d52e82dfaa0a",
+    "images/CG_glove__3.webp": "ba6a207a08eaa8cddbff95c29033487606afcc623395fea880b7e8465f795337",
+    "images/CG_hair_wind__2.webp": "848224c640bb9af29d272d1444c00362fa49ec3656200fa487a6fdceb892bb44",
+    "images/CG_hands__2.webp": "f3df638fe301c25eee3098be90da3b0600562753f224fecd4a168ff58de766a3",
+    "images/CG_river_view__1B.webp": "8102598122055f3259d1686af6995cd7bcd4aaea61827d1605f926d1c940b19b",
+    "images/CG_seat_intro__0.webp": "f5b139241d930450abcfb16f0943cb5de169986c10132b1f4d5ec89e2e6bc92a",
+    "images/CG_train_shoulder__1C.webp": "3a322bac764b64d29c25f28f6e8dd44cf44e0775c83ece23f0c871fd394c29dd",
+    "images/CG_wire__0.webp": "9c6e72dcb21d8c8dc8d845e904516c618b455f2993ee83deadf0a6793248359f",
+    "images/CG_wire__1A.webp": "34f5e207d5108cfa8067fbe8158338f847e282ae86c37e3f0a121592a7deeb89",
+    "ui/kurokagi_games.png": "b600b44a2c80767280f8b5b952a3e6c7409c31cbe9b6e9f379171bb3ca58e0cc"
+  },
+  "extracts": [
+    [
+      "story_ch01.rpy",
+      55,
+      "「また会ったね」"
+    ],
+    [
+      "story_ch01.rpy",
+      228,
+      "空が青かった。"
+    ],
+    [
+      "story_ch03.rpy",
+      176,
+      "「私、今朝、名乗ってない」"
+    ],
+    [
+      "story_ch03.rpy",
+      177,
+      "「知ってる。声でわかった」"
+    ],
+    [
+      "story_ch10.rpy",
+      263,
+      "わたしは、この子が好きだ。"
+    ]
+  ],
+  "copy": "誰の顔も、見えない。",
+  "file": "顔のない春_PV30_鈴と声.mp4",
+  "sha256": "b30b51f9e363d3055797e7dc6d9f084de4273534a7e841c76a8e079bc831b6db",
+  "bytes": 91127300,
+  "video": {
+    "size": [
+      1920,
+      1080
+    ],
+    "codec": "h264",
+    "frames": 900,
+    "fps": 30,
+    "pixel_format": "yuv420p",
+    "color": "bt709",
+    "seconds": 30.0,
+    "fast_start": true,
+    "all_frames_decoded": true,
+    "duplicate_frame_indices": [],
+    "white_fade_frames": [
+      80,
+      81,
+      82,
+      83,
+      84
+    ],
+    "black_fade_frames": [
+      0,
+      1,
+      2,
+      3,
+      588,
+      589,
+      590,
+      591,
+      592,
+      593,
+      594,
+      595,
+      596,
+      597,
+      598,
+      599,
+      600,
+      601,
+      602,
+      603,
+      604,
+      605,
+      897,
+      898,
+      899
+    ]
+  },
+  "audio": {
+    "format": "AAC stereo",
+    "rate": 48000,
+    "seconds": 30.0,
+    "stereo_pcm_match_correlation": 0.99997,
+    "pause_dBFS": -200.0,
+    "loudness_LUFS": -15.4,
+    "peak_dBTP": -1.8,
+    "mix_sha256": "7417f306a5149f4760db970b52d795130ba994a2b6dc54daef19d226e18d3d72"
+  },
+  "preview": {
+    "file": "顔のない春_PV30_試聴用.mp4",
+    "sha256": "2cab3de1a4c068873056339fbda74a0dcd7727e0a668494f169d376151091860",
+    "bytes": 13377832,
+    "size": [
+      1280,
+      720
+    ],
+    "frames": 900,
+    "all_frames_decoded": true,
+    "same_aac_packets": true
+  }
+}
